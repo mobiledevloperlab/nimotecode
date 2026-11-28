@@ -38,13 +38,6 @@ jobs:
       - name: Install blog dependencies
         run: npm ci --prefix blog
 
-      # A dated comparison snapshot remains publishable after its manual review
-      # window. Deployments still verify every source, local-content digest and
-      # generated translation, while `npm run compare:audit` is reserved for a
-      # real, time-bounded editorial recheck of comparison claims.
-      - name: Validate the comparison evidence snapshot
-        run: npm run compare:check
-
       - name: Refresh the Nimote Connect release manifest
         env:
           NIMOTE_CONNECT_RELEASES_TOKEN: ${{ secrets.NIMOTE_CONNECT_RELEASES_TOKEN || github.token }}
@@ -52,6 +45,13 @@ jobs:
 
       - name: Build with VitePress
         run: npm run docs:build
+
+      # This includes checks against rendered comparison HTML, so it must run
+      # after docs:build in a clean Actions checkout. A dated snapshot remains
+      # publishable after its manual review window; `npm run compare:audit` is
+      # reserved for a real, time-bounded editorial recheck of its claims.
+      - name: Validate the comparison evidence snapshot
+        run: npm run compare:check
 
       # Internal links, canonical URLs, titles, descriptions and hreflang must
       # be unique and resolvable before anything is published.
