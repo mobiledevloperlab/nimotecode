@@ -5,7 +5,7 @@ description: "Paquetes compatibles, instalación de GUI y CLI, acceso remoto y a
 
 # Instalar Nimote Connect
 
-Selecciona una conexión SSH en Máquinas. Los equipos vinculados pueden usar Nimote Connect como ruta de red. NimoteHost funciona de forma independiente y ofrece funciones avanzadas a través de SSH autenticado.
+Nimote Connect proporciona una ruta de red gestionada al servidor SSH del ordenador. Instálalo cuando quieras seleccionar ese equipo vinculado mediante la ruta gestionada en la lista **Connect / Tailscale** de NimoteCode. Si ya tienes una dirección SSH accesible, incluida tu propia IP de Tailscale o nombre MagicDNS, puedes usar SSH directamente sin Connect. NimoteHost funciona por separado y ofrece funciones avanzadas a través de SSH autenticado.
 
 Seleccionar un equipo vinculado mediante la ruta gestionada de Connect requiere Pro en Android e iOS. El SSH directo y Tailscale personal no requieren Connect ni Pro.
 
@@ -20,7 +20,11 @@ Connect proporciona la ruta de red al servidor SSH del ordenador. Después de au
 | Necesario al elegir un equipo Connect vinculado | Sí | No |
 | Necesario para sesiones Host gestionadas | El paquete lo instala, pero la ruta Connect es opcional si SSH ya es accesible | Sí |
 
-Instalar el paquete no obliga a usar la ruta Connect: puedes utilizar el servicio Host incluido a través de una ruta SSH que ya controles. Consulta [Sesiones Host](/es/docs/host) para los conceptos y [Instalar Connect para Host](/es/docs/host/getting-started) para la configuración desde la app.
+Instalar el paquete no obliga a usar la ruta gestionada de Connect: puedes utilizar el servicio Host incluido a través de una ruta SSH que ya controles. Consulta [Sesiones Host](/es/docs/host) para los conceptos y [Instalar Connect para Host](/es/docs/host/getting-started) para la configuración desde la app.
+
+<ConnectDownload />
+
+Nimote Connect se conecta al ordenador mediante OpenSSH. Antes de empezar, confirma que el ordenador ha iniciado sesión, que OpenSSH Server está en ejecución y que puedes iniciar sesión con la misma cuenta desde NimoteCode.
 
 La [página de versiones de Nimote Connect](https://github.com/mobiledevloperlab/nimote-connect/releases) ofrece paquetes CLI estables con Connect y Host para macOS, Linux y Windows en arm64 y amd64. Usa el paquete y el archivo `.sha256` de la misma versión. Elige `darwin-arm64` para Apple silicon, `darwin-amd64` para Intel Mac, `linux-amd64` para Linux x86_64, `linux-arm64` para Linux aarch64, `windows-amd64` para Windows x64 o `windows-arm64` para Windows ARM. La versión pública actual contiene paquetes CLI.
 

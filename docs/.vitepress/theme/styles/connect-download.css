@@ -1,0 +1,39 @@
+/* Download-first entry for the Nimote Connect guide. */
+.vp-doc .connect-download { margin: 20px 0 40px; border: 1px solid var(--nimote-border-strong); border-radius: var(--nimote-radius-lg); overflow: hidden; background: var(--nimote-bg); }
+.vp-doc .connect-download-main { padding: 28px; background: var(--nimote-bg-subtle); }
+.vp-doc .connect-download-label { margin: 0 0 10px; color: var(--nimote-link); font-size: 12px; font-weight: 600; letter-spacing: 0.01em; }
+.vp-doc .connect-download-main h3 { margin: 0 0 10px; border: 0; padding: 0; font-size: clamp(22px, 3vw, 28px); line-height: 1.25; }
+.vp-doc .connect-download-intro { max-width: 72ch; margin: 0; color: var(--nimote-text-secondary); }
+.vp-doc .connect-download-version { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; margin: 16px 0 0; font-size: 13px; color: var(--nimote-text-secondary); }
+.vp-doc .connect-download-version strong { color: var(--nimote-text); font-size: 15px; }
+.vp-doc .connect-download-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 18px; }
+.vp-doc a.connect-download-primary { display: inline-flex; justify-content: center; align-items: center; gap: 10px; min-height: 48px; padding: 10px 24px; border-radius: var(--nimote-radius-sm); background: var(--nimote-action); color: var(--nimote-on-action); font-size: 16px; font-weight: 600; line-height: 1.5; text-decoration: none; }
+.vp-doc a.connect-download-primary:hover { background: var(--nimote-action-hover); }
+.vp-doc a.connect-download-secondary { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; }
+.connect-download-platforms { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--nimote-border); }
+.connect-download-platforms > article { min-width: 0; padding: 22px 20px 24px; }
+.connect-download-platforms > article + article { border-left: 1px solid var(--nimote-border); }
+.vp-doc .connect-download-platforms h4 { margin: 0 0 6px; border: 0; padding: 0; font-size: 18px; }
+.vp-doc .connect-download-hint { margin: 0 0 12px; color: var(--nimote-text-secondary); font-size: 13px; }
+.vp-doc a.connect-download-asset { display: flex; flex-direction: column; gap: 2px; margin-top: 8px; padding: 10px 12px; border: 1px solid var(--nimote-border); border-radius: var(--nimote-radius-sm); color: inherit; text-decoration: none; transition: border-color 0.15s ease, background-color 0.15s ease; }
+.vp-doc a.connect-download-asset:hover { border-color: var(--nimote-link); background: var(--nimote-bg-subtle); }
+.connect-download-asset > span { color: var(--nimote-text); font-size: 14px; font-weight: 600; }
+.connect-download-asset > small { color: var(--nimote-text-secondary); font-size: 12px; word-break: break-all; }
+.vp-doc .connect-download-notes { padding: 18px 24px; border-top: 1px solid var(--nimote-border); }
+.vp-doc .connect-download-notes p { margin: 0; color: var(--nimote-text-secondary); font-size: 13px; }
+.vp-doc .connect-download-notes p + p { margin-top: 8px; }
+.vp-doc .connect-download-notes strong { color: var(--nimote-text); }
+.vp-doc .connect-download-recommended { padding: 18px 24px; border-top: 1px solid var(--nimote-border); background: var(--nimote-bg-subtle); }
+.vp-doc .connect-download-recommended strong { display: block; margin-bottom: 4px; font-size: 14px; }
+.vp-doc .connect-download-recommended p { margin: 0 0 8px; color: var(--nimote-text-secondary); font-size: 13px; }
+.vp-doc .connect-download-recommended a { display: inline-flex; align-items: center; min-height: 40px; font-size: 14px; }
+.vp-doc .connect-download-all { margin: 0; padding: 0 24px 20px; color: var(--nimote-text-secondary); font-size: 12px; }
+@media (max-width: 719px) {
+  .vp-doc .connect-download-main { padding: 20px; }
+  .vp-doc a.connect-download-primary { display: flex; width: 100%; padding-inline: 16px; }
+  .connect-download-platforms { grid-template-columns: minmax(0, 1fr); }
+  .connect-download-platforms > article { padding: 18px 20px; }
+  .connect-download-platforms > article + article { border-left: 0; border-top: 1px solid var(--nimote-border); }
+  .vp-doc .connect-download-notes, .vp-doc .connect-download-recommended { padding: 16px 20px; }
+  .vp-doc .connect-download-all { padding: 0 20px 18px; }
+}

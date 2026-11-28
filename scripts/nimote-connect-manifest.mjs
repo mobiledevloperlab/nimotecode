@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url'
 const repository = 'mobiledevloperlab/nimote-connect'
 const releasesApi = `https://api.github.com/repos/${repository}/releases`
 const manifestPath = fileURLToPath(new URL('../docs/public/downloads/nimote-connect/releases.json', import.meta.url))
+const themeManifestPath = fileURLToPath(new URL('../docs/.vitepress/theme/data/nimote-connect-releases.json', import.meta.url))
 const stableTag = /^v((?:0|[1-9]\d*)(?:\.(?:0|[1-9]\d*)){2})$/
 const archiveName = /^nimote-connect-(commercial-)?(\d+\.\d+\.\d+)-(darwin|linux|windows)-(amd64|arm64)\.(tar\.gz|zip)$/
 const sha256 = /^[a-f0-9]{64}$/
@@ -143,6 +144,9 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     const [command, file = manifestPath] = process.argv.slice(2)
     if (command === 'refresh') {
       const manifest = await refreshManifest(file, { token: process.env.NIMOTE_CONNECT_RELEASES_TOKEN })
+      if (resolve(file) === resolve(manifestPath)) {
+        await writeFile(themeManifestPath, JSON.stringify(manifest, null, 2) + '\n')
+      }
       console.log(`Generated ${file} with ${manifest.packages.length} stable packages`)
     } else if (command === 'check') {
       validateManifest(JSON.parse(await readFile(file, 'utf8')))

@@ -5,7 +5,7 @@ description: "Nimote Connect の対応パッケージ、セットアップ、CLI
 
 # Nimote Connect のセットアップ
 
-開発マシンで SSH 接続を選びます。ペアリング済みのマシンには Nimote Connect のネットワーク経路を利用できます。NimoteHost は独立して動作し、認証済みの SSH 接続を通じて高度な機能を提供します。
+Nimote Connect は、パソコンの SSH サーバーへの管理されたネットワーク経路を提供します。NimoteCode の **Connect / Tailscale** 一覧で、この管理経路からペアリング済みのパソコンを選ぶときにインストールします。既存の SSH アドレス（個人用 Tailscale IP や MagicDNS 名を含む）に接続できる場合は、Connect なしで直接 SSH を利用できます。NimoteHost は独立して動作し、認証済みの SSH 接続を通じて高度な機能を提供します。
 
 Android と iOS で管理された Connect 経路からペアリング済み PC を選ぶには Pro が必要です。直接 SSH と個人用 Tailscale には Connect も Pro も不要です。
 
@@ -20,7 +20,11 @@ Connect は PC の SSH サーバーまでの通信経路です。接続後はリ
 | Connect のペアリング済み PC 選択に必要 | 必要 | 不要 |
 | 管理対象 Host セッションに必要 | パッケージには含まれるが、既存 SSH 経路があれば Connect 経路は任意 | 必要 |
 
-パッケージをインストールしても Connect 経路の利用は強制されません。既存の SSH 経路から同梱 Host を使用できます。概念は [Host セッション](/ja/docs/host)、アプリからの導入は [Host 向け Connect のインストール](/ja/docs/host/getting-started)を参照してください。
+パッケージをインストールしても Connect の管理経路の利用は強制されません。既存の SSH 経路から同梱 Host を使用できます。概念は [Host セッション](/ja/docs/host)、アプリからの導入は [Host 向け Connect のインストール](/ja/docs/host/getting-started)を参照してください。
+
+<ConnectDownload />
+
+Nimote Connect は OpenSSH 経由でパソコンに接続します。開始前に、パソコンにサインイン済みで、OpenSSH Server が動作し、同じアカウントで NimoteCode からサインインできることを確認してください。
 
 [Nimote Connect のリリースページ](https://github.com/mobiledevloperlab/nimote-connect/releases)では macOS、Linux、Windows の arm64／amd64 向けに Connect と Host を含む安定版 CLI を配布しています。同じリリースのパッケージと `.sha256` ファイルを使用してください。Apple silicon は `darwin-arm64`、Intel Mac は `darwin-amd64`、Linux x86_64 は `linux-amd64`、Linux aarch64 は `linux-arm64`、Windows x64 は `windows-amd64`、Windows ARM は `windows-arm64` を選びます。現在の公開版は CLI パッケージです。
 

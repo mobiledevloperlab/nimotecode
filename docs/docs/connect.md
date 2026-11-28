@@ -5,11 +5,11 @@ description: "Choose the correct Nimote Connect package for macOS, Linux or Wind
 
 # Nimote Connect: download and setup
 
-Nimote Connect supplies a network route to the computer's SSH server. It is required when you choose a paired computer from NimoteCode's **Connect / Tailscale** list. You do not need it for direct SSH to an address you already control, including your own Tailscale IP or MagicDNS name.
+Nimote Connect supplies a managed network route to the computer's SSH server. Install it on the computer when you want to select that paired computer through the managed route in NimoteCode's **Connect / Tailscale** list. If you already have a reachable SSH address, including your own Tailscale IP or MagicDNS name, you can use SSH directly without Connect.
 
 Selecting a paired computer through managed Connect routing requires Pro on Android and iOS. Direct SSH and personal Tailscale do not require Connect or Pro.
 
-The package also installs NimoteHost. Host provides persistent tasks and Agent sessions after SSH authentication, but it is not required for public SSH or Terminal access.
+The package also installs NimoteHost. Host provides persistent tasks and Agent sessions after SSH authentication, but it is not required for SSH or Terminal access.
 
 | Feature | Connect | Host |
 | --- | --- | --- |
@@ -18,9 +18,11 @@ The package also installs NimoteHost. Host provides persistent tasks and Agent s
 | Required when selecting a paired Connect computer | Yes | No |
 | Required for managed Host sessions | The bundle installs it; the network route remains optional if SSH is already reachable | Yes |
 
-Installing the bundle does not force you to use the Connect route: you can use its Host service over an SSH path you already control. For Host concepts and workflows, see [Host sessions](/docs/host); for app-guided setup, see [Install Nimote Connect for Host](/docs/host/getting-started).
+Installing the bundle does not force you to use the managed Connect route: you can use its Host service over an SSH path you already control. For Host concepts and workflows, see [Host sessions](/docs/host); for app-guided setup, see [Install Nimote Connect for Host](/docs/host/getting-started).
 
 ## 1. Prepare the computer
+
+Nimote Connect reaches the computer over OpenSSH. Before you begin, confirm that the computer is signed in, OpenSSH Server is running, and you can sign in to it with the same account from NimoteCode.
 
 - **macOS:** sign in to the graphical desktop, then enable **System Settings → General → Sharing → Remote Login**.
 - **Linux:** use an account with a systemd user session and make sure OpenSSH Server is running.
@@ -30,18 +32,9 @@ Install Connect as that signed-in user. Do not use `sudo` on macOS or Linux, and
 
 ## 2. Download the correct package
 
-Open the [official Nimote Connect releases](https://github.com/mobiledevloperlab/nimote-connect/releases) and download the archive and its matching `.sha256` file from the same release.
+<ConnectDownload />
 
-| Computer | Archive suffix |
-| --- | --- |
-| Apple silicon Mac | `darwin-arm64.tar.gz` |
-| Intel Mac | `darwin-amd64.tar.gz` |
-| Linux `x86_64` | `linux-amd64.tar.gz` |
-| Linux `aarch64` or `arm64` | `linux-arm64.tar.gz` |
-| Windows on x64 | `windows-amd64.zip` |
-| Windows on ARM64 | `windows-arm64.zip` |
-
-The current stable release contains CLI packages for all six targets. A desktop GUI is available only when a release explicitly includes a matching `commercial` package; do not expect a GUI in a CLI archive.
+If you choose manually, the archive name contains one of these target suffixes: `darwin-arm64`, `darwin-amd64`, `linux-amd64`, `linux-arm64`, `windows-amd64` or `windows-arm64`. Keep the archive and its matching `.sha256` file in the same folder.
 
 ## 3. Verify and extract the archive
 

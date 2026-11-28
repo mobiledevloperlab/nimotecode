@@ -1,15 +1,15 @@
 ---
 title: "Nimote Connect 下载、安装与升级"
-description: "为 macOS、Linux 或 Windows 选择并校验正确的 Nimote Connect 安装包，完成安装、绑定和公网连接。"
+description: "为 macOS、Linux 或 Windows 选择并校验正确的 Nimote Connect 安装包，完成安装、绑定和远程访问。"
 ---
 
 # Nimote Connect 下载、安装与升级
 
-Nimote Connect 提供通往电脑 SSH 服务的网络路径。在 NimoteCode 的 **Connect / Tailscale** 列表中选择已绑定电脑时，必须安装它。如果你已有可访问的 SSH 地址，或自己配置了 Tailscale IP / MagicDNS，可直接使用 SSH，不需要 Connect。
+Nimote Connect 提供通往电脑 SSH 服务的托管网络路径。若要在 NimoteCode 的 **Connect / Tailscale** 列表中选择通过这条托管路径连接的已绑定电脑，需要在电脑上安装它。如果你已有可访问的 SSH 地址，或自己配置了 Tailscale IP / MagicDNS，可直接使用 SSH，不需要 Connect。
 
 在 Android 和 iOS 上，通过 Nimote Connect 托管路径选择已绑定电脑需要 Pro；直连 SSH 和个人 Tailscale 不需要 Connect 或 Pro。
 
-安装包还会部署 NimoteHost。Host 用于 SSH 认证后的持久任务和 Agent 会话，但不是公网 SSH 或终端的前提。
+安装包还会部署 NimoteHost。Host 用于 SSH 认证后的持久任务和 Agent 会话，但并不是通过 SSH 或终端访问电脑的前提。
 
 | 功能 | Connect | Host |
 | --- | --- | --- |
@@ -18,30 +18,23 @@ Nimote Connect 提供通往电脑 SSH 服务的网络路径。在 NimoteCode 的
 | 从 Connect 列表选择已绑定电脑是否需要 | 需要 | 不需要 |
 | 使用托管 Host 会话是否需要 | 安装包会部署，但已有 SSH 可达路径时无需启用 Connect 路径 | 需要 |
 
-安装整个包不代表必须启用 Connect 公网路径：你可以通过自己已有的 SSH 路径使用其中的 Host 服务。概念与使用场景参阅 [Host 会话](/zh/docs/host)，App 引导安装参阅 [为 Host 安装 Nimote Connect](/zh/docs/host/getting-started)。
+安装整个包不代表必须启用 Connect 托管路径：你可以通过自己已有的 SSH 路径使用其中的 Host 服务。概念与使用场景参阅 [Host 会话](/zh/docs/host)，App 引导安装参阅 [为 Host 安装 Nimote Connect](/zh/docs/host/getting-started)。
 
 ## 1. 准备电脑
 
-- **macOS：**登录图形桌面，然后在「系统设置 → 通用 → 共享」开启「远程登录」。
-- **Linux：**使用具有 systemd 用户会话的账号，并确认 OpenSSH Server 已运行。
-- **Windows：**正常登录系统，并确认 OpenSSH Server 正在监听 TCP 22；需要时参阅 [Windows SSH 配置](/zh/docs/windows-ssh-sftp)。
+Nimote Connect 通过 OpenSSH 连接电脑。开始前，请确认这台电脑已登录、OpenSSH Server 可用，并且你能在 NimoteCode 中用同一账号登录。
+
+- **macOS**：登录图形桌面，然后在「系统设置 → 通用 → 共享」开启「远程登录」。
+- **Linux**：使用具有 systemd 用户会话的账号，并确认 OpenSSH Server 已运行。
+- **Windows**：正常登录系统，并确认 OpenSSH Server 正在监听 TCP 22；需要时参阅 [Windows SSH 配置](/zh/docs/windows-ssh-sftp)。
 
 请始终使用这个已登录用户安装。macOS / Linux 不要使用 `sudo`；Windows 不要切换到另一个管理员账号运行安装器。
 
 ## 2. 下载正确的安装包
 
-打开 [Nimote Connect 官方发布页](https://github.com/mobiledevloperlab/nimote-connect/releases)，从同一个版本下载压缩包及其同名 `.sha256` 文件。
+<ConnectDownload />
 
-| 电脑 | 安装包后缀 |
-| --- | --- |
-| Apple 芯片 Mac | `darwin-arm64.tar.gz` |
-| Intel Mac | `darwin-amd64.tar.gz` |
-| `x86_64` Linux | `linux-amd64.tar.gz` |
-| `aarch64` / `arm64` Linux | `linux-arm64.tar.gz` |
-| x64 Windows | `windows-amd64.zip` |
-| ARM64 Windows | `windows-arm64.zip` |
-
-当前正式版本为以上六个平台提供 CLI 包。只有发布页明确提供对应的 `commercial` 包时才包含桌面 GUI；不要在 CLI 压缩包中寻找 GUI。
+手动选择时，文件名包含以下平台与架构标识：`darwin-arm64`、`darwin-amd64`、`linux-amd64`、`linux-arm64`、`windows-amd64`、`windows-arm64`。请把压缩包和同名 `.sha256` 文件放在同一目录。
 
 ## 3. 校验并解压
 
@@ -85,7 +78,7 @@ Windows：在解压后包含 `install.ps1` 的目录打开 PowerShell，以当�
 
 需要登录时，安装器会显示设备码。请在 NimoteCode 中使用拥有这台电脑的账号批准该设备码。
 
-## 5. 开启公网连接并验证
+## 5. 开启远程访问并验证
 
 macOS / Linux 安装后的命令为 `~/.local/bin/nimoteconn`。Windows 程序为 `%LOCALAPPDATA%\NimoteConnect\nimoteconn.exe`，它可能不在 `PATH` 中。
 
@@ -107,7 +100,7 @@ Windows PowerShell：
 
 等待 `remote-access status` 显示电脑已经就绪或注册成功。然后在 NimoteCode 中打开 **开发主机 → Connect / Tailscale**，选择电脑并使用这台电脑的 SSH 账号认证；首次连接请核对 SSH 主机指纹。
 
-如果所选版本包含可选桌面程序，macOS 可打开 `~/Applications/NimoteConn.app`，Linux 可运行 `~/.local/bin/nimoteconn gui --connect`。GUI 和 CLI 操作的是同一用户的公网连接开关。当前公开的 Windows 包只有 CLI。
+如果所选版本包含可选桌面程序，macOS 可打开 `~/Applications/NimoteConn.app`，Linux 可运行 `~/.local/bin/nimoteconn gui --connect`。GUI 和 CLI 操作的是同一用户的远程访问开关。当前公开的 Windows 包只有 CLI。
 
 ## 常用命令
 
@@ -115,9 +108,9 @@ Windows PowerShell：
 | --- | --- |
 | `nimoteconn status` | 查看 Connect 后台服务 |
 | `nimoteconn host status` | 查看随包安装的 Host 服务 |
-| `nimoteconn remote-access status` | 查看注册和公网连接状态 |
-| `nimoteconn remote-access enable` | 开启公网连接 |
-| `nimoteconn remote-access disable` | 关闭公网连接 |
+| `nimoteconn remote-access status` | 查看注册和远程访问状态 |
+| `nimoteconn remote-access enable` | 开启远程访问 |
+| `nimoteconn remote-access disable` | 关闭远程访问 |
 | `nimoteconn doctor` | 检查版本、SSH 端口和服务状态 |
 | `nimoteconn restart` | 配置变化后重启 Connect |
 | `nimoteconn logout` | 解除这台电脑的账号绑定 |

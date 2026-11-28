@@ -5,7 +5,7 @@ description: "Nimote Connect 패키지 선택, GUI와 CLI 설치, 원격 접속 
 
 # Nimote Connect 설치
 
-개발 머신에서 SSH 연결을 선택합니다. 페어링된 기기는 Nimote Connect를 네트워크 경로로 사용할 수 있습니다. NimoteHost는 독립적으로 실행되며 인증된 SSH 연결을 통해 고급 기능을 제공합니다.
+Nimote Connect는 컴퓨터의 SSH 서버로 이어지는 관리형 네트워크 경로를 제공합니다. NimoteCode의 **Connect / Tailscale** 목록에서 이 관리형 경로로 페어링된 컴퓨터를 선택할 때 설치합니다. 이미 접속 가능한 SSH 주소(개인 Tailscale IP 또는 MagicDNS 이름 포함)가 있다면 Connect 없이 직접 SSH를 사용할 수 있습니다. NimoteHost는 독립적으로 실행되며 인증된 SSH 연결을 통해 고급 기능을 제공합니다.
 
 Android와 iOS에서 관리형 Connect 경로로 페어링된 컴퓨터를 선택하려면 Pro가 필요합니다. 직접 SSH와 개인 Tailscale에는 Connect나 Pro가 필요하지 않습니다.
 
@@ -20,7 +20,11 @@ Connect는 컴퓨터의 SSH 서버까지 연결 경로를 제공합니다. 연�
 | Connect의 연결된 컴퓨터 선택에 필요 | 필요 | 불필요 |
 | 관리형 Host 세션에 필요 | 패키지에 포함되지만 기존 SSH 경로가 있으면 Connect 경로는 선택 사항 | 필요 |
 
-패키지를 설치해도 Connect 경로 사용이 강제되지 않습니다. 기존 SSH 경로를 통해 함께 설치된 Host를 사용할 수 있습니다. 개념은 [Host 세션](/ko/docs/host), 앱 설치 과정은 [Host용 Connect 설치](/ko/docs/host/getting-started)를 확인하세요.
+패키지를 설치해도 Connect 관리형 경로 사용이 강제되지 않습니다. 기존 SSH 경로를 통해 함께 설치된 Host를 사용할 수 있습니다. 개념은 [Host 세션](/ko/docs/host), 앱 설치 과정은 [Host용 Connect 설치](/ko/docs/host/getting-started)를 확인하세요.
+
+<ConnectDownload />
+
+Nimote Connect는 OpenSSH를 통해 컴퓨터에 연결합니다. 시작하기 전에 컴퓨터에 로그인되어 있고 OpenSSH Server가 실행 중이며, 같은 계정으로 NimoteCode에서 로그인할 수 있는지 확인하세요.
 
 [Nimote Connect 릴리스 페이지](https://github.com/mobiledevloperlab/nimote-connect/releases)에서 macOS, Linux, Windows의 arm64와 amd64용 안정판 CLI를 제공합니다. Connect와 Host가 포함됩니다. 같은 릴리스의 패키지와 `.sha256` 파일을 사용하세요. Apple silicon은 `darwin-arm64`, Intel Mac은 `darwin-amd64`, Linux x86_64은 `linux-amd64`, Linux aarch64는 `linux-arm64`, Windows x64는 `windows-amd64`, Windows ARM은 `windows-arm64`를 선택합니다. 현재 공개 릴리스는 CLI 패키지입니다.
 

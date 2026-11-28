@@ -72,6 +72,10 @@ if (englishHost.includes('There is no additional Nimote account, public relay'))
 }
 
 const manifest = JSON.parse(readFileSync(resolve('docs/public/downloads/nimote-connect/releases.json'), 'utf8'))
+const themeManifest = JSON.parse(readFileSync(resolve('docs/.vitepress/theme/data/nimote-connect-releases.json'), 'utf8'))
+if (JSON.stringify(themeManifest) !== JSON.stringify(manifest)) {
+  failures.push('docs/.vitepress/theme/data/nimote-connect-releases.json: stale generated copy; run `node scripts/nimote-connect-manifest.mjs refresh`')
+}
 const versions = manifest.packages
   .filter(({ packageType }) => packageType === 'cli')
   .map(({ version }) => version)
