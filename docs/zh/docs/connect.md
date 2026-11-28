@@ -1,65 +1,124 @@
 ---
 title: "Nimote Connect 下载、安装与升级"
-description: "按系统选择 Nimote Connect 安装包，部署图形界面或命令行，绑定电脑并开启公网连接。"
+description: "为 macOS、Linux 或 Windows 选择并校验正确的 Nimote Connect 安装包，完成安装、绑定和公网连接。"
 ---
 
 # Nimote Connect 下载、安装与升级
 
-在开发主机中选择 SSH 连接。已配对设备可通过 Nimote Connect 获取网络路径。NimoteHost 可独立运行，通过已认证的 SSH 提供高级执行能力。
+Nimote Connect 提供通往电脑 SSH 服务的网络路径。在 NimoteCode 的 **Connect / Tailscale** 列表中选择已绑定电脑时，必须安装它。如果你已有可访问的 SSH 地址，或自己配置了 Tailscale IP / MagicDNS，可直接使用 SSH，不需要 Connect。
 
-**使用 NimoteCode「Connect / Tailscale」设备列表里的 Nimote 公网连接，电脑必须先安装并绑定 Nimote Connect。** 如果你已有可访问的 SSH 地址，或自己配置了 Tailscale IP / MagicDNS，可以直接选择「SSH」，无需安装 Connect。只有 NimoteHost 不会自动提供公网隧道或出现在设备列表中。
+安装包还会部署 NimoteHost。Host 用于 SSH 认证后的持久任务和 Agent 会话，但不是公网 SSH 或终端的前提。
 
-Connect 提供的是通往电脑 **SSH 服务的公网路径**。SSH 认证成功后，可在 NimoteCode 打开远程工作区、浏览和编辑文件、使用 SSH 终端，以及该 SSH 账号可用的其他远程工具。**NimoteHost 会话不是公网 SSH 或终端的前提**；它是持久任务和 Agent 会话等功能的独立选择。当前商业安装包同时包含 Host 服务，只是打包方式，不代表 Connect 只能用于 Host。
+## 1. 准备电脑
 
-## 从哪里下载
+- **macOS：**登录图形桌面，然后在「系统设置 → 通用 → 共享」开启「远程登录」。
+- **Linux：**使用具有 systemd 用户会话的账号，并确认 OpenSSH Server 已运行。
+- **Windows：**正常登录系统，并确认 OpenSSH Server 正在监听 TCP 22；需要时参阅 [Windows SSH 配置](/zh/docs/windows-ssh-sftp)。
 
-[Nimote Connect 发布页](https://github.com/mobiledevloperlab/nimote-connect/releases)提供 macOS、Linux 和 Windows 的 arm64 与 amd64 正式 CLI 安装包，每个包都包含 Connect 和 Host。只有对应系统和架构发布桌面包时，才有 GUI 选项。
+请始终使用这个已登录用户安装。macOS / Linux 不要使用 `sudo`；Windows 不要切换到另一个管理员账号运行安装器。
 
-| 电脑 | 安装包与界面 | 前提 |
-| --- | --- | --- |
-| macOS Intel / Apple 芯片 | `darwin-amd64` / `darwin-arm64` tarball；CLI，图形界面以实际发布包为准 | 已登录图形用户；在「系统设置 → 通用 → 共享」开启「远程登录」 |
-| Linux x64 / ARM64 | `linux-amd64` / `linux-arm64` tarball；CLI，图形界面以该发行包实际内容为准 | systemd 用户会话和已启动的 OpenSSH 服务 |
-| Windows x64 / ARM64 | CLI ZIP；在 Windows 电脑上手动安装 | 已登录用户和监听 TCP 22 的 OpenSSH Server |
+## 2. 下载正确的安装包
 
-请使用同一版本的安装包和 SHA-256 校验文件。公网访问需要兼容的 NimoteCode 客户端和设备绑定。
+打开 [Nimote Connect 官方发布页](https://github.com/mobiledevloperlab/nimote-connect/releases)，从同一个版本下载压缩包及其同名 `.sha256` 文件。
 
-## 安装与绑定
+| 电脑 | 安装包后缀 |
+| --- | --- |
+| Apple 芯片 Mac | `darwin-arm64.tar.gz` |
+| Intel Mac | `darwin-amd64.tar.gz` |
+| `x86_64` Linux | `linux-amd64.tar.gz` |
+| `aarch64` / `arm64` Linux | `linux-arm64.tar.gz` |
+| x64 Windows | `windows-amd64.zip` |
+| ARM64 Windows | `windows-arm64.zip` |
 
-macOS / Linux：完整解压商业包，在解压目录以将来运行服务的**同一普通用户**执行，不要用 `sudo`：
+当前正式版本为以上六个平台提供 CLI 包。只有发布页明确提供对应的 `commercial` 包时才包含桌面 GUI；不要在 CLI 压缩包中寻找 GUI。
+
+## 3. 校验并解压
+
+下载目录只保留所选压缩包及其 `.sha256` 文件。macOS 终端运行：
+
+```sh
+shasum -a 256 -c nimote-connect-*-darwin-*.tar.gz.sha256
+```
+
+Linux：
+
+```sh
+sha256sum -c nimote-connect-*-linux-*.tar.gz.sha256
+```
+
+只有结果末尾显示 `OK` 才继续，然后完整解压压缩包。Windows 请在下载目录打开 PowerShell：
+
+```powershell
+$archives = @(Get-ChildItem ".\nimote-connect-*-windows-*.zip")
+if ($archives.Count -ne 1) { throw "此目录必须只保留一个 Nimote Connect ZIP" }
+$archive = $archives[0]
+$expected = (Get-Content "$($archive.FullName).sha256").Split()[0]
+$actual = (Get-FileHash $archive.FullName -Algorithm SHA256).Hash
+if ($actual -ine $expected) { throw "SHA-256 校验失败" }
+Expand-Archive $archive.FullName -DestinationPath . -Force
+```
+
+## 4. 安装并绑定
+
+macOS / Linux：在解压后包含 `install.sh` 的目录打开终端，以普通用户运行：
 
 ```sh
 ./install.sh
 ```
 
-Windows：解压 CLI ZIP，以当前登录用户在 PowerShell 执行：
+Windows：在解压后包含 `install.ps1` 的目录打开 PowerShell，以当前登录用户运行：
 
 ```powershell
 .\install.ps1
 ```
 
-当前商业包会一起部署 Connect 和商业版 Host，但 Connect 的公网 SSH 不需要进入 NimoteHost 会话。按显示的设备码在 NimoteCode 中登录并批准绑定。macOS 可打开 `~/Applications/NimoteConn.app`；Linux 如果该包包含图形界面，可运行 `~/.local/bin/nimoteconn`。进入 **NimoteConn → Connect → 公网连接**，点击**启用公网连接**。公网连接默认关闭；等待状态变为**已上线**，再到 NimoteCode 的 **Connect / Tailscale** 标签选择电脑，使用该电脑的 SSH 账号认证。之后可按需要打开远程工作区或终端；NimoteHost 会话是另一项可选功能。首次连接还需核对 SSH 主机指纹。
+需要登录时，安装器会显示设备码。请在 NimoteCode 中使用拥有这台电脑的账号批准该设备码。
 
-### 只用 CLI 时
+## 5. 开启公网连接并验证
 
-macOS / Linux 的命令位于 `~/.local/bin/nimoteconnect`；Windows 的程序位于 `%LOCALAPPDATA%\NimoteConnect\nimote-connect.exe`。下表以 macOS / Linux 的 `nimoteconnect` 命令名表示：
+macOS / Linux 安装后的命令为 `~/.local/bin/nimoteconn`。Windows 程序为 `%LOCALAPPDATA%\NimoteConnect\nimoteconn.exe`，它可能不在 `PATH` 中。
+
+macOS / Linux：
+
+```sh
+~/.local/bin/nimoteconn remote-access enable
+~/.local/bin/nimoteconn remote-access status
+~/.local/bin/nimoteconn doctor
+```
+
+Windows PowerShell：
+
+```powershell
+& "$env:LOCALAPPDATA\NimoteConnect\nimoteconn.exe" remote-access enable
+& "$env:LOCALAPPDATA\NimoteConnect\nimoteconn.exe" remote-access status
+& "$env:LOCALAPPDATA\NimoteConnect\nimoteconn.exe" doctor
+```
+
+等待 `remote-access status` 显示电脑已经就绪或注册成功。然后在 NimoteCode 中打开 **开发主机 → Connect / Tailscale**，选择电脑并使用这台电脑的 SSH 账号认证；首次连接请核对 SSH 主机指纹。
+
+如果所选版本包含可选桌面程序，macOS 可打开 `~/Applications/NimoteConn.app`，Linux 可运行 `~/.local/bin/nimoteconn gui --connect`。GUI 和 CLI 操作的是同一用户的公网连接开关。当前公开的 Windows 包只有 CLI。
+
+## 常用命令
 
 | 命令 | 作用 |
 | --- | --- |
-| `nimoteconnect status` | 查看 Connect 后台服务 |
-| `nimoteconnect host status` | 查看随包安装的 Host 服务 |
-| `nimoteconnect remote-access status` | 查看公网连接是关闭、注册中还是已上线 |
-| `nimoteconnect remote-access enable` | 明确启用公网连接 |
-| `nimoteconnect remote-access disable` | 关闭公网连接 |
-| `nimoteconnect doctor` | 查看本机版本、后台服务和 SSH 端口等诊断 |
-| `nimoteconnect restart` | 重启 Connect |
-| `nimoteconnect logout` | 解除这台电脑的账户绑定 |
+| `nimoteconn status` | 查看 Connect 后台服务 |
+| `nimoteconn host status` | 查看随包安装的 Host 服务 |
+| `nimoteconn remote-access status` | 查看注册和公网连接状态 |
+| `nimoteconn remote-access enable` | 开启公网连接 |
+| `nimoteconn remote-access disable` | 关闭公网连接 |
+| `nimoteconn doctor` | 检查版本、SSH 端口和服务状态 |
+| `nimoteconn restart` | 配置变化后重启 Connect |
+| `nimoteconn logout` | 解除这台电脑的账号绑定 |
 
-Windows PowerShell 中，把表里的 `nimoteconnect` 换成 `& "$env:LOCALAPPDATA\NimoteConnect\nimote-connect.exe"`。CLI 和 GUI 操作的是同一用户的公网连接开关。如果设备没出现，先检查 `remote-access status`、SSH 服务、绑定账号和网络状态。
+Windows PowerShell 中，把 `nimoteconn` 换成 `& "$env:LOCALAPPDATA\NimoteConnect\nimoteconn.exe"`。
 
-## 已有 SSH 入口时部署，以及后续升级
+## 远程安装、升级与卸载
 
-macOS 和 Linux 可先在 NimoteCode 建立 SSH 连接，再进入 **开发主机 → Host → 安装 Nimote Connect**，也可以从 **Connect / Tailscale** 打开安装入口。向导从 nimotecode.com 读取正式发行清单，从 GitHub 下载并校验安装包。出现配对提示时按提示批准。Windows 请按上方步骤手动安装。首次使用公网连接前，需要通过已有 SSH 入口安装，或直接在电脑上安装并绑定。
+macOS / Linux 如果已经能通过 SSH 访问，可先在 NimoteCode 中连接，再选择 **开发主机 → Host → 安装 Nimote Connect**，也可以使用 **Connect / Tailscale** 下的安装入口。向导会从 nimotecode.com 读取正式发行清单，选择匹配的安装包，再从 GitHub 下载并校验。Windows 目前不支持自动远程安装，请使用上面的 PowerShell 步骤。
 
-手动升级时，下载并校验新版本的对应商业包，完整解压后使用**原安装用户**重新运行 `./install.sh`（Windows：`.\install.ps1`）。先让正在运行的 Host 任务结束。升级会保留设备绑定和 Host 数据。已绑定的 macOS / Linux 主机可用 `./install.sh --skip-login`；Windows 可加 `-SkipLogin`。完成后依次检查 `nimoteconnect status`、`nimoteconnect host status` 和 `nimoteconnect remote-access status`。卸载则在安装包目录运行 `./install.sh --uninstall`（Windows：`.\install.ps1 -Uninstall`）。
+升级时，下载并校验同一平台的新版本，完整解压后使用原安装用户重新运行安装器。请先结束正在运行的 Host 任务；设备绑定和 Host 数据会保留。已绑定电脑可在 macOS / Linux 使用 `./install.sh --skip-login`，Windows 使用 `.\install.ps1 -SkipLogin`。
 
-如何在 App 内使用随包安装的服务，请参阅 [Host 安装说明](/zh/docs/host/getting-started)。
+卸载两个服务和程序：macOS / Linux 在解压目录运行 `./install.sh --uninstall`；Windows 运行 `.\install.ps1 -Uninstall`。
+
+如何使用随包安装的 Host，请参阅 [Host 安装说明](/zh/docs/host/getting-started)。

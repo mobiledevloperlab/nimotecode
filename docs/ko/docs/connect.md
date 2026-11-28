@@ -11,12 +11,14 @@ NimoteCode의 연결된 기기 목록에서 공용 네트워크로 접속하려�
 
 Connect는 컴퓨터의 SSH 서버까지 연결 경로를 제공합니다. 연결 후 원격 작업 공간, 파일 및 SSH 터미널을 사용할 수 있습니다. NimoteHost 세션는 지속 작업과 Agent 세션을 위한 별도의 선택 기능이며 공용 SSH나 터미널의 필수 조건이 아닙니다. 현재 상용 패키지에는 Host도 함께 들어 있습니다.
 
-[Nimote Connect 릴리스 페이지](https://github.com/mobiledevloperlab/nimote-connect/releases)에서 macOS, Linux, Windows의 arm64와 amd64용 안정판 CLI를 제공합니다. Connect와 Host가 포함됩니다. 같은 릴리스의 패키지와 SHA-256 파일을 사용하세요.
+[Nimote Connect 릴리스 페이지](https://github.com/mobiledevloperlab/nimote-connect/releases)에서 macOS, Linux, Windows의 arm64와 amd64용 안정판 CLI를 제공합니다. Connect와 Host가 포함됩니다. 같은 릴리스의 패키지와 `.sha256` 파일을 사용하세요. Apple silicon은 `darwin-arm64`, Intel Mac은 `darwin-amd64`, Linux x86_64은 `linux-amd64`, Linux aarch64는 `linux-arm64`, Windows x64는 `windows-amd64`, Windows ARM은 `windows-arm64`를 선택합니다. 현재 공개 릴리스는 CLI 패키지입니다.
 
 지원되는 macOS와 Linux에서는 NimoteCode에서 먼저 SSH로 접속한 뒤 **개발 머신 → Host → Nimote Connect 설치**를 선택하세요. 마법사가 nimotecode.com에서 릴리스 목록을 읽고 GitHub에서 패키지를 내려받아 검증합니다. Windows이거나 마법사를 사용할 수 없다면 수동으로 설치하세요.
 
-macOS / Linux에서는 압축을 풀고 일반 데스크톱 사용자로 `./install.sh`를 실행합니다. Windows PowerShell에서는 `.\install.ps1`을 실행합니다. macOS GUI는 `~/Applications/NimoteConn.app`, Linux GUI가 패키지에 포함된 경우 `~/.local/bin/nimoteconn`입니다. Windows는 CLI만 지원합니다. 컴퓨터에서 OpenSSH를 켜고 기기 연결을 승인한 다음 GUI의 **Connect → Remote access**에서 원격 접속을 활성화하세요. CLI에서는 `nimoteconnect remote-access enable`을 실행합니다.
+macOS에서는 `shasum -a 256 -c nimote-connect-*-darwin-*.tar.gz.sha256`, Linux에서는 `sha256sum -c nimote-connect-*-linux-*.tar.gz.sha256`로 `OK`를 확인한 뒤 압축을 풉니다. Windows에서는 PowerShell의 `Get-FileHash .\nimote-connect-*-windows-*.zip -Algorithm SHA256` 결과를 `.sha256` 파일의 첫 번째 값과 비교하세요.
 
-CLI 명령: `nimoteconnect status`(Connect 상태), `nimoteconnect host status`(Host 상태), `nimoteconnect remote-access status`(원격 접속 상태), `nimoteconnect remote-access disable`(비활성화), `nimoteconnect doctor`(진단), `nimoteconnect restart`(재시작), `nimoteconnect logout`(연결 해제). Windows에서는 `nimoteconnect` 대신 `%LOCALAPPDATA%\NimoteConnect\nimote-connect.exe`를 사용합니다.
+macOS / Linux에서는 압축을 풀고 일반 데스크톱 사용자로 `./install.sh`를 실행합니다. Windows PowerShell에서는 `.\install.ps1`을 실행합니다. 컴퓨터에서 OpenSSH를 켜고 기기 연결을 승인한 다음 `~/.local/bin/nimoteconn remote-access enable`을 실행하세요. GUI가 명시된 패키지에서만 macOS의 `~/Applications/NimoteConn.app` 또는 Linux의 `~/.local/bin/nimoteconn gui --connect`를 사용할 수 있습니다.
+
+CLI 명령: `nimoteconn status`(Connect 상태), `nimoteconn host status`(Host 상태), `nimoteconn remote-access status`(원격 접속 상태), `nimoteconn remote-access disable`(비활성화), `nimoteconn doctor`(진단), `nimoteconn restart`(재시작), `nimoteconn logout`(연결 해제). Windows PowerShell에서는 `nimoteconn` 대신 `& "$env:LOCALAPPDATA\NimoteConnect\nimoteconn.exe"`를 사용합니다. `remote-access status`가 준비 완료 또는 등록됨을 표시하면 NimoteCode의 **Connect / Tailscale**에서 컴퓨터를 선택합니다.
 
 업데이트할 때는 새 패키지의 체크섬을 확인하고 기존 설치 사용자로 설치 프로그램을 다시 실행합니다. 먼저 실행 중인 Host 작업을 마치세요. 기존 연결을 유지하려면 macOS / Linux는 `./install.sh --skip-login`, Windows는 `.\install.ps1 -SkipLogin`을 사용할 수 있습니다. [전체 영어 설치 안내](/docs/connect)를 참고하세요.

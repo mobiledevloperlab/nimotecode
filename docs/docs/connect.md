@@ -1,63 +1,124 @@
 ---
 title: "Nimote Connect: download, install and update"
-description: "Choose a Nimote Connect package, install the desktop or CLI, enable remote access, and update it safely."
+description: "Choose the correct Nimote Connect package for macOS, Linux or Windows, verify it, install it and enable remote access."
 ---
 
 # Nimote Connect: download and setup
 
-In Machines, choose the machine’s SSH connection. A paired device can use Nimote Connect for the network route. NimoteHost runs independently and provides advanced features over authenticated SSH.
+Nimote Connect supplies a network route to the computer's SSH server. It is required when you choose a paired computer from NimoteCode's **Connect / Tailscale** list. You do not need it for direct SSH to an address you already control, including your own Tailscale IP or MagicDNS name.
 
-**Nimote Connect is required for NimoteCode's paired-device public connection.** Direct SSH to an address you already control, including your own Tailscale IP or MagicDNS name, does not require it. NimoteHost alone does not register a device or provide a public tunnel.
+The package also installs NimoteHost. Host provides persistent tasks and Agent sessions after SSH authentication, but it is not required for public SSH or Terminal access.
 
-Connect supplies the **network route to the computer’s SSH server**. With the authenticated SSH connection, NimoteCode can open your remote project in IDE, Terminal or AI. The Host service bundled with Connect keeps supported sessions and tasks running after disconnecting.
+## 1. Prepare the computer
 
-## Download the correct package
+- **macOS:** sign in to the graphical desktop, then enable **System Settings → General → Sharing → Remote Login**.
+- **Linux:** use an account with a systemd user session and make sure OpenSSH Server is running.
+- **Windows:** sign in normally and make sure OpenSSH Server is running on TCP port 22. See [Windows SSH setup](/docs/windows-ssh-sftp) if needed.
 
-The [Nimote Connect release page](https://github.com/mobiledevloperlab/nimote-connect/releases) provides stable CLI packages with Connect and Host for macOS, Linux, and Windows on arm64 and amd64. A GUI option is available only for targets with a matching desktop package in the selected release.
+Install Connect as that signed-in user. Do not use `sudo` on macOS or Linux, and do not run the Windows installer as another administrator account.
 
-| Computer | Package and interface | Requirements |
-| --- | --- | --- |
-| macOS Intel or Apple silicon | `darwin-amd64` or `darwin-arm64` tarball; CLI, with NimoteConn GUI when included | Signed-in graphical user session; enable **System Settings → General → Sharing → Remote Login** |
-| Linux x64 or ARM64 | `linux-amd64` or `linux-arm64` tarball; CLI, with NimoteConn GUI only when included in that release | systemd user session and running OpenSSH server |
-| Windows x64 or ARM64 | CLI ZIP; install directly on Windows | Signed-in user session and running OpenSSH Server on TCP 22 |
+## 2. Download the correct package
 
-Use the package and SHA-256 file from the same release. Public access requires a compatible NimoteCode client and device pairing.
+Open the [official Nimote Connect releases](https://github.com/mobiledevloperlab/nimote-connect/releases) and download the archive and its matching `.sha256` file from the same release.
 
-## Install and pair
+| Computer | Archive suffix |
+| --- | --- |
+| Apple silicon Mac | `darwin-arm64.tar.gz` |
+| Intel Mac | `darwin-amd64.tar.gz` |
+| Linux `x86_64` | `linux-amd64.tar.gz` |
+| Linux `aarch64` or `arm64` | `linux-arm64.tar.gz` |
+| Windows on x64 | `windows-amd64.zip` |
+| Windows on ARM64 | `windows-arm64.zip` |
 
-On macOS or Linux, extract the complete commercial tarball, open a terminal in its extracted directory, and run as the **same desktop user who will own the service** (no `sudo`):
+The current stable release contains CLI packages for all six targets. A desktop GUI is available only when a release explicitly includes a matching `commercial` package; do not expect a GUI in a CLI archive.
+
+## 3. Verify and extract the archive
+
+Keep only the selected archive and its `.sha256` file in the download folder. In Terminal on macOS, run:
+
+```sh
+shasum -a 256 -c nimote-connect-*-darwin-*.tar.gz.sha256
+```
+
+On Linux:
+
+```sh
+sha256sum -c nimote-connect-*-linux-*.tar.gz.sha256
+```
+
+Continue only when the result ends in `OK`, then extract the complete archive. On Windows, open PowerShell in the download folder and run:
+
+```powershell
+$archives = @(Get-ChildItem ".\nimote-connect-*-windows-*.zip")
+if ($archives.Count -ne 1) { throw "Keep exactly one Nimote Connect ZIP in this folder" }
+$archive = $archives[0]
+$expected = (Get-Content "$($archive.FullName).sha256").Split()[0]
+$actual = (Get-FileHash $archive.FullName -Algorithm SHA256).Hash
+if ($actual -ine $expected) { throw "SHA-256 verification failed" }
+Expand-Archive $archive.FullName -DestinationPath . -Force
+```
+
+## 4. Install and pair
+
+Open Terminal in the extracted package directory—the directory that contains `install.sh`—and run on macOS or Linux:
 
 ```sh
 ./install.sh
 ```
 
-The current commercial bundle packages Connect and Host together. Connect's public SSH route works independently of entering NimoteHost sessions. On Windows, extract the CLI ZIP and run in PowerShell as the signed-in user:
+On Windows, open PowerShell in the extracted directory that contains `install.ps1` and run:
 
 ```powershell
 .\install.ps1
 ```
 
-Sign in and approve the computer's pairing code in NimoteCode. On macOS open `~/Applications/NimoteConn.app`; on Linux, if the release includes the desktop app, run `~/.local/bin/nimoteconn`. In **NimoteConn → Connect → Remote access**, select **Enable remote access**. The service starts with public access disabled. Wait for **Online**, then select the computer in **Machines** and authenticate with its SSH account. Choose IDE, Terminal or AI for the project. Verify the SSH host fingerprint on first connection.
+The installer displays a device code when sign-in is required. Approve that code in NimoteCode using the account that should own this computer.
 
-For a CLI-only installation, use these commands from the installed command path (`~/.local/bin/nimoteconnect` on macOS/Linux; `%LOCALAPPDATA%\NimoteConnect\nimote-connect.exe` on Windows):
+## 5. Enable remote access and verify it
+
+The installed command is `~/.local/bin/nimoteconn` on macOS and Linux. On Windows it is `%LOCALAPPDATA%\NimoteConnect\nimoteconn.exe` and may not be on `PATH`.
+
+Run these commands on macOS or Linux:
+
+```sh
+~/.local/bin/nimoteconn remote-access enable
+~/.local/bin/nimoteconn remote-access status
+~/.local/bin/nimoteconn doctor
+```
+
+Run the equivalent commands in Windows PowerShell:
+
+```powershell
+& "$env:LOCALAPPDATA\NimoteConnect\nimoteconn.exe" remote-access enable
+& "$env:LOCALAPPDATA\NimoteConnect\nimoteconn.exe" remote-access status
+& "$env:LOCALAPPDATA\NimoteConnect\nimoteconn.exe" doctor
+```
+
+Wait until `remote-access status` reports that the computer is ready or registered. Then open **Machines → Connect / Tailscale** in NimoteCode, select the computer and authenticate with an SSH account on that computer. Verify the SSH host fingerprint on the first connection.
+
+If the selected release includes the optional desktop app, open `~/Applications/NimoteConn.app` on macOS or run `~/.local/bin/nimoteconn gui --connect` on Linux. The GUI and CLI change the same per-user remote-access setting. Current public Windows packages are CLI-only.
+
+## Useful commands
 
 | Command | Purpose |
 | --- | --- |
-| `nimoteconnect status` | Check the Connect background service |
-| `nimoteconnect host status` | Check the bundled Host service |
-| `nimoteconnect remote-access status` | See whether public access is disabled, registering, or online |
-| `nimoteconnect remote-access enable` | Explicitly enable public access |
-| `nimoteconnect remote-access disable` | Disable public access |
-| `nimoteconnect doctor` | Show local diagnostics, including SSH port and service state |
-| `nimoteconnect restart` | Restart Connect after changing its configuration |
-| `nimoteconnect logout` | Unbind this computer from the account |
+| `nimoteconn status` | Check the Connect background service |
+| `nimoteconn host status` | Check the bundled Host service |
+| `nimoteconn remote-access status` | Check registration and public access |
+| `nimoteconn remote-access enable` | Enable public access |
+| `nimoteconn remote-access disable` | Disable public access |
+| `nimoteconn doctor` | Check the version, SSH port and service state |
+| `nimoteconn restart` | Restart Connect after a configuration change |
+| `nimoteconn logout` | Unbind this computer from the account |
 
-On Windows, replace `nimoteconnect` in the table with `& "$env:LOCALAPPDATA\NimoteConnect\nimote-connect.exe"` in PowerShell. The CLI and GUI change the same per-user remote-access setting. If the computer does not appear, check `remote-access status`, the SSH server, account pairing and network status before retrying.
+On Windows, replace `nimoteconn` with `& "$env:LOCALAPPDATA\NimoteConnect\nimoteconn.exe"`.
 
-## Set up a computer reachable by SSH, then update
+## Remote installation, updates and removal
 
-On macOS and Linux, first connect over SSH in NimoteCode. Then open **Machines → Host → Install Nimote Connect**, or use the install option under **Connect / Tailscale**. The wizard loads the stable release list from nimotecode.com, downloads from GitHub, and verifies the package. Approve pairing if prompted. On Windows, follow the manual steps above. For first-time public access, use existing SSH or install locally before selecting the paired computer.
+On macOS and Linux, if the computer is already reachable over SSH, connect to it in NimoteCode and choose **Machines → Host → Install Nimote Connect**, or use the installation action under **Connect / Tailscale**. The wizard reads the stable release list from nimotecode.com, selects the matching package, downloads it from GitHub and verifies it. Automatic remote installation is not currently available for Windows; use the PowerShell steps above.
 
-To update manually, obtain the newer matching commercial bundle, verify its checksum, extract it and rerun `./install.sh` as the **same user** (Windows: rerun `.\install.ps1`). Let running Host tasks finish first. Existing pairing and Host data are retained. On macOS/Linux, an already paired computer can use `./install.sh --skip-login`; on Windows use `-SkipLogin`. Check `nimoteconnect status`, `nimoteconnect host status`, and `nimoteconnect remote-access status` afterward. For uninstall, run `./install.sh --uninstall` from the bundle (Windows: `.\install.ps1 -Uninstall`).
+To update, download and verify the newer package for the same platform, extract it and rerun the installer as the original installation user. Let running Host tasks finish first. Existing pairing and Host data are retained. For an already paired computer, use `./install.sh --skip-login` on macOS/Linux or `.\install.ps1 -SkipLogin` on Windows.
 
-See [Host setup](/docs/host/getting-started) to start using the included service in NimoteCode.
+To remove both services and their executables, run `./install.sh --uninstall` from an extracted macOS/Linux package or `.\install.ps1 -Uninstall` on Windows.
+
+See [Host setup](/docs/host/getting-started) to use the bundled Host service.
