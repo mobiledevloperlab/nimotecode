@@ -51,10 +51,10 @@ tags: ["SSH", "移动开发", "AI Agent", "工具对比"]
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 原生 SSH 客户端 | [✓ 原生](https://nimotecode.com/docs/ssh) | [✓ 原生](https://termius.com/pricing) | [✓ 原生](https://docs.blink.sh/) | [✓ 原生](https://redock.dev/) | [◐ 有条件](https://www.onorca.dev/docs/ways-to-run) · H | [✓ 原生](https://servercc.app/) | [✓ 原生](https://getmoshi.app/docs/subscription) |
 | 原生代码编辑器 | [✓ 原生](https://nimotecode.com/releases/2.0.0) | ? 未核实 | [◎ 集成](https://docs.blink.sh/advanced/code) | ? 未核实 | [— 不支持](https://www.onorca.dev/docs/mobile) | ? 未核实 | ? 未核实 |
-| Git / Diff 图形界面 | [✓ 原生](https://nimotecode.com/releases/2.0.0) | ? 未核实 | [◐ 有条件](https://docs.blink.sh/advanced/code) · H | ? 未核实 | [◎ 集成](https://www.onorca.dev/docs/mobile) · H | [✓ 原生](https://servercc.app/docs) | [◎ 集成](https://getmoshi.app/docs/diff-viewer) · P · H |
-| LSP | [◎ 集成](https://nimotecode.com/docs/lsp) · P · H | ? 未核实 | [◐ 有条件](https://docs.blink.sh/advanced/code) · H | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 |
-| 调试器 | [◎ 集成](https://nimotecode.com/docs/debug) · P · H | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 |
-| Android 本地 Linux | [✓ 原生](https://nimotecode.com/docs/local-linux) · P | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 |
+| Git / Diff 图形界面 | [✓ 原生](https://nimotecode.com/docs/source-control) | ? 未核实 | [◐ 有条件](https://docs.blink.sh/advanced/code) · H | ? 未核实 | [◎ 集成](https://www.onorca.dev/docs/mobile) · H | [✓ 原生](https://servercc.app/docs) | [◎ 集成](https://getmoshi.app/docs/diff-viewer) · P · H |
+| LSP | [◎ 集成](https://nimotecode.com/docs/lsp) · H | ? 未核实 | [◐ 有条件](https://docs.blink.sh/advanced/code) · H | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 |
+| 调试器 | [◎ 集成](https://nimotecode.com/docs/debug) · H | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 |
+| Android 本地 Linux | [✓ 原生](https://nimotecode.com/docs/local-linux) | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 |
 
 </div>
 
@@ -66,7 +66,7 @@ NimoteCode 的 Git 状态、Diff、历史以及获取、推送、拉取、分支
 
 | 能力 | NimoteCode | Termius | Blink Shell | Redock | Orca | ServerCC | Moshi |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 内置 AI Agent | [✓ 原生](https://nimotecode.com/releases/2.0.0) · P | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 |
+| 内置 AI Agent | [✓ 原生](https://nimotecode.com/docs/ai) | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 |
 | 外部 CLI Agent | [⌘ 仅 CLI](https://nimotecode.com/docs/ai) · H | [⌘ 仅 CLI](https://termius.com/) · H | [⌘ 仅 CLI](https://docs.blink.sh/) · H | [⌘ 仅 CLI](https://redock.dev/faq/) · H | [◎ 集成](https://www.onorca.dev/docs/mobile) · H | [◎ 集成](https://servercc.app/docs/agents) · H | [⌘ 仅 CLI](https://getmoshi.app/docs/introduction) · H |
 | Agent 感知界面 | [◎ 集成](https://nimotecode.com/docs/ai) · P · H | ? 未核实 | ? 未核实 | [◎ 集成](https://redock.dev/) · H | [◎ 集成](https://www.onorca.dev/docs/mobile) · H | [◎ 集成](https://servercc.app/docs/running) · H | [◎ 集成](https://getmoshi.app/docs/subscription) · P · H |
 | ACP / MCP 集成 | [◎ 集成](https://nimotecode.com/docs/ai) · P · H | ? 未核实 | ? 未核实 | ? 未核实 | ? 未核实 | [◎ 集成](https://servercc.app/docs/agents) · H | ? 未核实 |
@@ -83,7 +83,7 @@ NimoteCode 的 Git 状态、Diff、历史以及获取、推送、拉取、分支
 
 | 产品 | 免费、试用与进阶权益 | 核对来源 |
 | --- | --- | --- |
-| NimoteCode | 无需订阅即可编辑文件、连接 SSH 工作区、同时使用最多两个终端及终端内搜索，使用基础 LSP 补全、诊断和跳转，自备模型服务进行独立 AI 聊天，以及获取、推送、拉取、分支、暂存、提交等基础 Git 操作，并可查看 Git 差异和历史。基础 LSP 需已配置可用的语言服务器。支持的 Android 设备可免费运行基础本地 Linux 环境。 免费版每天可运行 10 次内置 Agent 任务并使用远程内容搜索；内置 Agent 额度于 UTC 00:00 重置。 | [官方说明](https://nimotecode.com/pro) |
+| NimoteCode | 无需订阅即可编辑文件、连接 SSH 工作区、同时使用最多两个终端及终端内搜索，使用基础 LSP 补全、诊断、跳转和调试，自备模型服务进行独立 AI 聊天，免费查看和写入基础 Git（包括获取、推送、拉取、分支、暂存和提交），以及查看 Git 差异和历史。基础 LSP 需配置语言服务器。支持的 Android 设备可免费使用基础本地 Linux、共享目录和导入导出。免费版每天可运行 10 次内置 Agent 任务并使用远程内容搜索；内置 Agent 额度于 UTC 00:00 重置。 | [官方说明](https://nimotecode.com/pro) |
 | Termius | Starter 含 SSH/SFTP、本地保险库、AI 补全与端口转发；Pro 增加云保险库、跨设备同步、日志和代码片段。 | [官方说明](https://termius.com/pricing) |
 | Blink Shell | Blink+ 为付费产品并提供试用；另有限席位 Community Edition。各层具体功能权限未核实。 | [官方说明](https://docs.blink.sh/faq) |
 | Redock | 免费层覆盖日常使用；Pro 增加包括 Apple iCloud 同步在内的高级功能。其他行的权限未核实。 | [官方说明](https://redock.dev/faq/) |

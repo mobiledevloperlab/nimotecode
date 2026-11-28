@@ -51,10 +51,10 @@ Evidence reviewed: **2026-11-05**. These four tables use the same capability and
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Native SSH client | [✓ Native](https://nimotecode.com/docs/ssh) | [✓ Native](https://termius.com/pricing) | [✓ Native](https://docs.blink.sh/) | [✓ Native](https://redock.dev/) | [◐ Conditional](https://www.onorca.dev/docs/ways-to-run) · H | [✓ Native](https://servercc.app/) | [✓ Native](https://getmoshi.app/docs/subscription) |
 | Native code editor | [✓ Native](https://nimotecode.com/releases/2.0.0) | ? Not verified | [◎ Integrated](https://docs.blink.sh/advanced/code) | ? Not verified | [— Not supported](https://www.onorca.dev/docs/mobile) | ? Not verified | ? Not verified |
-| Git / diff interface | [✓ Native](https://nimotecode.com/releases/2.0.0) | ? Not verified | [◐ Conditional](https://docs.blink.sh/advanced/code) · H | ? Not verified | [◎ Integrated](https://www.onorca.dev/docs/mobile) · H | [✓ Native](https://servercc.app/docs) | [◎ Integrated](https://getmoshi.app/docs/diff-viewer) · P · H |
-| LSP | [◎ Integrated](https://nimotecode.com/docs/lsp) · P · H | ? Not verified | [◐ Conditional](https://docs.blink.sh/advanced/code) · H | ? Not verified | ? Not verified | ? Not verified | ? Not verified |
-| Debugger | [◎ Integrated](https://nimotecode.com/docs/debug) · P · H | ? Not verified | ? Not verified | ? Not verified | ? Not verified | ? Not verified | ? Not verified |
-| Android Local Linux | [✓ Native](https://nimotecode.com/docs/local-linux) · P | ? Not verified | ? Not verified | ? Not verified | ? Not verified | ? Not verified | ? Not verified |
+| Git / diff interface | [✓ Native](https://nimotecode.com/docs/source-control) | ? Not verified | [◐ Conditional](https://docs.blink.sh/advanced/code) · H | ? Not verified | [◎ Integrated](https://www.onorca.dev/docs/mobile) · H | [✓ Native](https://servercc.app/docs) | [◎ Integrated](https://getmoshi.app/docs/diff-viewer) · P · H |
+| LSP | [◎ Integrated](https://nimotecode.com/docs/lsp) · H | ? Not verified | [◐ Conditional](https://docs.blink.sh/advanced/code) · H | ? Not verified | ? Not verified | ? Not verified | ? Not verified |
+| Debugger | [◎ Integrated](https://nimotecode.com/docs/debug) · H | ? Not verified | ? Not verified | ? Not verified | ? Not verified | ? Not verified | ? Not verified |
+| Android Local Linux | [✓ Native](https://nimotecode.com/docs/local-linux) | ? Not verified | ? Not verified | ? Not verified | ? Not verified | ? Not verified | ? Not verified |
 
 </div>
 
@@ -66,7 +66,7 @@ NimoteCode Git status, diffs, history and basic Git writes such as fetch, push, 
 
 | Capability | NimoteCode | Termius | Blink Shell | Redock | Orca | ServerCC | Moshi |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Built-in AI agent | [✓ Native](https://nimotecode.com/releases/2.0.0) · P | ? Not verified | ? Not verified | ? Not verified | ? Not verified | ? Not verified | ? Not verified |
+| Built-in AI agent | [✓ Native](https://nimotecode.com/docs/ai) | ? Not verified | ? Not verified | ? Not verified | ? Not verified | ? Not verified | ? Not verified |
 | External CLI agents | [⌘ CLI-only](https://nimotecode.com/docs/ai) · H | [⌘ CLI-only](https://termius.com/) · H | [⌘ CLI-only](https://docs.blink.sh/) · H | [⌘ CLI-only](https://redock.dev/faq/) · H | [◎ Integrated](https://www.onorca.dev/docs/mobile) · H | [◎ Integrated](https://servercc.app/docs/agents) · H | [⌘ CLI-only](https://getmoshi.app/docs/introduction) · H |
 | Agent-aware UI | [◎ Integrated](https://nimotecode.com/docs/ai) · P · H | ? Not verified | ? Not verified | [◎ Integrated](https://redock.dev/) · H | [◎ Integrated](https://www.onorca.dev/docs/mobile) · H | [◎ Integrated](https://servercc.app/docs/running) · H | [◎ Integrated](https://getmoshi.app/docs/subscription) · P · H |
 | ACP / MCP integration | [◎ Integrated](https://nimotecode.com/docs/ai) · P · H | ? Not verified | ? Not verified | ? Not verified | ? Not verified | [◎ Integrated](https://servercc.app/docs/agents) · H | ? Not verified |
@@ -83,7 +83,7 @@ External CLI access does not mean an on-device model. Read the protocols separat
 
 | Product | Free, trial and advanced access | Check the source |
 | --- | --- | --- |
-| NimoteCode | Edit files, connect to SSH workspaces, use up to two terminals at once, including terminal search, access basic LSP completion, diagnostics and navigation, use standalone AI chat with your own model service, and use basic Git including fetch, push, pull, branches, staging and commits, and view Git diffs and history for free. Basic LSP requires a configured language server. Basic Android Local Linux is free on supported devices. Free includes 10 built-in Agent tasks per day and remote content search. The Agent allowance resets at 00:00 UTC. | [Official terms](https://nimotecode.com/pro) |
+| NimoteCode | Edit files, connect to SSH workspaces, use up to two terminals at once, including terminal search, access basic LSP completion, diagnostics, navigation and debugging, use standalone AI chat with your own model service, review and write basic Git including fetch, push, pull, branches, staging and commits, and view Git diffs and history for free. Basic LSP requires a configured language server. Basic Android Local Linux, shared folders and import/export are free on supported devices. Free includes 10 built-in Agent tasks per day and remote content search; the Agent allowance resets at 00:00 UTC. | [Official terms](https://nimotecode.com/pro) |
 | Termius | Starter includes SSH/SFTP, local vault, AI autocomplete and port forwarding. Pro adds cloud vault, cross-device sync, logs and snippets. | [Official terms](https://termius.com/pricing) |
 | Blink Shell | Blink+ is paid with a trial; limited-seat Community Edition is available separately. Exact feature entitlement by tier was not verified. | [Official terms](https://docs.blink.sh/faq) |
 | Redock | Free tier covers everyday use; Pro adds advanced features including Apple iCloud sync. Exact entitlement of other rows is unverified. | [Official terms](https://redock.dev/faq/) |

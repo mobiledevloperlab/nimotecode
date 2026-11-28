@@ -47,7 +47,7 @@ ${zh ? '**先排除环境不合适的选项：** Blink Shell 面向 iPhone / iPa
 
 ${matrix(['nativeSsh','nativeEditor','gitUi','lsp','debugger','androidLinux'], locale)}
 
-${zh ? 'NimoteCode 的 Git 状态、Diff 与历史免费，分支与写入操作需 Early Access Pro。Blink Code 是编辑器集成，Git / LSP 依赖接入的仓库或远程 IDE。Moshi 的 Diff 需 Pro 与主机 hook，当前所引文档说明的是 iOS 视图。Orca“不是完整移动编辑器”的结论仅针对移动 Companion，不针对其桌面编辑器。' : 'NimoteCode Git status, diffs and history are free; branch operations and writes need Early Access Pro. Blink Code is an editor integration, with Git/LSP depending on the repository or remote IDE. Moshi diff needs Pro and a host hook; its cited viewer guide covers iOS. Orca’s editor limitation applies to its mobile companion, not its desktop editor.'}
+${zh ? 'NimoteCode 的 Git 状态、Diff、历史以及获取、推送、拉取、分支切换等基础写入免费；高级 Git 操作需 Pro。Blink Code 是编辑器集成，Git / LSP 依赖接入的仓库或远程 IDE。Moshi 的 Diff 需 Pro 与主机 hook，当前所引文档说明的是 iOS 视图。Orca“不是完整移动编辑器”的结论仅针对移动 Companion，不针对其桌面编辑器。' : 'NimoteCode Git status, diffs, history and basic Git writes such as fetch, push, pull and branch switching are free; advanced Git operations need Pro. Blink Code is an editor integration, with Git/LSP depending on the repository or remote IDE. Moshi diff needs Pro and a host hook; its cited viewer guide covers iOS. Orca’s editor limitation applies to its mobile companion, not its desktop editor.'}
 
 ### ${zh ? '3. AI、预览与任务继续运行' : '3. AI, previews and continuing work'}
 
