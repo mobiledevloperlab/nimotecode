@@ -128,7 +128,7 @@ for (const locale of ['', 'zh/', 'ja/', 'ko/', 'es/']) {
   assert.match(connectGuide, /install\.ps1/)
   assert.doesNotMatch(connectGuide, /v0\.2\.0-local\.8b06897/)
 }
-assert.match(read('releases/2.5.0.html'), /November 28, 2026/)
+assert.match(read('releases/2.5.0.html'), /November 29, 2026/)
 assert.doesNotMatch(read('releases/2.5.0.html'), /Upcoming/)
 assert.ok(![...sitemap].some(url => url.includes('/website-optimization/')))
 

@@ -1,11 +1,11 @@
 export const latestRelease = {
   "version": "2.5.0",
   "date": {
-    "en": "November 28, 2026",
-    "zh": "2026 年 11 月 28 日",
-    "es": "28 de noviembre de 2026",
-    "ja": "2026 年 11 月 28 日",
-    "ko": "2026년 11월 28일"
+    "en": "November 29, 2026",
+    "zh": "2026 年 11 月 29 日",
+    "es": "29 de noviembre de 2026",
+    "ja": "2026 年 11 月 29 日",
+    "ko": "2026년 11월 29일"
   },
   "homeSummary": {
     "en": "Paired SSH, persistent terminals, and Nimote Connect setup",
