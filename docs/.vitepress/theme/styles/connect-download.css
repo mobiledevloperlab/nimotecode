@@ -19,6 +19,7 @@
 .vp-doc a.connect-download-asset:hover { border-color: var(--nimote-link); background: var(--nimote-bg-subtle); }
 .connect-download-asset > span { color: var(--nimote-text); font-size: 14px; font-weight: 600; }
 .connect-download-asset > small { color: var(--nimote-text-secondary); font-size: 12px; word-break: break-all; }
+.vp-doc .connect-download-arch-help { margin: 0; padding: 14px 24px; border-top: 1px solid var(--nimote-border); color: var(--nimote-text-secondary); font-size: 13px; }
 .vp-doc .connect-download-notes { padding: 18px 24px; border-top: 1px solid var(--nimote-border); }
 .vp-doc .connect-download-notes p { margin: 0; color: var(--nimote-text-secondary); font-size: 13px; }
 .vp-doc .connect-download-notes p + p { margin-top: 8px; }

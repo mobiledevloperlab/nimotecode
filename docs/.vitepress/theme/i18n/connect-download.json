@@ -16,14 +16,15 @@
       "windows-arm64": "ARM64 (arm64)"
     },
     "guiTitle": "CLI and desktop app.",
-    "guiNote": "These stable packages contain the nimoteconn CLI and the bundled NimoteHost service. A desktop GUI is included only when the release explicitly provides a matching commercial package.",
+    "guiNote": "These stable packages contain the nimoteconn CLI and the bundled NimoteHost service. A desktop GUI is included only when the release explicitly provides a matching commercial package. Current public Windows packages are CLI-only.",
     "checksumTitle": "Verify before installing.",
     "checksumNote": "Download the matching SHA-256 file from the same release and verify the archive before extracting it.",
     "allReleases": "Need another version or a checksum?",
     "allReleasesLink": "View all releases",
     "recommendedTitle": "Already connected over SSH?",
     "recommendedBody": "On macOS and Linux, NimoteCode can download, verify, install, and update Nimote Connect on the computer for you.",
-    "recommendedLink": "Install from NimoteCode"
+    "recommendedLink": "Install from NimoteCode",
+    "archHelp": "Not sure which architecture? Run uname -m on macOS or Linux, or $env:PROCESSOR_ARCHITECTURE in Windows PowerShell."
   },
   "zh": {
     "label": "Nimote Connect · 电脑端官方安装包",
@@ -42,14 +43,15 @@
       "windows-arm64": "ARM64（arm64）"
     },
     "guiTitle": "CLI 与桌面程序。",
-    "guiNote": "当前稳定包包含 nimoteconn CLI 和随包 NimoteHost 服务。只有发布页明确提供对应的 commercial 包时才包含桌面 GUI。",
+    "guiNote": "当前稳定包包含 nimoteconn CLI 和随包 NimoteHost 服务。只有发布页明确提供对应的 commercial 包时才包含桌面 GUI；当前公开的 Windows 包仅包含 CLI。",
     "checksumTitle": "安装前先校验。",
     "checksumNote": "从同一版本下载对应的 SHA-256 文件，并在解压前校验压缩包。",
     "allReleases": "需要其他版本或校验文件？",
     "allReleasesLink": "查看全部发布",
     "recommendedTitle": "已经能通过 SSH 连接这台电脑？",
     "recommendedBody": "在 macOS 和 Linux 上，NimoteCode 可以代为下载、校验、安装并更新电脑上的 Nimote Connect。",
-    "recommendedLink": "在 NimoteCode 中安装"
+    "recommendedLink": "在 NimoteCode 中安装",
+    "archHelp": "不确定架构？macOS / Linux 运行 uname -m；Windows PowerShell 运行 $env:PROCESSOR_ARCHITECTURE。"
   },
   "ja": {
     "label": "Nimote Connect · パソコン向け公式パッケージ",
@@ -68,14 +70,15 @@
       "windows-arm64": "ARM64（arm64）"
     },
     "guiTitle": "CLI とデスクトップアプリ。",
-    "guiNote": "現在の安定版パッケージには nimoteconn CLI と同梱の NimoteHost サービスが含まれます。デスクトップ GUI は、リリースに一致する commercial パッケージが明示されている場合のみ含まれます。",
+    "guiNote": "現在の安定版パッケージには nimoteconn CLI と同梱の NimoteHost サービスが含まれます。デスクトップ GUI は、リリースに一致する commercial パッケージが明示されている場合のみ含まれます。現在公開されている Windows パッケージは CLI のみです。",
     "checksumTitle": "インストール前に検証。",
     "checksumNote": "同じリリースの対応する SHA-256 ファイルをダウンロードし、展開前にアーカイブを検証してください。",
     "allReleases": "別のバージョンやチェックサムが必要ですか？",
     "allReleasesLink": "すべてのリリースを見る",
     "recommendedTitle": "すでに SSH でこのパソコンに接続できますか？",
     "recommendedBody": "macOS と Linux では、NimoteCode が Nimote Connect のダウンロード、検証、インストール、更新を代行できます。",
-    "recommendedLink": "NimoteCode からインストール"
+    "recommendedLink": "NimoteCode からインストール",
+    "archHelp": "アーキテクチャが不明な場合は、macOS / Linux で uname -m、Windows PowerShell で $env:PROCESSOR_ARCHITECTURE を実行してください。"
   },
   "ko": {
     "label": "Nimote Connect · 컴퓨터용 공식 패키지",
@@ -94,14 +97,15 @@
       "windows-arm64": "ARM64(arm64)"
     },
     "guiTitle": "CLI 및 데스크톱 앱.",
-    "guiNote": "현재 안정 패키지에는 nimoteconn CLI와 함께 제공되는 NimoteHost 서비스가 포함됩니다. 데스크톱 GUI는 릴리스에 일치하는 commercial 패키지가 명시된 경우에만 포함됩니다.",
+    "guiNote": "현재 안정 패키지에는 nimoteconn CLI와 함께 제공되는 NimoteHost 서비스가 포함됩니다. 데스크톱 GUI는 릴리스에 일치하는 commercial 패키지가 명시된 경우에만 포함됩니다. 현재 공개된 Windows 패키지는 CLI만 포함합니다.",
     "checksumTitle": "설치 전에 검증하세요.",
     "checksumNote": "같은 릴리스에서 해당 SHA-256 파일을 내려받고 압축을 풀기 전에 검증하세요.",
     "allReleases": "다른 버전이나 체크섬이 필요하신가요?",
     "allReleasesLink": "모든 릴리스 보기",
     "recommendedTitle": "이미 SSH로 컴퓨터에 연결할 수 있나요?",
     "recommendedBody": "macOS와 Linux에서는 NimoteCode가 Nimote Connect의 다운로드, 검증, 설치 및 업데이트를 대신할 수 있습니다.",
-    "recommendedLink": "NimoteCode에서 설치"
+    "recommendedLink": "NimoteCode에서 설치",
+    "archHelp": "아키텍처를 모르나요? macOS/Linux에서는 uname -m을, Windows PowerShell에서는 $env:PROCESSOR_ARCHITECTURE를 실행하세요."
   },
   "es": {
     "label": "Nimote Connect · paquete oficial para el ordenador",
@@ -120,13 +124,14 @@
       "windows-arm64": "ARM64 (arm64)"
     },
     "guiTitle": "CLI y app de escritorio.",
-    "guiNote": "Los paquetes estables actuales incluyen la CLI nimoteconn y el servicio NimoteHost incluido. La GUI de escritorio solo se incluye cuando la versión proporciona explícitamente un paquete commercial compatible.",
+    "guiNote": "Los paquetes estables actuales incluyen la CLI nimoteconn y el servicio NimoteHost incluido. La GUI de escritorio solo se incluye cuando la versión proporciona explícitamente un paquete commercial compatible. Los paquetes públicos actuales para Windows solo incluyen CLI.",
     "checksumTitle": "Verifica antes de instalar.",
     "checksumNote": "Descarga el archivo SHA-256 correspondiente de la misma versión y verifica el archivo comprimido antes de extraerlo.",
     "allReleases": "¿Necesitas otra versión o un checksum?",
     "allReleasesLink": "Ver todas las versiones",
     "recommendedTitle": "¿Ya puedes conectarte por SSH?",
     "recommendedBody": "En macOS y Linux, NimoteCode puede descargar, verificar, instalar y actualizar Nimote Connect en el ordenador por ti.",
-    "recommendedLink": "Instalar desde NimoteCode"
+    "recommendedLink": "Instalar desde NimoteCode",
+    "archHelp": "¿No sabes qué arquitectura tienes? Ejecuta uname -m en macOS o Linux, o $env:PROCESSOR_ARCHITECTURE en PowerShell de Windows."
   }
 }

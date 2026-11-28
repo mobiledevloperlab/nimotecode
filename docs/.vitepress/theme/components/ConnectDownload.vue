@@ -78,6 +78,7 @@ const formatSize = (bytes: number) => `${(bytes / (1024 * 1024)).toFixed(1)} MB`
         </a>
       </article>
     </div>
+    <p class="connect-download-arch-help">{{ copy.archHelp }}</p>
     <div class="connect-download-notes">
       <p><strong>{{ copy.guiTitle }}</strong> {{ copy.guiNote }}</p>
       <p><strong>{{ copy.checksumTitle }}</strong> {{ copy.checksumNote }}</p>
