@@ -10,6 +10,17 @@ const localeFiles = [
   'docs/es/docs/connect.md',
 ]
 
+// These source paths and routes are app-facing contracts. NimoteCode opens the
+// Host guide routes directly and fetches the release manifest from the public
+// downloads path, so documentation reorganizations must not rename them.
+const appRouteContracts = [
+  { hostFile: 'docs/docs/host.md', connectFile: 'docs/docs/connect.md', hostRoute: '/docs/host', connectRoute: '/docs/connect', setupRoute: '/docs/host/getting-started' },
+  { hostFile: 'docs/zh/docs/host.md', connectFile: 'docs/zh/docs/connect.md', hostRoute: '/zh/docs/host', connectRoute: '/zh/docs/connect', setupRoute: '/zh/docs/host/getting-started' },
+  { hostFile: 'docs/ja/docs/host.md', connectFile: 'docs/ja/docs/connect.md', hostRoute: '/ja/docs/host', connectRoute: '/ja/docs/connect', setupRoute: '/ja/docs/host/getting-started' },
+  { hostFile: 'docs/ko/docs/host.md', connectFile: 'docs/ko/docs/connect.md', hostRoute: '/ko/docs/host', connectRoute: '/ko/docs/connect', setupRoute: '/ko/docs/host/getting-started' },
+  { hostFile: 'docs/es/docs/host.md', connectFile: 'docs/es/docs/connect.md', hostRoute: '/es/docs/host', connectRoute: '/es/docs/connect', setupRoute: '/es/docs/host/getting-started' },
+]
+
 const requiredInEveryGuide = [
   'darwin-amd64', 'darwin-arm64', 'linux-amd64', 'linux-arm64',
   'windows-amd64', 'windows-arm64', '.sha256', './install.sh',
@@ -43,6 +54,23 @@ for (const file of localeFiles.slice(0, 2)) {
   }
 }
 
+for (const { hostFile, connectFile, hostRoute, connectRoute, setupRoute } of appRouteContracts) {
+  const hostSource = readFileSync(resolve(hostFile), 'utf8')
+  const connectSource = readFileSync(resolve(connectFile), 'utf8')
+
+  for (const token of [connectRoute, setupRoute, '{#download-nimotehost}', '{#host-install}', '{#host-source}']) {
+    if (!hostSource.includes(token)) failures.push(`${hostFile}: missing route contract or anchor ${token}`)
+  }
+  for (const token of [hostRoute, setupRoute]) {
+    if (!connectSource.includes(token)) failures.push(`${connectFile}: missing Host cross-link ${token}`)
+  }
+}
+
+const englishHost = readFileSync(resolve('docs/docs/host.md'), 'utf8')
+if (englishHost.includes('There is no additional Nimote account, public relay')) {
+  failures.push('docs/docs/host.md: describes the optional Connect route as if it never requires an account or relay')
+}
+
 const manifest = JSON.parse(readFileSync(resolve('docs/public/downloads/nimote-connect/releases.json'), 'utf8'))
 const versions = manifest.packages
   .filter(({ packageType }) => packageType === 'cli')
@@ -61,4 +89,4 @@ if (failures.length) {
   process.exit(1)
 }
 
-console.log(`Verified five Nimote Connect guides and six CLI targets for ${currentVersion}.`)
+console.log(`Verified five Connect/Host guide pairs, app-facing routes, and six CLI targets for ${currentVersion}.`)

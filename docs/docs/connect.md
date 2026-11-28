@@ -9,6 +9,15 @@ Nimote Connect supplies a network route to the computer's SSH server. It is requ
 
 The package also installs NimoteHost. Host provides persistent tasks and Agent sessions after SSH authentication, but it is not required for public SSH or Terminal access.
 
+| Feature | Connect | Host |
+| --- | --- | --- |
+| Purpose | Makes the computer's SSH server reachable through a paired Nimote route | Keeps managed terminals, tasks, and compatible Agents running on the computer |
+| Required for direct SSH or your own Tailscale | No | No |
+| Required when selecting a paired Connect computer | Yes | No |
+| Required for managed Host sessions | The bundle installs it; the network route remains optional if SSH is already reachable | Yes |
+
+Installing the bundle does not force you to use the Connect route: you can use its Host service over an SSH path you already control. For Host concepts and workflows, see [Host sessions](/docs/host); for app-guided setup, see [Install Nimote Connect for Host](/docs/host/getting-started).
+
 ## 1. Prepare the computer
 
 - **macOS:** sign in to the graphical desktop, then enable **System Settings → General → Sharing → Remote Login**.

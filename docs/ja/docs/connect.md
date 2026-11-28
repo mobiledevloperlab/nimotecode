@@ -11,6 +11,15 @@ NimoteCode の公開ネットワーク経由のデバイス接続には、接続
 
 Connect は PC の SSH サーバーまでの通信経路です。接続後はリモートワークスペース、ファイル、SSH ターミナルを利用できます。NimoteHost セッションは永続タスクや Agent セッションのための別の任意機能で、公開 SSH やターミナルの前提ではありません。現在の商用パッケージには Host も同梱されています。
 
+| 機能 | Connect | Host |
+| --- | --- | --- |
+| 役割 | ペアリング済み Nimote 経路から PC の SSH サーバーへ到達 | PC 上でターミナル、タスク、対応 Agent を継続 |
+| 直接 SSH / 自分の Tailscale に必要 | 不要 | 不要 |
+| Connect のペアリング済み PC 選択に必要 | 必要 | 不要 |
+| 管理対象 Host セッションに必要 | パッケージには含まれるが、既存 SSH 経路があれば Connect 経路は任意 | 必要 |
+
+パッケージをインストールしても Connect 経路の利用は強制されません。既存の SSH 経路から同梱 Host を使用できます。概念は [Host セッション](/ja/docs/host)、アプリからの導入は [Host 向け Connect のインストール](/ja/docs/host/getting-started)を参照してください。
+
 [Nimote Connect のリリースページ](https://github.com/mobiledevloperlab/nimote-connect/releases)では macOS、Linux、Windows の arm64／amd64 向けに Connect と Host を含む安定版 CLI を配布しています。同じリリースのパッケージと `.sha256` ファイルを使用してください。Apple silicon は `darwin-arm64`、Intel Mac は `darwin-amd64`、Linux x86_64 は `linux-amd64`、Linux aarch64 は `linux-arm64`、Windows x64 は `windows-amd64`、Windows ARM は `windows-arm64` を選びます。現在の公開版は CLI パッケージです。
 
 対応する macOS・Linux では、まず NimoteCode で SSH 接続し、**マシン → Host → Nimote Connect をインストール** を選びます。ウィザードが nimotecode.com からリリース一覧を読み込み、GitHub からパッケージを取得して検証します。Windows やウィザードが使えない場合は以下の手順で手動導入します。

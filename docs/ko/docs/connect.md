@@ -11,6 +11,15 @@ NimoteCode의 연결된 기기 목록에서 공용 네트워크로 접속하려�
 
 Connect는 컴퓨터의 SSH 서버까지 연결 경로를 제공합니다. 연결 후 원격 작업 공간, 파일 및 SSH 터미널을 사용할 수 있습니다. NimoteHost 세션는 지속 작업과 Agent 세션을 위한 별도의 선택 기능이며 공용 SSH나 터미널의 필수 조건이 아닙니다. 현재 상용 패키지에는 Host도 함께 들어 있습니다.
 
+| 기능 | Connect | Host |
+| --- | --- | --- |
+| 역할 | 연결된 Nimote 경로로 컴퓨터의 SSH 서버에 도달 | 컴퓨터에서 터미널, 작업과 호환 Agent를 계속 실행 |
+| 직접 SSH / 개인 Tailscale에 필요 | 불필요 | 불필요 |
+| Connect의 연결된 컴퓨터 선택에 필요 | 필요 | 불필요 |
+| 관리형 Host 세션에 필요 | 패키지에 포함되지만 기존 SSH 경로가 있으면 Connect 경로는 선택 사항 | 필요 |
+
+패키지를 설치해도 Connect 경로 사용이 강제되지 않습니다. 기존 SSH 경로를 통해 함께 설치된 Host를 사용할 수 있습니다. 개념은 [Host 세션](/ko/docs/host), 앱 설치 과정은 [Host용 Connect 설치](/ko/docs/host/getting-started)를 확인하세요.
+
 [Nimote Connect 릴리스 페이지](https://github.com/mobiledevloperlab/nimote-connect/releases)에서 macOS, Linux, Windows의 arm64와 amd64용 안정판 CLI를 제공합니다. Connect와 Host가 포함됩니다. 같은 릴리스의 패키지와 `.sha256` 파일을 사용하세요. Apple silicon은 `darwin-arm64`, Intel Mac은 `darwin-amd64`, Linux x86_64은 `linux-amd64`, Linux aarch64는 `linux-arm64`, Windows x64는 `windows-amd64`, Windows ARM은 `windows-arm64`를 선택합니다. 현재 공개 릴리스는 CLI 패키지입니다.
 
 지원되는 macOS와 Linux에서는 NimoteCode에서 먼저 SSH로 접속한 뒤 **개발 머신 → Host → Nimote Connect 설치**를 선택하세요. 마법사가 nimotecode.com에서 릴리스 목록을 읽고 GitHub에서 패키지를 내려받아 검증합니다. Windows이거나 마법사를 사용할 수 없다면 수동으로 설치하세요.

@@ -9,6 +9,15 @@ Nimote Connect 提供通往电脑 SSH 服务的网络路径。在 NimoteCode 的
 
 安装包还会部署 NimoteHost。Host 用于 SSH 认证后的持久任务和 Agent 会话，但不是公网 SSH 或终端的前提。
 
+| 功能 | Connect | Host |
+| --- | --- | --- |
+| 作用 | 通过已绑定的 Nimote 路径访问电脑的 SSH 服务 | 在电脑上持续运行托管终端、任务和兼容 Agent |
+| 直连 SSH 或自建 Tailscale 是否需要 | 不需要 | 不需要 |
+| 从 Connect 列表选择已绑定电脑是否需要 | 需要 | 不需要 |
+| 使用托管 Host 会话是否需要 | 安装包会部署，但已有 SSH 可达路径时无需启用 Connect 路径 | 需要 |
+
+安装整个包不代表必须启用 Connect 公网路径：你可以通过自己已有的 SSH 路径使用其中的 Host 服务。概念与使用场景参阅 [Host 会话](/zh/docs/host)，App 引导安装参阅 [为 Host 安装 Nimote Connect](/zh/docs/host/getting-started)。
+
 ## 1. 准备电脑
 
 - **macOS：**登录图形桌面，然后在「系统设置 → 通用 → 共享」开启「远程登录」。

@@ -9,6 +9,20 @@ Keep terminals, tasks, and supported Agent sessions running on your computer wit
 
 Nimote Connect installs the NimoteHost service that runs managed terminals, tasks, and compatible Agent sessions. Use an SSH account that can access the project, and keep the computer and its Host service running. In-app Host sessions require Pro.
 
+## Connect and Host solve different problems
+
+SSH is always the transport and authentication layer. **Nimote Connect** is an optional network route to that SSH server; **NimoteHost** is an optional service behind SSH that keeps managed terminals, tasks, and compatible Agent sessions running.
+
+| What you want to do | What you need |
+| --- | --- |
+| Connect to an SSH address or your own Tailscale network | SSH only; the Connect route and Host are optional |
+| Select a paired computer in **Connect / Tailscale** | Nimote Connect, paired to your account with remote access enabled |
+| Use files, IDE features, or an ordinary SSH terminal | An authenticated SSH connection; Host is not required |
+| Keep managed terminals, tasks, or Agent sessions running after the phone disconnects | NimoteHost, reached after SSH authentication |
+| Install from NimoteCode's Host setup flow | The Nimote Connect bundle, which installs both services |
+
+So the two supported paths are **NimoteCode → direct SSH or your own Tailscale → SSH server → optional Host**, and **NimoteCode → paired Nimote Connect route → SSH server → optional Host**. See [Nimote Connect setup](/docs/connect) for the routing and pairing steps.
+
 ## Install Nimote Connect {#download-nimotehost}
 
 [Install Nimote Connect](/docs/host/getting-started) · [Package compatibility](/docs/host/compatibility)
@@ -36,7 +50,7 @@ Host and its processes must stay running. A Host or OS restart does not restore 
 
 **NimoteCode is the client; NimoteHost runs the work on your computer.** NimoteHost is a standalone CLI and optional desktop manager for Linux, macOS, and Windows. Its complete source is licensed under Apache-2.0 in the [NimoteHost repository](https://github.com/mobiledevloperlab/nimotehost). NimoteCode remains a commercial, closed-source app. Host can also run independently of NimoteCode, with RPC, a Go client package, and an opt-in MCP interface for other integrations.
 
-The connection is: **NimoteCode → your existing SSH connection → NimoteHost → project tools and Agents**. There is no additional Nimote account, public relay, or Host port to open. Host authenticates its local API and keeps its credentials on the computer. Commands run with the Host account's permissions; use separate OS accounts when you need separate users or trust boundaries.
+Host is reached only after SSH authentication and does not open an additional public Host port. A direct SSH or self-managed Tailscale route needs no Nimote Connect pairing. The optional Nimote Connect route does require pairing to your Nimote account and enabling remote access, as described in the [Connect guide](/docs/connect). Host authenticates its local API and keeps its credentials on the computer. Commands run with the Host account's permissions; use separate OS accounts when you need separate users or trust boundaries.
 
 The screenshots show earlier Android and Host builds, including NimoteCode 2.3.1 (build 64) and a local Host 2.4.0 build. Controls vary with the connected Host, app version, and installed tools.
 
@@ -53,7 +67,7 @@ The screenshots show earlier Android and Host builds, including NimoteCode 2.3.1
 
 ### Transparent implementation and controlled access
 
-Host uses your authenticated SSH connection; its HTTP API listens only on loopback and requires local authentication. Host credentials remain on the computer, so there is no additional Nimote relay or public API port to manage. You choose where it runs and can review or modify the code that handles access.
+Host uses your authenticated SSH connection; its HTTP API listens only on loopback and requires local authentication. Host credentials remain on the computer, and Host itself adds no public API port. If you choose the Nimote Connect route, Connect supplies that network path separately. You choose where Host runs and can review or modify the code that handles access.
 
 Commands run with the Host OS account's authority. Use an appropriately scoped account, review Agent and plugin permissions, and keep dependencies current. Agent prompts and project context may be sent to the model provider configured in that Agent. Open source makes independent review possible; it is not a guarantee of zero vulnerabilities or a claim of a completed independent audit. See the [security policy and private reporting process](https://github.com/mobiledevloperlab/nimotehost/blob/master/SECURITY.md).
 

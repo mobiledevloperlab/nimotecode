@@ -9,6 +9,20 @@ description: "通过 Nimote Connect 内置的 Host 服务，让托管终端、�
 
 Nimote Connect 会安装运行托管终端、任务和兼容 Agent 会话所需的 NimoteHost 服务。请使用有权访问项目的 SSH 账号，并保持电脑和 Host 服务运行。App 内的 Host 会话需要 Pro。
 
+## Connect 和 Host 解决不同的问题
+
+SSH 始终负责传输和身份认证。**Nimote Connect** 是通往 SSH 服务的可选网络路径；**NimoteHost** 是 SSH 后面的可选执行服务，用来持续运行托管终端、任务和兼容 Agent 会话。
+
+| 你的需求 | 所需组件 |
+| --- | --- |
+| 连接已有 SSH 地址或自己的 Tailscale 网络 | 只需 SSH；Connect 路径和 Host 均为可选 |
+| 在 **Connect / Tailscale** 中选择已绑定电脑 | 安装 Nimote Connect、绑定 Nimote 账号并开启远程访问 |
+| 使用文件、IDE 功能或普通 SSH 终端 | 只需通过认证的 SSH 连接，不需要 Host |
+| 手机断开后继续运行托管终端、任务或 Agent 会话 | SSH 认证后的 NimoteHost |
+| 通过 NimoteCode 的 Host 安装流程部署 | Nimote Connect 安装包；它会同时安装两个服务 |
+
+因此有两条路径：**NimoteCode → 直连 SSH / 自建 Tailscale → SSH 服务 → 可选 Host**，或 **NimoteCode → 已绑定的 Nimote Connect 路径 → SSH 服务 → 可选 Host**。网络路径与绑定步骤请参阅 [Nimote Connect 安装指南](/zh/docs/connect)。
+
 ## 安装 Nimote Connect {#download-nimotehost}
 
 [安装 Nimote Connect](/zh/docs/host/getting-started) · [安装包兼容性](/zh/docs/host/compatibility)
@@ -36,7 +50,7 @@ Host 和托管进程需要保持运行，Host 或系统重启不会恢复原进�
 
 **NimoteCode 是操作客户端，NimoteHost 在电脑上执行和托管工作。** NimoteHost 提供独立 CLI 和可选的桌面管理器，支持 Linux、macOS、Windows，以 Apache-2.0 许可证在 [NimoteHost 仓库](https://github.com/mobiledevloperlab/nimotehost)开放完整源码。NimoteCode 应用仍为商业闭源软件。Host 也可独立运行，通过 RPC、Go 客户端包和按需启用的 MCP 接口接入其他工具。
 
-连接关系是：**NimoteCode → 已有 SSH 连接 → NimoteHost → 项目工具与 Agent**。无需额外的 Nimote 账号、公网中继或 Host 入站端口；本地 API 需要认证，Host 凭据保留在电脑上。命令默认以 Host 所属的系统账号权限运行；需要隔离用户或访问范围时，应使用独立系统账号。
+Host 只在 SSH 认证后访问，不会新增公开的 Host 入站端口。直连 SSH 或自建 Tailscale 不需要绑定 Nimote Connect；如果选择 Nimote Connect 路径，则需要绑定 Nimote 账号并开启远程访问，详见 [Connect 指南](/zh/docs/connect)。本地 API 需要认证，Host 凭据保留在电脑上。命令默认以 Host 所属的系统账号权限运行；需要隔离用户或访问范围时，应使用独立系统账号。
 
 截图来自早期的 Android 客户端与 Host 构建，包括 NimoteCode 2.3.1（Build 64）和本地构建的 Host 2.4.0。实际功能和界面取决于所连接的 Host、客户端版本和已配置的工具。
 
@@ -53,7 +67,7 @@ Host 和托管进程需要保持运行，Host 或系统重启不会恢复原进�
 
 ### 实现透明，访问由你掌握
 
-Host 沿用已有的 SSH 认证连接，本地 HTTP API 仅监听回环地址并要求认证；Host 凭据保留在电脑上，无需额外的 Nimote 中继或公开 API 端口。你决定服务部署在哪里，也可以审查和修改处理访问的代码。
+Host 沿用已有的 SSH 认证连接，本地 HTTP API 仅监听回环地址并要求认证；Host 凭据保留在电脑上，Host 本身不会增加公开 API 端口。如果选择 Nimote Connect 路径，网络可达性由 Connect 单独提供。你决定 Host 部署在哪里，也可以审查和修改处理访问的代码。
 
 命令默认使用 Host 所属系统账号的权限，应按项目需要分配账号、审查 Agent 与插件权限，并保持依赖更新。Agent 的提示词与项目上下文可能发送给该 Agent 配置的模型服务商。开源让安全审查可验证，并不等于保证零漏洞或已经完成独立安全审计；漏洞反馈请按[安全政策与私密报告流程](https://github.com/mobiledevloperlab/nimotehost/blob/master/SECURITY.zh-CN.md)处理。
 

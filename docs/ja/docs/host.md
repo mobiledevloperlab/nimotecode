@@ -9,6 +9,20 @@ Nimote Connect に含まれる Host サービスで、ターミナル、タス�
 
 Nimote Connect には、ターミナル、タスク、対応 Agent セッションを管理する NimoteHost サービスが含まれます。プロジェクトにアクセスできる SSH アカウントを使い、PC と Host サービスを稼働させてください。アプリ内の Host セッションには Pro が必要です。
 
+## Connect と Host の役割
+
+SSH は常に通信と認証を担当します。**Nimote Connect** は SSH サーバーへの任意のネットワーク経路、**NimoteHost** は SSH の先でターミナル、タスク、対応 Agent セッションを継続する任意のサービスです。
+
+| 目的 | 必要なもの |
+| --- | --- |
+| SSH アドレスまたは自分の Tailscale へ接続 | SSH のみ。Connect 経路と Host は任意 |
+| **Connect / Tailscale** からペアリング済み PC を選択 | Nimote Connect、アカウントとのペアリング、リモートアクセスの有効化 |
+| ファイル、IDE、通常の SSH ターミナルを使用 | 認証済み SSH。Host は不要 |
+| 切断後もターミナル、タスク、Agent セッションを継続 | SSH 認証後の NimoteHost |
+| NimoteCode の Host セットアップから導入 | 両サービスを導入する Nimote Connect パッケージ |
+
+経路は **NimoteCode → 直接 SSH / 自分の Tailscale → SSH サーバー → 任意の Host**、または **NimoteCode → ペアリング済み Nimote Connect → SSH サーバー → 任意の Host** です。経路とペアリングは [Connect セットアップ](/ja/docs/connect)を参照してください。
+
 ## Nimote Connect をインストール {#download-nimotehost}
 
 [Nimote Connect をインストール](/ja/docs/host/getting-started) · [パッケージの互換性](/ja/docs/host/compatibility)
@@ -34,7 +48,7 @@ NimoteHost は独立したオープンソースプロジェクトです。Nimote
 
 NimoteCode はクライアント、NimoteHost はパソコン側の実行サービスです。Host は Linux、macOS、Windows 向けの CLI とデスクトップ管理画面を提供し、[専用リポジトリ](https://github.com/mobiledevloperlab/nimotehost)で完全なソースを Apache-2.0 として提供します。NimoteCode は商用クローズドソースです。Host は単独でも動作し、RPC、Go クライアント、MCP で連携できます。
 
-接続は **NimoteCode → SSH → NimoteHost → プロジェクトのツール**です。追加の Nimote アカウントや Host の公開ポートは不要で、認証情報はパソコンに残ります。コマンドは Host の OS アカウント権限で動くため、ユーザーを分離する場合は OS アカウントを分けてください。通常の SSH に Host は不要です。Host は切断後のタスク継続と対応 Agent の管理を追加します。
+Host は SSH 認証後にのみ利用され、追加の公開 Host ポートを開きません。直接 SSH または自分で管理する Tailscale には Connect のペアリングは不要です。Nimote Connect 経路を使う場合は Nimote アカウントとのペアリングとリモートアクセスの有効化が必要です。認証情報はパソコンに残ります。コマンドは Host の OS アカウント権限で動くため、ユーザーを分離する場合は OS アカウントを分けてください。
 
 NimoteHost セッションには NimoteCode 2.4.1 以降が必要です。サービスを導入しても旧アプリに入口は追加されません。
 
@@ -50,7 +64,7 @@ NimoteHost セッションには NimoteCode 2.4.1 以降が必要です。サー
 
 ### 透明な実装とアクセス管理
 
-既存の認証済み SSH を使い、認証付き HTTP API はループバックのみで待ち受けます。Host の認証情報はパソコンに残り、追加の Nimote 中継や公開 API ポートは不要です。実行場所とコードを自分で管理できます。
+既存の認証済み SSH を使い、認証付き HTTP API はループバックのみで待ち受けます。Host の認証情報はパソコンに残り、Host 自体は公開 API ポートを追加しません。Nimote Connect 経路を選ぶ場合、ネットワーク経路は Connect が別途提供します。実行場所とコードを自分で管理できます。
 
 コマンドは Host の OS アカウント権限で動作します。適切なアカウントを使い、Agent とプラグインの権限を確認し、依存関係を更新してください。Agent の入力やプロジェクト情報は設定済みモデル提供元に送信される場合があります。公開ソースは確認を可能にしますが、脆弱性ゼロや独立監査の完了を保証するものではありません。[セキュリティ方針と非公開報告](https://github.com/mobiledevloperlab/nimotehost/blob/master/SECURITY.md)を参照してください。
 

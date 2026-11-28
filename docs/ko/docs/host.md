@@ -9,6 +9,20 @@ Nimote Connect에 포함된 Host 서비스로 터미널, 작업과 호환 Agent 
 
 Nimote Connect에는 터미널, 작업, 호환 Agent 세션을 관리하는 NimoteHost 서비스가 포함됩니다. 프로젝트에 접근할 수 있는 SSH 계정을 사용하고 컴퓨터와 Host 서비스를 계속 실행하세요. 앱에서 Host 세션을 사용하려면 Pro가 필요합니다.
 
+## Connect와 Host의 역할
+
+SSH는 항상 전송과 인증을 담당합니다. **Nimote Connect**는 SSH 서버로 가는 선택적 네트워크 경로이고, **NimoteHost**는 SSH 뒤에서 관리형 터미널, 작업과 호환 Agent 세션을 계속 실행하는 선택적 서비스입니다.
+
+| 사용 목적 | 필요한 구성 |
+| --- | --- |
+| SSH 주소 또는 직접 관리하는 Tailscale에 연결 | SSH만 필요하며 Connect 경로와 Host는 선택 사항 |
+| **Connect / Tailscale**에서 연결된 컴퓨터 선택 | Nimote Connect 설치, 계정 연결, 원격 접속 활성화 |
+| 파일, IDE 기능 또는 일반 SSH 터미널 사용 | 인증된 SSH 연결만 필요하며 Host는 불필요 |
+| 휴대폰 연결이 끊겨도 터미널, 작업 또는 Agent 세션 유지 | SSH 인증 뒤의 NimoteHost |
+| NimoteCode의 Host 설정에서 설치 | 두 서비스를 함께 설치하는 Nimote Connect 패키지 |
+
+경로는 **NimoteCode → 직접 SSH / 개인 Tailscale → SSH 서버 → 선택적 Host** 또는 **NimoteCode → 연결된 Nimote Connect 경로 → SSH 서버 → 선택적 Host**입니다. 네트워크 경로와 연결 절차는 [Connect 설치 안내](/ko/docs/connect)를 확인하세요.
+
 ## Nimote Connect 설치 {#download-nimotehost}
 
 [Nimote Connect 설치](/ko/docs/host/getting-started) · [패키지 호환성](/ko/docs/host/compatibility)
@@ -34,7 +48,7 @@ NimoteHost는 독립 오픈소스 프로젝트로 제공됩니다. NimoteCode에
 
 NimoteCode는 클라이언트이고 NimoteHost는 컴퓨터에서 작업을 실행합니다. Host는 Linux, macOS, Windows용 CLI와 데스크톱 관리자를 제공하며 [전용 저장소](https://github.com/mobiledevloperlab/nimotehost)에서 전체 소스를 Apache-2.0으로 제공합니다. NimoteCode 앱은 상용 비공개 소스로 유지됩니다. Host는 독립 실행 및 RPC, Go 클라이언트, MCP 연동도 지원합니다.
 
-연결은 **NimoteCode → SSH → NimoteHost → 프로젝트 도구** 순서입니다. 추가 Nimote 계정이나 공개 Host 포트가 필요 없으며 인증 정보는 컴퓨터에 남습니다. 명령은 Host의 OS 계정 권한으로 실행되므로 사용자 격리가 필요하면 OS 계정을 분리하세요. 일반 SSH에는 Host가 필요 없으며 Host는 연결 해제 후 작업 지속과 호환 Agent 관리를 추가합니다.
+Host는 SSH 인증 뒤에만 접근하며 별도의 공개 Host 포트를 열지 않습니다. 직접 SSH 또는 개인 Tailscale 경로에는 Connect 연결이 필요하지 않습니다. Nimote Connect 경로를 선택하면 Nimote 계정에 연결하고 원격 접속을 활성화해야 합니다. 인증 정보는 컴퓨터에 남습니다. 명령은 Host의 OS 계정 권한으로 실행되므로 사용자 격리가 필요하면 OS 계정을 분리하세요.
 
  NimoteHost 세션에는 NimoteCode 2.4.1 이상이 필요합니다. 서비스를 설치해도 이전 앱에 해당 화면이 추가되지는 않습니다.
 
@@ -50,7 +64,7 @@ NimoteCode는 클라이언트이고 NimoteHost는 컴퓨터에서 작업을 실�
 
 ### 투명한 구현 및 접근 관리
 
-기존 인증 SSH를 사용하고 인증 HTTP API는 루프백에서만 수신합니다. Host 인증 정보는 컴퓨터에 남으며 추가 Nimote 중계나 공개 API 포트가 필요 없습니다. 실행 위치와 코드를 직접 관리하세요.
+기존 인증 SSH를 사용하고 인증 HTTP API는 루프백에서만 수신합니다. Host 인증 정보는 컴퓨터에 남으며 Host 자체는 공개 API 포트를 추가하지 않습니다. Nimote Connect 경로를 선택하면 네트워크 경로는 Connect가 별도로 제공합니다. 실행 위치와 코드를 직접 관리하세요.
 
 명령은 Host의 OS 계정 권한으로 실행됩니다. 적절한 계정을 사용하고 Agent와 플러그인 권한을 검토하며 의존성을 업데이트하세요. Agent 입력 및 프로젝트 정보는 설정된 모델 제공자에게 전송될 수 있습니다. 소스 공개는 검토를 가능하게 하지만 무결점 보안이나 독립 감사 완료를 보장하지 않습니다. [보안 정책 및 비공개 신고](https://github.com/mobiledevloperlab/nimotehost/blob/master/SECURITY.md)를 확인하세요.
 

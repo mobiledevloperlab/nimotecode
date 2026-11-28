@@ -11,6 +11,15 @@ Para usar la conexión pública desde la lista de dispositivos vinculados de Nim
 
 Connect proporciona la ruta de red al servidor SSH del ordenador. Después de autenticarte puedes abrir espacios de trabajo remotos, archivos y terminales SSH. El modo Host es una opción independiente para tareas persistentes y sesiones de Agent; no es necesario para SSH público ni para el terminal. El paquete comercial actual también incluye el servicio Host.
 
+| Función | Connect | Host |
+| --- | --- | --- |
+| Propósito | Llega al servidor SSH mediante una ruta Nimote vinculada | Mantiene terminales, tareas y Agents compatibles en el ordenador |
+| Necesario para SSH directo o tu Tailscale | No | No |
+| Necesario al elegir un equipo Connect vinculado | Sí | No |
+| Necesario para sesiones Host gestionadas | El paquete lo instala, pero la ruta Connect es opcional si SSH ya es accesible | Sí |
+
+Instalar el paquete no obliga a usar la ruta Connect: puedes utilizar el servicio Host incluido a través de una ruta SSH que ya controles. Consulta [Sesiones Host](/es/docs/host) para los conceptos y [Instalar Connect para Host](/es/docs/host/getting-started) para la configuración desde la app.
+
 La [página de versiones de Nimote Connect](https://github.com/mobiledevloperlab/nimote-connect/releases) ofrece paquetes CLI estables con Connect y Host para macOS, Linux y Windows en arm64 y amd64. Usa el paquete y el archivo `.sha256` de la misma versión. Elige `darwin-arm64` para Apple silicon, `darwin-amd64` para Intel Mac, `linux-amd64` para Linux x86_64, `linux-arm64` para Linux aarch64, `windows-amd64` para Windows x64 o `windows-arm64` para Windows ARM. La versión pública actual contiene paquetes CLI.
 
 En macOS y Linux compatibles, conéctate primero por SSH en NimoteCode y elige **Máquinas → Host → Instalar Nimote Connect**. El asistente consulta las versiones en nimotecode.com y descarga y verifica el paquete de GitHub. En Windows, o si no puedes usar el asistente, instala manualmente.
