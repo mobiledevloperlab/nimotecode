@@ -17,7 +17,7 @@ Si no se reconoce una compra anterior, compruebe la cuenta de la tienda de la pl
 
 ## Acceso a las funciones
 
-Los límites indicados corresponden a la próxima versión 2.5.0. Consulta tu versión instalada y [Gratis y Pro](/es/pro) para conocer el acceso de tu cuenta.
+Los límites indicados corresponden a la versión 2.5.0. Consulta tu versión instalada y [Gratis y Pro](/es/pro) para conocer el acceso de tu cuenta.
 
 Free incluye Git básico con fetch, push, pull, creación y cambio de ramas, además de clonación de GitHub y depuración básica. Free también incluye búsqueda de contenido remoto, hasta dos terminales activos, Linux local básico y 10 tareas del Agent integrado al día. Renombrar o borrar ramas, gestionar stashes, hacer merge o rebase manual, usar Git AI, la colaboración avanzada en GitHub, Docker y Dev Containers, evaluar o vigilar expresiones, tareas del Agent ilimitadas, IA integrada en el terminal, más de dos terminales, gestión de herramientas de Linux local y sesiones Host requieren Pro. Se aplican los permisos y los requisitos de compatibilidad.
 

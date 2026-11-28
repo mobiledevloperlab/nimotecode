@@ -5,7 +5,7 @@ description: "Configuración, procedimientos y referencia de la interfaz: Pregun
 
 # Preguntas frecuentes de NimoteCode
 
-Los límites indicados corresponden a la próxima versión 2.5.0. Consulta tu versión instalada y [Gratis y Pro](/es/pro) para conocer el acceso de tu cuenta.
+Los límites indicados corresponden a la versión 2.5.0. Consulta tu versión instalada y [Gratis y Pro](/es/pro) para conocer el acceso de tu cuenta.
 
 <!-- faq:start -->
 

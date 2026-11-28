@@ -5,7 +5,7 @@ description: 快速了解 NimoteCode 的本地、Android 本地 Linux 与 SSH �
 
 # 常见问题
 
-以下限额来自即将发布的 2.5.0 方案对比。请以已安装版本及[免费版与 Pro](/zh/pro)中的账号权益为准。
+以下限额来自 2.5.0 方案对比。请以已安装版本及[免费版与 Pro](/zh/pro)中的账号权益为准。
 
 <!-- faq:start -->
 

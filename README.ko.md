@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nimotecode.com/ko/releases/2.4.1"><img src="https://img.shields.io/badge/NimoteCode-2.4.1-2563EB?style=flat-square" alt="NimoteCode 2.4.1"></a>
+  <a href="https://nimotecode.com/ko/releases/2.5.0"><img src="https://img.shields.io/badge/NimoteCode-2.5.0-2563EB?style=flat-square" alt="NimoteCode 2.5.0"></a>
   <a href="https://nimotecode.com/ko/docs"><img src="https://img.shields.io/badge/docs-online-2563EB?style=flat-square" alt="Documentation"></a>
   <a href="https://github.com/mobiledevloperlab/nimotehost"><img src="https://img.shields.io/badge/NimoteHost-Apache--2.0-64748B?style=flat-square" alt="NimoteHost companion license: Apache-2.0"></a>
 </p>
@@ -27,7 +27,7 @@
   <a href="#workflow">개발 흐름</a> ·
   <a href="#workspace-modes">네 가지 모드</a> ·
   <a href="#quick-start">빠른 시작</a> ·
-  <a href="#latest-release">2.5.0 · 출시 예정</a> ·
+  <a href="#latest-release">2.5.0 · 출시됨</a> ·
   <a href="#nimotehost">NimoteHost</a> ·
   <a href="https://nimotecode.com/ko/docs">문서</a> ·
   <a href="https://github.com/mobiledevloperlab/nimote_issues/issues">문제 보고</a>
@@ -157,7 +157,7 @@ iPhone과 iPad에서는 Local Linux를 사용할 수 없으며 SSH 호스트에�
 
 <a id="latest-release"></a>
 
-## NimoteCode 2.5.0 · 출시 예정
+## NimoteCode 2.5.0 · 출시됨
 
 - 개인 Tailscale로 페어링된 컴퓨터에 연결하거나 Pro의 Nimote Connect 경로를 사용하세요.
 - Pro에서 지속 tmux 세션과 터미널 내 AI를 사용하고 SSH로 NimoteHost와 Nimote Connect를 설치하거나 업데이트하세요.
@@ -166,7 +166,7 @@ iPhone과 iPad에서는 Local Linux를 사용할 수 없으며 SSH 호스트에�
 - 내장 Codex의 속도와 안정성을 개선하고 Android 로컬 Linux 개발 도구 모음을 지원합니다.
 - Free에는 기본 Git(가져오기, 푸시, 풀, 브랜치 전환), 프로젝트 검색, 하루 10회의 내장 Agent 작업, 기본 LSP와 디버깅, 활성 터미널 2개, 기본 로컬 Linux가 포함됩니다. Pro에서는 무제한 Agent 작업, 터미널 내 AI, 고급 Git 및 GitHub 워크플로, Host, Docker 및 Dev Containers, 고급 언어 및 디버그 작업, SSH 일괄 전송을 사용할 수 있습니다.
 
-[2.5.0 전체 릴리스 노트 읽기](https://nimotecode.com/ko/releases/2.5.0) · [현재 출시 버전 2.4.1](https://nimotecode.com/ko/releases/2.4.1)
+[2.5.0 전체 릴리스 노트 읽기](https://nimotecode.com/ko/releases/2.5.0) · [이전 릴리스 2.4.1](https://nimotecode.com/ko/releases/2.4.1)
 
 <a id="nimotehost"></a>
 

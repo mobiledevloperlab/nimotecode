@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nimotecode.com/zh/releases/2.4.1"><img src="https://img.shields.io/badge/NimoteCode-2.4.1-2563EB?style=flat-square" alt="NimoteCode 2.4.1"></a>
+  <a href="https://nimotecode.com/zh/releases/2.5.0"><img src="https://img.shields.io/badge/NimoteCode-2.5.0-2563EB?style=flat-square" alt="NimoteCode 2.5.0"></a>
   <a href="https://nimotecode.com/zh/docs"><img src="https://img.shields.io/badge/docs-中文-2563EB?style=flat-square" alt="Documentation"></a>
   <a href="https://github.com/mobiledevloperlab/nimotehost"><img src="https://img.shields.io/badge/NimoteHost-Apache--2.0-64748B?style=flat-square" alt="NimoteHost companion license: Apache-2.0"></a>
 </p>
@@ -27,7 +27,7 @@
   <a href="#workflow">实景工作流</a> ·
   <a href="#workspace-modes">四种模式</a> ·
   <a href="#quick-start">快速开始</a> ·
-  <a href="#latest-release">2.5.0 · 待发布</a> ·
+  <a href="#latest-release">2.5.0 · 已发布</a> ·
   <a href="#nimotehost">NimoteHost</a> ·
   <a href="https://nimotecode.com/zh/docs">文档</a> ·
   <a href="https://github.com/mobiledevloperlab/nimote_issues/issues">反馈问题</a>
@@ -155,7 +155,7 @@ iPhone 和 iPad 不支持 Local Linux，可通过 SSH 主机运行开发命令�
 
 <a id="latest-release"></a>
 
-## NimoteCode 2.5.0 · 待发布
+## NimoteCode 2.5.0 · 已发布
 
 - 通过个人 Tailscale 连接已配对电脑，或使用 Pro 的 Nimote Connect 路径。
 - Pro 支持恢复 tmux 持久会话和终端内嵌 AI；可通过 SSH 安装或更新 NimoteHost 与 Nimote Connect。
@@ -164,7 +164,7 @@ iPhone 和 iPad 不支持 Local Linux，可通过 SSH 主机运行开发命令�
 - 内置 Codex 响应更快、更可靠，Android 本地 Linux 支持开发工具包。
 - Free 包含基础 Git（获取、推送、拉取和分支切换）、项目搜索、每日 10 次内置 Agent 任务、基础 LSP 与调试、两个活动终端，以及基础 Local Linux。Pro 增加不限次 Agent 任务、终端内嵌 AI、高级 Git 与 GitHub 工作流、Host、Docker 和 Dev Container、高级语言与调试操作，以及 SSH 批量传输。
 
-[阅读完整 2.5.0 发布说明](https://nimotecode.com/zh/releases/2.5.0) · [当前正式版本 2.4.1](https://nimotecode.com/zh/releases/2.4.1)
+[阅读完整 2.5.0 发布说明](https://nimotecode.com/zh/releases/2.5.0) · [上一版本 2.4.1](https://nimotecode.com/zh/releases/2.4.1)
 
 <a id="nimotehost"></a>
 

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useData } from 'vitepress'
-import { latestRelease, upcomingRelease } from '../data/releases'
+import { latestRelease } from '../data/releases'
 
 type Release = {
   version: string
@@ -13,6 +13,7 @@ type Release = {
 
 const releases: Release[] = [
   { version: latestRelease.version, date: latestRelease.date, build: latestRelease.build, summary: latestRelease.homeSummary },
+  { version: '2.4.1', date: { "en": "November 19, 2026", "zh": "2026 年 11 月 19 日", "es": "19 de noviembre de 2026", "ja": "2026 年 11 月 19 日", "ko": "2026년 11월 19일" }, build: '66', summary: { "en": "Host sessions, file transfers, and project tasks", "zh": "Host 会话、文件传输与项目任务", "es": "Sesiones Host, transferencias y tareas de proyecto", "ja": "Host セッション、ファイル転送、プロジェクトタスク", "ko": "Host 세션, 파일 전송 및 프로젝트 작업" } },
   { version: '2.3.0', date: {"en": "November 7, 2026", "zh": "2026 年 11 月 7 日", "es": "7 de noviembre de 2026", "ja": "2026 年 11 月 7 日", "ko": "2026년 11월 7일"}, build: '62', summary: {"en": "Workspace modes, Windows SSH, Docker and Dev Containers", "zh": "工作区模式、Windows SSH、Docker 与 Dev Containers", "es": "Modos de trabajo, Windows SSH, Docker y Dev Containers", "ja": "ワークスペースモード、Windows SSH、Docker と Dev Containers", "ko": "작업 공간 모드, Windows SSH, Docker와 Dev Containers"} },
   { version: '2.2.0', date: { en: 'November 2, 2026', zh: '2026 年 11 月 2 日', es: '2 de noviembre de 2026', ja: '2026 年 11 月 2 日', ko: '2026년 11월 2일' }, build: '60', level: { en: 'Update', zh: '更新', es: 'Actualización', ja: 'アップデート', ko: '업데이트' }, summary: { en: 'Native GitHub workflows, more reliable search, and experimental Android Local Linux toolkits.', zh: '原生 GitHub 工作流、更可靠的搜索与实验性 Android Local Linux 工具包。', es: 'Flujos nativos de GitHub, búsqueda más fiable y herramientas experimentales de Android Local Linux.', ja: 'ネイティブ GitHub ワークフロー、より安定した検索、実験的な Android Local Linux ツールキット。', ko: '네이티브 GitHub 워크플로, 더 안정적인 검색, 실험적인 Android Local Linux 도구 키트.' } },
   { version: '2.1.0', date: { en: 'October 27, 2026', zh: '2026 年 10 月 27 日', es: '27 de octubre de 2026', ja: '2026 年 10 月 27 日', ko: '2026년 10월 27일' }, build: '59', level: { en: 'Update', zh: '更新', es: 'Actualización', ja: 'アップデート', ko: '업데이트' }, summary: { en: 'A more consistent workspace and a more efficient Agent for large codebases.', zh: '更统一的工作区，以及更高效处理大型代码库的 Agent。', es: 'Un espacio de trabajo más coherente y un Agente más eficiente para grandes bases de código.', ja: 'より一貫したワークスペースと、大規模コードベース向けに効率化された Agent。', ko: '더 일관된 작업 공간과 대규모 코드베이스에 더 효율적인 Agent.' } },
@@ -44,9 +45,8 @@ const releases: Release[] = [
 const { page } = useData()
 const locale = computed(() => {
   const key = page.value.relativePath.split('/')[0]
-  return key in upcomingRelease.copy ? key as keyof typeof upcomingRelease.copy : 'en'
+  return (['zh', 'es', 'ja', 'ko'].includes(key) ? key : 'en') as 'zh' | 'es' | 'ja' | 'ko' | 'en'
 })
-const upcomingCopy = computed(() => upcomingRelease.copy[locale.value])
 const localePath = computed(() => locale.value === 'en' ? '' : `/${locale.value}`)
 const copy = computed(() => ({ zh: {
   eyebrow: '最新版本', archive: '历史版本', latest: '当前版本', view: '查看发布说明', build: 'Build', more: '查看更早版本', count: '个版本'
@@ -82,18 +82,6 @@ const localized = (values: Record<string, string | undefined>) => values[locale.
       <ul class="release-highlights">
         <li v-for="highlight in releaseHighlights" :key="highlight">{{ highlight }}</li>
       </ul>
-    </div>
-  </section>
-
-  <section class="release-hero" aria-labelledby="upcoming-release-title">
-    <p class="release-eyebrow">{{ upcomingCopy.status }}</p>
-    <div class="release-hero-card">
-      <div class="release-hero-copy">
-        <h2 id="upcoming-release-title">NimoteCode {{ upcomingRelease.version }}</h2>
-        <p class="release-date">{{ copy.build }} {{ upcomingRelease.build }}</p>
-        <p class="release-summary">{{ upcomingCopy.homeSummary }}</p>
-        <a class="release-primary-link" :href="`${localePath}/releases/${upcomingRelease.version}`">{{ upcomingCopy.view }} <span aria-hidden="true">→</span></a>
-      </div>
     </div>
   </section>
 

@@ -79,7 +79,7 @@
     "nimoteLinux": "Linux local básico, las carpetas compartidas, la importación/exportación y el restablecimiento son gratuitos en dispositivos Android compatibles. La gestión de herramientas de desarrollo requiere Pro.",
     "nimoteGit": "Free incluye Git básico, con fetch, push, pull y creación o cambio de ramas. Las operaciones avanzadas de Git, Git AI y la colaboración avanzada en GitHub requieren Pro.",
     "nimoteLsp": "Con un servidor configurado, Free incluye diagnósticos, autocompletado y navegación básicos.",
-    "nimoteAi": "El plan Gratis de la próxima versión 2.5.0 incluye 10 tareas diarias del Agent integrado y búsqueda de contenido remoto. Pro incluye tareas integradas ilimitadas, agentes ACP externos e IA integrada en el terminal. Se aplican los límites y costes del proveedor.",
+    "nimoteAi": "El plan Gratis de NimoteCode 2.5.0 incluye 10 tareas diarias del Agent integrado y búsqueda de contenido remoto. Pro incluye tareas integradas ilimitadas, agentes ACP externos e IA integrada en el terminal. Se aplican los límites y costes del proveedor.",
     "nimoteHost": "El servicio NimoteHost incluido con Nimote Connect gestiona terminales, Agents compatibles y Task Inbox. Las sesiones de Host requieren Pro y que el ordenador, el servicio y el proceso sigan activos.",
     "blinkStart": "Blink documenta un terminal para iPhone/iPad con conexiones SSH y Mosh a hosts.",
     "blinkCode": "Blink Code abre archivos locales o remotos y servicios de VS Code. Documenta edición y commits de repositorios; las extensiones dependen del entorno Code seleccionado. No demuestra recuperación nativa de AI Agent.",

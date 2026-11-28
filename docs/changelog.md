@@ -11,7 +11,7 @@ This is the public record of notable product updates. For setup help, use the [d
 
 ## 2026
 
-### Version 2.5.0 · Upcoming
+### Version 2.5.0 · November 28, 2026
 
 Connect to paired computers, resume persistent terminals with Pro, use inline terminal AI, and install Nimote Connect over SSH.
 

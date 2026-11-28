@@ -14,7 +14,7 @@ Este es el registro público de actualizaciones notables de productos. Para obte
 
 ## 2026
 
-### Versión 2.5.0 · Próximamente
+### Versión 2.5.0 · 28 de noviembre de 2026
 
 Conecta equipos vinculados, reanuda terminales persistentes con Pro, usa IA integrada en el terminal e instala Nimote Connect por SSH.
 

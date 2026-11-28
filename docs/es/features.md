@@ -8,11 +8,11 @@ description: Abre tu proyecto desde el móvil y conéctate a tu ordenador para e
 <div class="product-reference">
 
 <details>
-<summary>Próximamente en 2.5.0</summary>
+<summary>Novedades en 2.5.0</summary>
 
-La próxima versión de NimoteCode 2.5.0 permitirá [conectar con un equipo vinculado mediante Tailscale personal](/es/docs/ssh#paired-computers), [reanudar un terminal SSH con tmux](/es/docs/terminal#persistent-ssh-terminal) o [instalar Nimote Connect por SSH](/es/docs/host/getting-started#install-over-ssh).
+NimoteCode 2.5.0 permite [conectar con un equipo vinculado mediante Tailscale personal](/es/docs/ssh#paired-computers), [reanudar un terminal SSH con tmux](/es/docs/terminal#persistent-ssh-terminal) o [instalar Nimote Connect por SSH](/es/docs/host/getting-started#install-over-ssh).
 
-[Próximamente en 2.5.0](/es/releases/2.5.0)
+[Novedades en 2.5.0](/es/releases/2.5.0)
 
 </details>
 

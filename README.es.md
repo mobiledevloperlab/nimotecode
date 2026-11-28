@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nimotecode.com/es/releases/2.4.1"><img src="https://img.shields.io/badge/NimoteCode-2.4.1-2563EB?style=flat-square" alt="NimoteCode 2.4.1"></a>
+  <a href="https://nimotecode.com/es/releases/2.5.0"><img src="https://img.shields.io/badge/NimoteCode-2.5.0-2563EB?style=flat-square" alt="NimoteCode 2.5.0"></a>
   <a href="https://nimotecode.com/es/docs"><img src="https://img.shields.io/badge/docs-online-2563EB?style=flat-square" alt="Documentation"></a>
   <a href="https://github.com/mobiledevloperlab/nimotehost"><img src="https://img.shields.io/badge/NimoteHost-Apache--2.0-64748B?style=flat-square" alt="NimoteHost companion license: Apache-2.0"></a>
 </p>
@@ -27,7 +27,7 @@
   <a href="#workflow">Flujo de trabajo</a> ·
   <a href="#workspace-modes">Cuatro modos</a> ·
   <a href="#quick-start">Inicio rápido</a> ·
-  <a href="#latest-release">2.5.0 · Próximamente</a> ·
+  <a href="#latest-release">2.5.0 · Publicada</a> ·
   <a href="#nimotehost">NimoteHost</a> ·
   <a href="https://nimotecode.com/es/docs">Documentación</a> ·
   <a href="https://github.com/mobiledevloperlab/nimote_issues/issues">Informar de un problema</a>
@@ -157,7 +157,7 @@ Local Linux no está disponible en iPhone o iPad; utiliza un host SSH para ejecu
 
 <a id="latest-release"></a>
 
-## NimoteCode 2.5.0 · Próximamente
+## NimoteCode 2.5.0 · Publicada
 
 - Conecta equipos vinculados mediante Tailscale personal o usa las rutas Nimote Connect de Pro.
 - Retoma sesiones tmux con Pro, usa IA integrada en el terminal e instala o actualiza NimoteHost y Nimote Connect por SSH.
@@ -166,7 +166,7 @@ Local Linux no está disponible en iPhone o iPad; utiliza un host SSH para ejecu
 - Codex integrado más rápido y fiable, y kits de Linux local en Android.
 - Free incluye Git básico (fetch, push, pull y cambio de ramas), búsqueda de proyectos, 10 tareas del Agent integrado al día, LSP y depuración básicos, dos terminales activos y Linux local básico. Pro añade tareas del Agent ilimitadas, IA integrada en el terminal, flujos avanzados de Git y GitHub, Host, Docker y Dev Containers, acciones avanzadas de lenguaje y depuración, y transferencias SSH por lotes.
 
-[Leer las notas completas de 2.5.0](https://nimotecode.com/es/releases/2.5.0) · [Versión publicada 2.4.1](https://nimotecode.com/es/releases/2.4.1)
+[Leer las notas completas de 2.5.0](https://nimotecode.com/es/releases/2.5.0) · [Versión anterior 2.4.1](https://nimotecode.com/es/releases/2.4.1)
 
 <a id="nimotehost"></a>
 

@@ -14,7 +14,7 @@ description: Product updates, new capabilities, fixes and compatibility notes fo
 
 ## 2026
 
-### バージョン 2.5.0 · 公開予定
+### バージョン 2.5.0 · 2026 年 11 月 28 日
 
 ペアリング済み PC に接続し、Pro の永続ターミナルとターミナル内 AI を利用して、SSH 経由で Nimote Connect をインストールできます。
 

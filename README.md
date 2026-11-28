@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nimotecode.com/releases/2.4.1"><img src="https://img.shields.io/badge/NimoteCode-2.4.1-2563EB?style=flat-square" alt="NimoteCode 2.4.1"></a>
+  <a href="https://nimotecode.com/releases/2.5.0"><img src="https://img.shields.io/badge/NimoteCode-2.5.0-2563EB?style=flat-square" alt="NimoteCode 2.5.0"></a>
   <a href="https://nimotecode.com/docs"><img src="https://img.shields.io/badge/docs-online-2563EB?style=flat-square" alt="Documentation"></a>
   <a href="https://github.com/mobiledevloperlab/nimotehost"><img src="https://img.shields.io/badge/NimoteHost-Apache--2.0-64748B?style=flat-square" alt="NimoteHost companion license: Apache-2.0"></a>
 </p>
@@ -27,7 +27,7 @@
   <a href="#workflow">See the workflow</a> ·
   <a href="#workspace-modes">Four modes</a> ·
   <a href="#quick-start">Quick start</a> ·
-  <a href="#latest-release">2.5.0 · Upcoming</a> ·
+  <a href="#latest-release">2.5.0 · Released</a> ·
   <a href="#nimotehost">NimoteHost</a> ·
   <a href="https://nimotecode.com/docs">Documentation</a> ·
   <a href="https://github.com/mobiledevloperlab/nimote_issues/issues">Report an issue</a>
@@ -155,7 +155,7 @@ Local Linux is unavailable on iPhone and iPad; use an SSH host for development c
 
 <a id="latest-release"></a>
 
-## NimoteCode 2.5.0 · Upcoming
+## NimoteCode 2.5.0 · Released
 
 - Connect to paired computers through personal Tailscale, or use Pro Nimote Connect routes.
 - Resume persistent tmux sessions with Pro, use inline terminal AI, and install or update NimoteHost and Nimote Connect over SSH.
@@ -164,7 +164,7 @@ Local Linux is unavailable on iPhone and iPad; use an SSH host for development c
 - Faster, more reliable built-in Codex and Android Local Linux toolkits.
 - Free includes basic Git (fetch, push, pull and branch switching), project search, 10 built-in Agent tasks per day, basic LSP and debugging, two active terminals, and basic Local Linux. Pro adds unlimited Agent tasks, terminal inline AI, advanced Git and GitHub workflows, Host, Docker and Dev Containers, advanced language and debugger actions, and batch SSH transfers.
 
-[Read the complete 2.5.0 release notes](https://nimotecode.com/releases/2.5.0) · [Current release 2.4.1](https://nimotecode.com/releases/2.4.1)
+[Read the complete 2.5.0 release notes](https://nimotecode.com/releases/2.5.0) · [Previous release 2.4.1](https://nimotecode.com/releases/2.4.1)
 
 <a id="nimotehost"></a>
 

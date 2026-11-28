@@ -14,7 +14,7 @@ description: Product updates, new capabilities, fixes and compatibility notes fo
 
 ## 2026
 
-### 버전 2.5.0 · 출시 예정
+### 버전 2.5.0 · 2026년 11월 28일
 
 페어링된 컴퓨터에 연결하고 Pro 지속 터미널과 터미널 내 AI를 사용하며 SSH로 Nimote Connect를 설치하세요.
 

@@ -5,7 +5,7 @@ description: Concise answers about NimoteCode local, Android Local Linux and SSH
 
 # NimoteCode FAQ
 
-The limits below follow the upcoming 2.5.0 comparison. Check your installed version and [Free and Pro](/pro) for account-specific access.
+The limits below follow the 2.5.0 comparison. Check your installed version and [Free and Pro](/pro) for account-specific access.
 
 <!-- faq:start -->
 

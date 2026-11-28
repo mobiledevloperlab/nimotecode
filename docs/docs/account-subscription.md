@@ -17,7 +17,7 @@ If a previous purchase is not recognized, confirm the platform-store account and
 
 ## Feature access
 
-The limits below follow the upcoming 2.5.0 comparison. Check your installed version and [Free and Pro](/pro) for account-specific access.
+The limits below follow the 2.5.0 comparison. Check your installed version and [Free and Pro](/pro) for account-specific access.
 
 Free includes basic Git, including fetch, push, pull, and creating or switching branches, as well as GitHub cloning and basic debugging. Free also includes remote content search, up to two active terminals, basic Local Linux, and 10 built-in Agent tasks per day. Pro includes branch rename and deletion, stashes, manual merge and rebase, Git AI, advanced GitHub collaboration, Docker and Dev Containers, debugger expressions and watches, unlimited built-in Agent tasks, terminal inline AI, more than two terminals, Local Linux development tool management, and Host sessions. Compatible tools and permissions apply.
 
