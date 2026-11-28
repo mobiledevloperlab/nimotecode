@@ -53,7 +53,7 @@ Explorer 提供本地、远程 SSH、Local Linux 和演示入口，Recent Histor
 
 使用个人 Tailscale 时，先让两台设备加入同一个 tailnet，并在电脑上启用 SSH。选择电脑和 **通过 Tailscale 连接** 后，应用会使用同步的 Tailscale IP 或 MagicDNS 名称。用电脑上的 SSH 用户名和密码或密钥登录。连接失败时，核对同步地址和 SSH 端口。使用主机名时也请检查 MagicDNS。
 
-Nimote Connect 公网接入仍在规划中，Free 与 Pro 的可用额度待定。普通 SSH 和个人 Tailscale 可用。
+在 Android 和 iOS 上使用 Nimote Connect 托管公网连接，需要 Pro，并且目标电脑已绑定并开启公网访问。普通 SSH 和个人 Tailscale 可独立使用。
 
 
 ## 选择项目根目录

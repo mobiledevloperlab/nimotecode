@@ -46,7 +46,7 @@ description: 휴대폰에서 프로젝트를 열고 개발 컴퓨터에 연결�
 <details>
 <summary>기능 이용 권한</summary>
 
-현재 계정과 플랫폼에서 사용할 수 있는 기능은 앱에 표시됩니다. Git 쓰기, 다중 터미널, Agent 실행, Docker, LSP, 디버깅은 해당 Pro, 체험, Early Access 권한에 따라 제공됩니다.
+현재 계정과 플랫폼에서 사용할 수 있는 기능은 앱에 표시됩니다. Free에는 기본 Git, 최대 2개의 활성 터미널, 하루 10회의 내장 Agent 작업, 원격 내용 검색, 기본 LSP와 디버깅, 기본 로컬 Linux가 포함됩니다. Pro에서는 고급 Git 및 GitHub 워크플로, 무제한 Agent 작업, 터미널 내 AI, 3개 이상의 터미널, Host, Docker, 고급 언어 및 디버그 작업, SSH 일괄 전송, 로컬 Linux 개발 도구 관리를 사용할 수 있습니다.
 
 권한과 복원은 [계정 및 구독](/ko/docs/account-subscription), 현재 조건은 [Early Access](/ko/pro)에서 확인하세요.
 

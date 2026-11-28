@@ -46,7 +46,7 @@ description: 在手机或平板打开项目，连接开发电脑，在同一工�
 <details>
 <summary>功能权限</summary>
 
-应用会显示当前账户与平台对应的功能权限。Git 写操作、多终端、Agent 执行、Docker、LSP 和调试等功能，按适用的 Pro、试用或 Early Access 权益开放。
+应用会显示当前账户与平台对应的功能权限。Free 包含基础 Git、最多两个活动终端、每日 10 次内置 Agent 任务、远程内容搜索、基础 LSP 与调试，以及基础 Local Linux。Pro 增加高级 Git 与 GitHub 工作流、不限次内置 Agent 任务、终端内嵌 AI、两个以上终端、Host、Docker、高级语言与调试操作、SSH 批量传输及 Local Linux 开发工具管理。
 
 查看[账户与订阅](/zh/docs/account-subscription)了解权益和恢复方式，或查看 [Early Access](/zh/pro) 当前说明。
 

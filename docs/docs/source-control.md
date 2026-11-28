@@ -66,7 +66,7 @@ Open a changed file to compare its old and new contents. Open a commit in **Comm
 
 ## Switch branches
 
-Select the branch name in the header to search for a branch, create one, or check out an existing branch. Check uncommitted work before switching. Git write availability and remote permissions are shown in the app for the current account and workspace.
+Select the branch name in the header to search for a branch, create one, or check out an existing branch. Check uncommitted work before switching. Advanced Git write operations require Pro; the app shows available actions and remote permissions for the current account and workspace.
 
 </div>
 

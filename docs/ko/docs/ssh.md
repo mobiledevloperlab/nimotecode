@@ -53,7 +53,7 @@ NimoteCode 2.5.0에 로그인하고 연결 선택 화면에서 **Connect / Tails
 
 개인 Tailscale을 사용하려면 두 기기를 같은 tailnet에 연결하고 컴퓨터에서 SSH를 활성화하세요. 컴퓨터를 고르고 Tailscale을 통한 연결을 선택하면 동기화된 IP 또는 MagicDNS 이름이 사용됩니다. 컴퓨터의 SSH 사용자 이름과 비밀번호 또는 키로 로그인하세요. 연결이 실패하면 주소와 SSH 포트를 확인하고 호스트 이름을 쓸 때는 MagicDNS도 확인하세요.
 
-Nimote Connect의 공용 인터넷 접속은 계획 단계이며 Free 및 Pro 한도는 미정입니다. 일반 SSH와 개인 Tailscale은 사용할 수 있습니다.
+Android와 iOS에서 Nimote Connect 관리형 인터넷 연결을 사용하려면 Pro와 원격 접근을 활성화한 페어링 기기가 필요합니다. 직접 SSH와 개인 Tailscale은 별도로 이용할 수 있습니다.
 
 
 ## 프로젝트 루트 선택

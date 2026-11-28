@@ -10,9 +10,7 @@ description: "Configuración, procedimientos y referencia de la interfaz: Depura
 
 ## Preparar una sesión de depuración
 
-La depuración requiere Pro y un adaptador configurado.
-
-El host de destino necesita un adaptador compatible y una configuración de inicio para el proyecto. Una vez preparados, abra el panel Debug y seleccione **Start Debug**. La depuración requiere acceso Pro.
+Se requieren un adaptador de depuración compatible y una configuración de inicio. Free incluye iniciar una sesión, avanzar paso a paso y consultar variables y la pila de llamadas; las expresiones y variables observadas requieren Pro. Abre el panel Debug y selecciona **Start Debug** tras configurar estos requisitos.
 
 </div>
 

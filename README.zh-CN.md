@@ -157,12 +157,12 @@ iPhone 和 iPad 不支持 Local Linux，可通过 SSH 主机运行开发命令�
 
 ## NimoteCode 2.5.0 · 待发布
 
-- 通过个人 Tailscale 或受支持的 Nimote Connect 路径连接已配对电脑。
+- 通过个人 Tailscale 连接已配对电脑，或使用 Pro 的 Nimote Connect 路径。
 - Pro 支持恢复 tmux 持久会话和终端内嵌 AI；可通过 SSH 安装或更新 NimoteHost 与 Nimote Connect。
 - 改善 SSH 重连、终端分屏、输入、滚动与复制。
 - 改善手机和平板布局、编辑器折叠、搜索高亮、Git 文件历史与远程文件操作。
 - 内置 Codex 响应更快、更可靠，Android 本地 Linux 支持开发工具包。
-- Free 用户现在可以使用基础 Git、项目搜索和更多日常开发工具，Pro 权益提示与实际可用功能更加一致。图形化推送、拉取、分支、Stash、Git AI 及 GitHub 高级集成需要 Pro。Docker 和 Dev Container 需要 Pro 及兼容的主机。启动调试需要 Pro 和已配置的调试适配器。
+- Free 包含基础 Git（获取、推送、拉取和分支切换）、项目搜索、每日 10 次内置 Agent 任务、基础 LSP 与调试、两个活动终端，以及基础 Local Linux。Pro 增加不限次 Agent 任务、终端内嵌 AI、高级 Git 与 GitHub 工作流、Host、Docker 和 Dev Container、高级语言与调试操作，以及 SSH 批量传输。
 
 [阅读完整 2.5.0 发布说明](https://nimotecode.com/zh/releases/2.5.0) · [当前正式版本 2.4.1](https://nimotecode.com/zh/releases/2.4.1)
 
@@ -224,7 +224,7 @@ iPhone 和 iPad 不支持 Local Linux，可通过 SSH 主机运行开发命令�
 
 ### 使用条件与对比说明
 
-账号权益以免费与 Pro 说明及已安装版本为准。Nimote Connect 随附的 NimoteHost 服务提供托管会话。恢复、审批与 Task Inbox 取决于 Host 版本、配置及 Agent 兼容性。电脑、服务与托管进程需要持续运行，Host 会话需要 Pro。受支持的 Android 设备可免费使用基础 Local Linux。Free 包含基础 Git、GitHub 克隆、基础 LSP 和基础调试。Git AI、GitHub 高级协作和高级调试功能需要 Pro。
+账号权益以免费与 Pro 说明及已安装版本为准。Nimote Connect 随附的 NimoteHost 服务提供托管会话。恢复、审批与 Task Inbox 取决于 Host 版本、配置及 Agent 兼容性。电脑、服务与托管进程需要持续运行，Host 会话需要 Pro。受支持的 Android 设备可免费使用基础 Local Linux。Free 包含基础 Git、GitHub 克隆、远程内容搜索、每日 10 次内置 Agent 任务、基础 LSP 和基础调试。Git AI、GitHub 高级协作和高级调试功能需要 Pro。
 
 Blink Code 集成 VS Code 服务；已记录的仓库编辑和扩展访问取决于所连接的环境。Blink 的 LSP 和 AI Agent 工作流未获逐项确认，不因其可打开远程 IDE 就直接计为支持。本地 Unix 命令工具不等于完整 Linux 环境。Mosh 网络漫游、tmux 重附着与结构化 Agent 恢复各有不同条件。
 

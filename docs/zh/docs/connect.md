@@ -7,6 +7,8 @@ description: "为 macOS、Linux 或 Windows 选择并校验正确的 Nimote Conn
 
 Nimote Connect 提供通往电脑 SSH 服务的网络路径。在 NimoteCode 的 **Connect / Tailscale** 列表中选择已绑定电脑时，必须安装它。如果你已有可访问的 SSH 地址，或自己配置了 Tailscale IP / MagicDNS，可直接使用 SSH，不需要 Connect。
 
+在 Android 和 iOS 上，通过 Nimote Connect 托管路径选择已绑定电脑需要 Pro；直连 SSH 和个人 Tailscale 不需要 Connect 或 Pro。
+
 安装包还会部署 NimoteHost。Host 用于 SSH 认证后的持久任务和 Agent 会话，但不是公网 SSH 或终端的前提。
 
 | 功能 | Connect | Host |

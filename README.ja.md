@@ -159,12 +159,12 @@ Local Linux は iPhone・iPad では利用できません。開発コマンド�
 
 ## NimoteCode 2.5.0 · 公開予定
 
-- 個人用 Tailscale または対応する Nimote Connect 経路でペアリング済み PC に接続できます。
+- 個人用 Tailscale でペアリング済み PC に接続するか、Pro の Nimote Connect 経路を利用できます。
 - Pro で永続 tmux セッションとターミナル内 AI を利用し、SSH 経由で NimoteHost と Nimote Connect をインストール・更新できます。
 - SSH の再接続、ターミナルの分割、入力、スクロール、コピーを改善しました。
 - スマートフォンとタブレットのレイアウト、エディターの折りたたみ、検索の強調表示、Git ファイル履歴、リモートファイル操作を改善しました。
 - 内蔵 Codex の速度と信頼性を改善し、Android のローカル Linux 開発ツールキットに対応しました。
-- Free では基本 Git、プロジェクト検索、その他の日常的な開発ツールを利用できるようになり、Pro 表示とアクセス案内が実際の機能と一致します。GUI でのプッシュ、プル、ブランチとスタッシュの操作、Git AI、高度な GitHub 連携には Pro が必要です。Docker と Dev Container には Pro と対応ホストが必要です。デバッグには Pro と設定済みのデバッグアダプターが必要です。
+- Free には基本 Git（フェッチ、プッシュ、プル、ブランチ切り替え）、プロジェクト検索、1 日 10 回の内蔵 Agent タスク、基本 LSP とデバッグ、2 つのアクティブターミナル、基本のローカル Linux が含まれます。Pro では無制限の Agent タスク、ターミナル内 AI、高度な Git と GitHub ワークフロー、Host、Docker と Dev Containers、高度な言語・デバッグ操作、SSH 一括転送を利用できます。
 
 [2.5.0 のリリースノートを読む](https://nimotecode.com/ja/releases/2.5.0) · [現在の公開版 2.4.1](https://nimotecode.com/ja/releases/2.4.1)
 
@@ -224,7 +224,7 @@ NimoteCode チームが公開資料に基づいて作成した、上記 UTC 日�
 
 ### 利用条件と比較の読み方
 
-アカウントの権限は Free・Pro の説明とインストール済みのバージョンをご確認ください。Nimote Connect に含まれる NimoteHost サービスがセッションを管理します。復元、承認、Task Inbox は Host のバージョン、設定、Agent の互換性に依存します。コンピューター、サービス、管理対象プロセスの継続稼働が必要です。Host セッションには Pro が必要です。Free では対応 Android 端末の基本ローカル Linux、基本 Git、GitHub からのクローン、基本 LSP と基本デバッグが利用できます。Git AI、高度な GitHub コラボレーション、高度なデバッグ機能には Pro が必要です。
+アカウントの権限は Free・Pro の説明とインストール済みのバージョンをご確認ください。Nimote Connect に含まれる NimoteHost サービスがセッションを管理します。復元、承認、Task Inbox は Host のバージョン、設定、Agent の互換性に依存します。コンピューター、サービス、管理対象プロセスの継続稼働が必要です。Host セッションには Pro が必要です。Free では対応 Android 端末の基本ローカル Linux、基本 Git、GitHub からのクローン、リモート内容検索、1 日 10 回の内蔵 Agent タスク、基本 LSP と基本デバッグが利用できます。Git AI、高度な GitHub コラボレーション、高度なデバッグ機能には Pro が必要です。
 
 Blink Code は VS Code サービスを統合します。文書にあるリポジトリ編集や拡張機能は接続先環境に依存します。Blink の LSP と AI Agent のワークフローは個別に確認できておらず、リモート IDE を開けることだけで対応とは判定していません。ローカルの Unix コマンド群は完全な Linux 環境ではありません。Mosh のローミング、tmux の再接続、構造化された Agent セッションの復元は条件が異なります。
 

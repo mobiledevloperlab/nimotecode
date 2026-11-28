@@ -79,7 +79,7 @@ No. SSH shell access and SFTP file access depend on separate server settings. Th
 
 ### What can I use for free?
 
-The free plan includes local and SSH workspaces, editing and the basic terminal. Features such as advanced Git workflows, multiple terminals and language services may require Pro. Check [Free and Pro](/pro) and the availability shown in the app for your account.
+The free plan includes local and SSH workspaces, editing and the basic terminal. Features such as advanced Git workflows, more than two terminals and advanced language services may require Pro. Check [Free and Pro](/pro) and the availability shown in the app for your account.
 
 <div class="seo-cta">
   <p><strong>Install NimoteCode for Android</strong></p>

@@ -12,7 +12,7 @@ pageClass: compare-page
 <details class="major-comparison-details">
 <summary>제품별 사용 조건과 근거</summary>
 
-계정 권한은 Free 및 Pro 안내와 설치한 버전에서 확인하세요. Nimote Connect에 포함된 NimoteHost 서비스가 세션을 관리합니다. 복원, 승인, Task Inbox는 Host 버전, 설정 및 Agent 호환성에 따라 달라집니다. 컴퓨터, 서비스와 관리 프로세스는 계속 실행되어야 합니다. Host 세션에는 Pro가 필요합니다. Free에는 지원되는 Android 기기의 기본 로컬 Linux, 기본 Git, GitHub 복제, 기본 LSP와 기본 디버깅이 포함됩니다. Git AI, 고급 GitHub 협업 및 고급 디버깅 기능에는 Pro가 필요합니다.
+계정 권한은 Free 및 Pro 안내와 설치한 버전에서 확인하세요. Nimote Connect에 포함된 NimoteHost 서비스가 세션을 관리합니다. 복원, 승인, Task Inbox는 Host 버전, 설정 및 Agent 호환성에 따라 달라집니다. 컴퓨터, 서비스와 관리 프로세스는 계속 실행되어야 합니다. Host 세션에는 Pro가 필요합니다. Free에는 지원되는 Android 기기의 기본 로컬 Linux, 기본 Git, GitHub 복제, 원격 내용 검색, 하루 10회의 내장 Agent 작업, 기본 LSP와 기본 디버깅이 포함됩니다. Git AI, 고급 GitHub 협업 및 고급 디버깅 기능에는 Pro가 필요합니다.
 
 Blink Code는 VS Code 서비스를 통합합니다. 문서에 명시된 저장소 편집과 확장은 연결된 환경에 의존합니다. Blink의 LSP와 AI Agent 작업 흐름은 개별 확인되지 않아 원격 IDE를 열 수 있다는 이유만으로 지원으로 계산하지 않습니다. 로컬 Unix 명령 도구는 완전한 Linux 환경이 아닙니다. Mosh 로밍, tmux 재접속, 구조화된 Agent 세션 복원은 각각 조건이 다릅니다.
 

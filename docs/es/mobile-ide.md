@@ -104,7 +104,7 @@ Ese comando solo detecta determinados problemas de espacios en blanco. No prueba
 
 ### 4. Lee el diff antes de hacer commit
 
-Abre **Source Control**, busca el archivo modificado y revisa las diferencias. Comprueba el nombre del archivo, la línea exacta y si aparece algún archivo inesperado. La versión gratuita de NimoteCode permite consultar el estado de Git, los diffs y el historial; las operaciones de escritura y de ramas requieren Pro. Consulta los detalles en [Gratis y Pro](/es/pro).
+Abre **Source Control**, busca el archivo modificado y revisa las diferencias. Comprueba el nombre del archivo, la línea exacta y si aparece algún archivo inesperado. La versión gratuita de NimoteCode permite consultar el estado de Git, los diffs y el historial, además de operaciones básicas como fetch, push, pull y cambio de ramas; las operaciones avanzadas requieren Pro. Consulta los detalles en [Gratis y Pro](/es/pro).
 
 <figure class="mobile-ide-screenshot">
   <a href="/images/placeholders/git-diff-view.jpg?v=d846ea1bdd11" target="_blank" rel="noopener">
@@ -119,7 +119,7 @@ Puedes dejar el cambio guardado y revisado, y continuar cuando vuelvas al ordena
 
 Si el README menciona un script que no conoces, puedes preguntar: «Busca el script que ejecuta este comando y explica sus argumentos. No modifiques archivos». Es una petición concreta cuya respuesta puedes contrastar con el repositorio.
 
-NimoteCode incluye AI Chat y ofrece el flujo de AI Agent con Pro. Hay que configurar el acceso al modelo; un agente ACP externo también necesita un entorno de ejecución compatible en el equipo SSH. La [guía de IA](/es/docs/ai) explica la configuración y el modo Confirm, que permite revisar el plan antes de autorizar la ejecución de herramientas.
+NimoteCode incluye AI Chat y un Agent integrado con 10 tareas al día en Free; Pro elimina el límite diario, añade IA integrada en el terminal y admite agentes ACP externos. Hay que configurar el acceso al modelo; un agente ACP externo también necesita un entorno de ejecución compatible en el equipo SSH. La [guía de IA](/es/docs/ai) explica la configuración y el modo Confirm, que permite revisar el plan antes de autorizar la ejecución de herramientas.
 
 Para corregir una línea, quizá sea más rápido hacerlo a mano. En un proyecto desconocido, encontrar el archivo adecuado puede resultar más útil que generar el cambio. En ambos casos, revisa el diff y ejecuta las comprobaciones pertinentes.
 

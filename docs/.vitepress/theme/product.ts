@@ -5,22 +5,23 @@
 export const product = {
   free: [
     'Local and SSH workspaces',
-    'Editor and baseline terminal',
-    'Git status, diff and history review',
-    'AI Chat with your own provider',
-    'Basic LSP diagnostics, completion and navigation',
+    'Editor and two concurrent terminals',
+    'Basic Git, including fetch, push, pull and branch switching',
+    'Remote content search',
+    'AI Chat with your own provider and 10 built-in Agent tasks per day',
+    'Basic LSP diagnostics, completion, navigation and debugging',
+    'Basic Android Local Linux and shared folders',
     'Create and run terminal-backed Tasks'
   ],
   pro: [
-    'Built-in AI Agent and compatible external ACP agents',
-    'Remote content search and SSH batch file operations',
-    'Git write workflows and GitHub integration',
-    'Android Local Linux on supported devices',
-    'Multiple terminal sessions',
+    'Unlimited built-in AI Agent tasks, external ACP agents and terminal inline AI',
+    'Advanced Git workflows and GitHub collaboration',
+    'More than two terminal sessions',
     'Persistent sessions with SSH and a running NimoteHost service',
-    'Docker, Compose and Dev Containers on SSH hosts',
-    'Advanced LSP code actions, guided installation and debugging',
-    'Sync / Cache workflows'
+    'Host, Docker, Compose and Dev Containers on SSH hosts',
+    'Advanced LSP code actions, guided installation and debugger expressions',
+    'Batch SSH file operations and Sync / Cache',
+    'Local Linux development tool management'
   ],
   byok: 'Bring your own API key and provider account; NimoteCode does not sell model usage or credits.'
 } as const

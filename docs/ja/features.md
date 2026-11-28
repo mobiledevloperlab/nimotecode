@@ -46,7 +46,7 @@ description: プロジェクトをスマートフォンで開き、開発用コ�
 <details>
 <summary>機能の利用権限</summary>
 
-利用できる機能はアプリで確認できます。Git の書き込み、複数ターミナル、Agent 実行、Docker、LSP、デバッグは、対象の Pro、トライアル、Early Access の利用権限に応じて提供されます。
+利用できる機能はアプリで確認できます。Free には基本 Git、最大 2 つのアクティブターミナル、1 日 10 回の内蔵 Agent タスク、リモート内容検索、基本 LSP とデバッグ、基本のローカル Linux が含まれます。Pro では高度な Git と GitHub のワークフロー、無制限の Agent タスク、ターミナル内 AI、3 つ以上のターミナル、Host、Docker、高度な言語・デバッグ操作、SSH 一括転送、ローカル Linux の開発ツール管理を利用できます。
 
 利用権限と復元は[アカウントとサブスクリプション](/ja/docs/account-subscription)、現在の条件は [Early Access](/ja/pro) を参照してください。
 

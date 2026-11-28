@@ -159,12 +159,12 @@ Local Linux no está disponible en iPhone o iPad; utiliza un host SSH para ejecu
 
 ## NimoteCode 2.5.0 · Próximamente
 
-- Conecta equipos vinculados mediante Tailscale personal o rutas Nimote Connect compatibles.
+- Conecta equipos vinculados mediante Tailscale personal o usa las rutas Nimote Connect de Pro.
 - Retoma sesiones tmux con Pro, usa IA integrada en el terminal e instala o actualiza NimoteHost y Nimote Connect por SSH.
 - Mejoras en la reconexión SSH, los paneles del terminal, la entrada, el desplazamiento y la copia.
 - Mejores diseños para móvil y tableta, plegado del editor, búsqueda resaltada, historial Git y archivos remotos.
 - Codex integrado más rápido y fiable, y kits de Linux local en Android.
-- Free ahora incluye Git básico, búsqueda de proyectos y más herramientas de desarrollo diarias, con etiquetas Pro que reflejan el acceso real. Las operaciones gráficas de push, pull, ramas y stash, Git AI y la integración avanzada de GitHub requieren Pro. Docker y los Dev Containers requieren Pro y un host compatible. La depuración requiere Pro y un adaptador configurado.
+- Free incluye Git básico (fetch, push, pull y cambio de ramas), búsqueda de proyectos, 10 tareas del Agent integrado al día, LSP y depuración básicos, dos terminales activos y Linux local básico. Pro añade tareas del Agent ilimitadas, IA integrada en el terminal, flujos avanzados de Git y GitHub, Host, Docker y Dev Containers, acciones avanzadas de lenguaje y depuración, y transferencias SSH por lotes.
 
 [Leer las notas completas de 2.5.0](https://nimotecode.com/es/releases/2.5.0) · [Versión publicada 2.4.1](https://nimotecode.com/es/releases/2.4.1)
 
@@ -224,7 +224,7 @@ Esta es una instantánea documental del equipo de NimoteCode, verificada en la f
 
 ### Condiciones e interpretación
 
-Consulta Gratis y Pro y tu versión instalada. El servicio NimoteHost incluido con Nimote Connect gestiona las sesiones. La recuperación, las aprobaciones y Task Inbox dependen de la versión de Host, la configuración y el Agent compatible. El ordenador, el servicio y el proceso deben seguir activos. Las sesiones de Host requieren Pro. Free incluye Linux local básico en Android compatible, Git básico, clonación desde GitHub, LSP básico y depuración básica. Git AI, la colaboración avanzada en GitHub y los controles de depuración avanzados requieren Pro.
+Consulta Gratis y Pro y tu versión instalada. El servicio NimoteHost incluido con Nimote Connect gestiona las sesiones. La recuperación, las aprobaciones y Task Inbox dependen de la versión de Host, la configuración y el Agent compatible. El ordenador, el servicio y el proceso deben seguir activos. Las sesiones de Host requieren Pro. Free incluye Linux local básico en Android compatible, Git básico, clonación desde GitHub, búsqueda de contenido remoto, 10 tareas diarias del Agent integrado, LSP básico y depuración básica. Git AI, la colaboración avanzada en GitHub y los controles de depuración avanzados requieren Pro.
 
 Blink Code integra servicios de VS Code; la edición de repositorios y las extensiones documentadas dependen del entorno conectado. No se han confirmado por separado los flujos LSP y AI Agent de Blink y no se les atribuye soporte solo porque pueda abrir un IDE remoto. Sus comandos Unix locales no constituyen un entorno Linux completo. La movilidad de Mosh, la reconexión de tmux y la recuperación estructurada de Agent tienen requisitos distintos.
 

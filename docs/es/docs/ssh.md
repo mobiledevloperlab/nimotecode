@@ -53,7 +53,7 @@ En NimoteCode 2.5.0, inicia sesión y abre **Connect / Tailscale** en el selecto
 
 Para usar Tailscale personal, conecta ambos dispositivos a la misma tailnet y habilita SSH en el ordenador. Selecciona el equipo y elige conectarte mediante Tailscale. La aplicación usa la IP de Tailscale o el nombre MagicDNS sincronizado. Introduce el usuario y la contraseña o clave SSH. Si falla, comprueba la dirección, el puerto SSH y MagicDNS si usas un nombre.
 
-El acceso público a Internet de Nimote Connect está previsto. Las cuotas Free y Pro aún no se han definido. SSH estándar y Tailscale personal están disponibles.
+En Android e iOS, el acceso gestionado de Nimote Connect por internet requiere Pro y un equipo vinculado con acceso remoto activado. El SSH directo y Tailscale personal están disponibles por separado.
 
 
 ## Seleccionar la raíz del proyecto

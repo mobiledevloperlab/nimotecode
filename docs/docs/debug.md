@@ -10,9 +10,7 @@ description: "Configuration, procedures, and interface reference for debugging."
 
 ## Prepare a debug session
 
-Debug sessions require Pro and a configured debug adapter.
-
-Debugging requires a compatible adapter and a launch configuration for the project on the target host. Open the Debug panel and select **Start Debug** after configuring these prerequisites. Debugging requires Pro access.
+A compatible debug adapter and launch configuration are required. Free includes starting a session, stepping, and inspecting variables and the call stack. Debug expressions and watches require Pro. Open the Debug panel and select **Start Debug** after configuring these prerequisites.
 
 </div>
 

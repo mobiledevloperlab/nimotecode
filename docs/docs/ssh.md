@@ -53,7 +53,7 @@ In NimoteCode 2.5.0, sign in and open the connection picker, then choose **Conne
 
 For personal Tailscale, keep both devices on the same tailnet and enable SSH on the computer. Select the computer and choose **Connect via Tailscale**. The app uses the synced Tailscale IP or MagicDNS name. Sign in with the computer’s SSH username and password or key. If it fails, check the synced address, SSH port and, for a hostname, MagicDNS.
 
-Nimote Connect public internet access is planned. Free and Pro allowances have yet to be defined. Standard SSH and personal Tailscale are available.
+On Android and iOS, managed Nimote Connect internet routing requires Pro and a paired computer with remote access enabled. Direct SSH and personal Tailscale remain available separately.
 
 
 ## Select the project root

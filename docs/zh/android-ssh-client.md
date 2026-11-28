@@ -79,7 +79,7 @@ git status --short --branch
 
 ### 免费版可以做什么？
 
-免费版包含本地与 SSH 工作区、文件编辑和基础终端。高级 Git 工作流、多终端和语言服务等功能可能需要 Pro。具体以[免费版与 Pro](/zh/pro)说明及应用内当前账号显示的可用功能为准。
+免费版包含本地与 SSH 工作区、文件编辑和基础终端。高级 Git 工作流、两个以上终端和高级语言服务等功能可能需要 Pro。具体以[免费版与 Pro](/zh/pro)说明及应用内当前账号显示的可用功能为准。
 
 <div class="seo-cta">
   <p><strong>安装 Android 版 NimoteCode</strong></p>

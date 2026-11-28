@@ -104,7 +104,7 @@ git diff --check
 
 ### 4. 커밋 전에 diff 읽기
 
-**Source Control**에서 변경한 파일을 열고 차이를 확인합니다. 파일 이름, 수정한 줄, 예상하지 못한 다른 파일이 있는지 살펴보세요. NimoteCode 무료 버전에서는 Git 상태, diff, 기록을 볼 수 있습니다. Git 쓰기와 브랜치 작업에는 Pro가 필요합니다. 자세한 범위는 [무료 버전과 Pro 비교](/ko/pro)를 참고하세요.
+**Source Control**에서 변경한 파일을 열고 차이를 확인합니다. 파일 이름, 수정한 줄, 예상하지 못한 다른 파일이 있는지 살펴보세요. NimoteCode 무료 버전에서는 Git 상태, diff, 기록을 볼 수 있으며 가져오기, 푸시, 풀, 브랜치 전환 등 기본 Git 작업도 사용할 수 있습니다. 고급 Git 작업에는 Pro가 필요합니다. 자세한 범위는 [무료 버전과 Pro 비교](/ko/pro)를 참고하세요.
 
 <figure class="mobile-ide-screenshot">
   <a href="/images/placeholders/git-diff-view.jpg?v=d846ea1bdd11" target="_blank" rel="noopener">
@@ -119,7 +119,7 @@ git diff --check
 
 README에 익숙하지 않은 스크립트가 나오면 구체적으로 물어볼 수 있습니다. “이 명령이 호출하는 스크립트를 찾아 인수를 설명해 줘. 파일은 수정하지 마.” 답변을 실제 저장소와 대조하기 쉬운 질문입니다.
 
-NimoteCode는 AI Chat을 제공하며 Pro에서는 AI Agent 작업도 지원합니다. 모델 접근 설정이 필요하고, 외부 ACP 에이전트에는 SSH 호스트의 호환 런타임도 필요합니다. [AI 안내](/ko/docs/ai)에서 설정과 실행 전에 계획을 검토하는 Confirm 모드를 설명합니다.
+NimoteCode는 AI Chat과 내장 Agent를 제공하며 Free에서는 하루 10회 사용할 수 있습니다. Pro는 일일 한도를 없애고 터미널 내 AI와 외부 ACP Agent를 지원합니다. 모델 접근 설정이 필요하고 외부 ACP 에이전트에는 SSH 호스트의 호환 런타임도 필요합니다. [AI 안내](/ko/docs/ai)에서 설정과 실행 전에 계획을 검토하는 Confirm 모드를 설명합니다.
 
 한 줄 수정은 직접 하는 편이 빠를 수 있습니다. 낯선 프로젝트에서는 코드를 생성하는 것보다 관련 파일을 찾는 데 도움을 받는 편이 유용할 수도 있습니다. 어느 쪽이든 최종 diff와 필요한 검사 결과는 직접 확인하세요.
 

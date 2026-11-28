@@ -58,7 +58,7 @@ Evidence reviewed: **2026-11-05**. These four tables use the same capability and
 
 </div>
 
-NimoteCode Git status, diffs and history are free; branch operations and writes need Early Access Pro. Blink Code is an editor integration, with Git/LSP depending on the repository or remote IDE. Moshi diff needs Pro and a host hook; its cited viewer guide covers iOS. Orca’s editor limitation applies to its mobile companion, not its desktop editor.
+NimoteCode Git status, diffs, history and basic Git writes such as fetch, push, pull and branch switching are free; advanced Git operations need Pro. Blink Code is an editor integration, with Git/LSP depending on the repository or remote IDE. Moshi diff needs Pro and a host hook; its cited viewer guide covers iOS. Orca’s editor limitation applies to its mobile companion, not its desktop editor.
 
 ### 3. AI, previews and continuing work
 
@@ -83,7 +83,7 @@ External CLI access does not mean an on-device model. Read the protocols separat
 
 | Product | Free, trial and advanced access | Check the source |
 | --- | --- | --- |
-| NimoteCode | Edit files, connect to SSH workspaces, use up to two terminals at once, including terminal search, access basic LSP completion, diagnostics and navigation, use standalone AI chat with your own model service, and stage, unstage and commit files, and view Git diffs and history for free. Basic LSP requires a configured language server. Basic Android Local Linux is free on supported devices. Free includes 3 built-in Agent tasks and 10 remote content searches per day. Quotas reset at 00:00 UTC. | [Official terms](https://nimotecode.com/pro) |
+| NimoteCode | Edit files, connect to SSH workspaces, use up to two terminals at once, including terminal search, access basic LSP completion, diagnostics and navigation, use standalone AI chat with your own model service, and use basic Git including fetch, push, pull, branches, staging and commits, and view Git diffs and history for free. Basic LSP requires a configured language server. Basic Android Local Linux is free on supported devices. Free includes 10 built-in Agent tasks per day and remote content search. The Agent allowance resets at 00:00 UTC. | [Official terms](https://nimotecode.com/pro) |
 | Termius | Starter includes SSH/SFTP, local vault, AI autocomplete and port forwarding. Pro adds cloud vault, cross-device sync, logs and snippets. | [Official terms](https://termius.com/pricing) |
 | Blink Shell | Blink+ is paid with a trial; limited-seat Community Edition is available separately. Exact feature entitlement by tier was not verified. | [Official terms](https://docs.blink.sh/faq) |
 | Redock | Free tier covers everyday use; Pro adds advanced features including Apple iCloud sync. Exact entitlement of other rows is unverified. | [Official terms](https://redock.dev/faq/) |
@@ -198,7 +198,7 @@ NimoteCode brings files, editing, terminals, Git review and optional AI into one
 
 Its main reasons to try are handling local and SSH projects in the same app, retaining direct editing and review, and using Ubuntu through PRoot without root on supported Android devices. Version 2.2.0 adds GitHub workflows and experimental Local Linux development toolkits. [Workspaces](/docs/ssh) · [Release notes](/releases/2.2.0)
 
-Local Linux requires a compatible Android 8+ ARM64/x86_64 device and is unavailable on iPhone/iPad. Language tools need installation; opening a system-granted folder does not provide a Linux runtime. Agent, GitHub, plugins, Git writes, LSP, debugging and Local Linux are Early Access Pro workflows. AI requires your own provider or external runtime, with model usage billed separately. [Local Linux](/docs/local-linux) · [Access tiers](/pro) · [AI setup](/docs/configuration)
+Local Linux requires a compatible Android 8+ ARM64/x86_64 device and is unavailable on iPhone/iPad. Language tools need installation; opening a system-granted folder does not provide a Linux runtime. Advanced Agent usage, GitHub collaboration, plugins, advanced Git writes, advanced LSP, debugger expressions and watches, and Local Linux development tool management are Pro workflows; basic Git, LSP, debugging and Local Linux remain free. AI requires your own provider or external runtime, with model usage billed separately. [Local Linux](/docs/local-linux) · [Access tiers](/pro) · [AI setup](/docs/configuration)
 
 An occasional shell command may not justify changing tools. An integrated workspace becomes more relevant when switching between commands, editing and review is the obstacle.
 

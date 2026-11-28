@@ -27,7 +27,7 @@ Open Terminal in the active SSH or Local Linux workspace. Run `pwd` to confirm t
 
 ## Search, copy, and analyze output
 
-The session menu includes output search, clipboard actions, **Analyze with AI**, clearing output, and closing the session. Analyze with AI sends terminal context for explanation. Review the selected content before using it with a provider.
+The session menu includes output search, clipboard actions, **Analyze with AI** (Pro), clearing output, and closing the session. Analyze with AI sends terminal context for explanation. Review the selected content before using it with a provider.
 
 </div>
 
@@ -64,7 +64,7 @@ Open the tab customization menu to rename a tab, change its color, or reset its 
 
 ## Split panes and connect terminal output to the IDE
 
-Open multiple panes in a terminal workspace and resize them to watch commands, logs, or services together. Select a file location in terminal output to open it in the IDE, or send selected output to AI for analysis. Supported commands are recorded for review and reuse; terminal display preferences, zoom, and per-connection prompt styles can be customized.
+Open multiple panes in a terminal workspace and resize them to watch commands, logs, or services together. Select a file location in terminal output to open it in the IDE, or send selected output to AI for analysis (Pro). Supported commands are recorded for review and reuse; terminal display preferences, zoom, and per-connection prompt styles can be customized.
 
 ## NimoteCode 2.4.0
 

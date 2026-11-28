@@ -7,6 +7,8 @@ description: "Nimote Connect の対応パッケージ、セットアップ、CLI
 
 開発マシンで SSH 接続を選びます。ペアリング済みのマシンには Nimote Connect のネットワーク経路を利用できます。NimoteHost は独立して動作し、認証済みの SSH 接続を通じて高度な機能を提供します。
 
+Android と iOS で管理された Connect 経路からペアリング済み PC を選ぶには Pro が必要です。直接 SSH と個人用 Tailscale には Connect も Pro も不要です。
+
 NimoteCode の公開ネットワーク経由のデバイス接続には、接続先 PC への Nimote Connect のインストール、アカウントとのペアリング、公開接続の有効化が必要です。既存の SSH アドレスや個人用 Tailscale アドレスへの直接 SSH 接続には不要です。
 
 Connect は PC の SSH サーバーまでの通信経路です。接続後はリモートワークスペース、ファイル、SSH ターミナルを利用できます。NimoteHost セッションは永続タスクや Agent セッションのための別の任意機能で、公開 SSH やターミナルの前提ではありません。現在の商用パッケージには Host も同梱されています。

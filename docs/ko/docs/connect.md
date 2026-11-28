@@ -7,6 +7,8 @@ description: "Nimote Connect 패키지 선택, GUI와 CLI 설치, 원격 접속 
 
 개발 머신에서 SSH 연결을 선택합니다. 페어링된 기기는 Nimote Connect를 네트워크 경로로 사용할 수 있습니다. NimoteHost는 독립적으로 실행되며 인증된 SSH 연결을 통해 고급 기능을 제공합니다.
 
+Android와 iOS에서 관리형 Connect 경로로 페어링된 컴퓨터를 선택하려면 Pro가 필요합니다. 직접 SSH와 개인 Tailscale에는 Connect나 Pro가 필요하지 않습니다.
+
 NimoteCode의 연결된 기기 목록에서 공용 네트워크로 접속하려면 컴퓨터에 Nimote Connect를 설치하고 계정에 연결한 뒤 원격 접속을 활성화해야 합니다. 이미 접속 가능한 SSH 주소나 개인 Tailscale 주소를 통한 직접 SSH에는 필요하지 않습니다.
 
 Connect는 컴퓨터의 SSH 서버까지 연결 경로를 제공합니다. 연결 후 원격 작업 공간, 파일 및 SSH 터미널을 사용할 수 있습니다. NimoteHost 세션는 지속 작업과 Agent 세션을 위한 별도의 선택 기능이며 공용 SSH나 터미널의 필수 조건이 아닙니다. 현재 상용 패키지에는 Host도 함께 들어 있습니다.

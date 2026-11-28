@@ -79,7 +79,7 @@ No. La shell SSH y el acceso SFTP dependen de ajustes distintos del servidor. La
 
 ### ¿Qué incluye el plan gratuito?
 
-Incluye espacios locales y SSH, edición y terminal básica. Las funciones avanzadas de Git, varias terminales y los servicios de lenguaje pueden requerir Pro. Consulta [Gratis y Pro](/es/pro) y las funciones disponibles para tu cuenta en la aplicación.
+Incluye espacios locales y SSH, edición y terminal básica. Los flujos avanzados de Git, más de dos terminales y los servicios de lenguaje avanzados pueden requerir Pro. Consulta [Gratis y Pro](/es/pro) y las funciones disponibles para tu cuenta en la aplicación.
 
 <div class="seo-cta">
   <p><strong>Instala NimoteCode para Android</strong></p>

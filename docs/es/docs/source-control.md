@@ -64,7 +64,7 @@ Abra un archivo modificado para comparar su contenido anterior y nuevo. Abra un 
 
 ## Cambiar de rama
 
-Seleccione el nombre de la rama en la cabecera para buscar, crear o hacer checkout de una rama existente. Revise el trabajo sin confirmar antes de cambiar. Las operaciones de escritura de Git requieren los permisos de repositorio y el acceso Pro correspondientes.
+Seleccione el nombre de la rama en la cabecera para buscar, crear o hacer checkout de una rama existente. Revise el trabajo sin confirmar antes de cambiar. Las operaciones avanzadas de escritura de Git requieren Pro; la app muestra las acciones disponibles y los permisos del repositorio.
 
 </div>
 

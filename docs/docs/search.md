@@ -5,14 +5,14 @@ description: "Configuration, procedures, and interface reference for workspace s
 
 # Workspace search
 
-Free includes 3 built-in Agent tasks and 10 remote content searches per day. Quotas reset at 00:00 UTC.
+Remote content search is included with Free and Pro.
 
 <div class="doc-section">
 <div class="doc-section__copy">
 
 ## Search file contents
 
-In an SSH workspace, open Search and enter text in **Search file content**. Use the case-sensitivity control when capitalization matters; enable regular expressions for pattern matching. Select a result to open the file at the matching line. Remote content search requires Pro access.
+In an SSH workspace, open Search and enter text in **Search file content**. Use the case-sensitivity control when capitalization matters; enable regular expressions for pattern matching. Select a result to open the file at the matching line. Remote content search is included with Free and Pro.
 
 In 2.5.0, selecting a search result scrolls the editor to the match and highlights it.
 

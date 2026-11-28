@@ -83,7 +83,7 @@ That command catches certain whitespace errors. It does not test the instruction
 
 ### 4. Read the diff before committing
 
-Open **Source Control**, find the changed file and inspect the diff. Check the filename, the exact line you changed and any unexpected files. NimoteCode provides Git status, diff and history viewing in the free tier; Git write and branch workflows require Pro. The [free and Pro breakdown](/pro) explains the boundary.
+Open **Source Control**, find the changed file and inspect the diff. Check the filename, the exact line you changed and any unexpected files. NimoteCode provides Git status, diff and history viewing in the free tier; basic Git writes such as fetch, push, pull and branch switching are also free. Advanced Git operations require Pro. The [free and Pro breakdown](/pro) explains the boundary.
 
 You can stop with a reviewed, saved change and return to it on your computer. If you commit from the app, use your project's normal review and delivery process.
 
@@ -120,7 +120,7 @@ Here is that same loop in the workspace, from edit to review:
 
 If the README refers to an unfamiliar script, ask a narrow question: “Find the script this command calls and explain its arguments. Do not modify files.” That gives you something specific to check against the repository.
 
-NimoteCode includes AI Chat and offers an AI Agent workflow through Pro. Model access needs configuration; an external ACP agent also needs a compatible runtime on the SSH host. The [AI guide](/docs/ai) covers setup and the Confirm mode for reviewing a plan before tool execution.
+NimoteCode includes AI Chat and a built-in Agent with 10 tasks per day on Free; Pro removes the daily limit, adds inline terminal AI, and supports external ACP agents. Model access needs configuration; an external ACP agent also needs a compatible runtime on the SSH host. The [AI guide](/docs/ai) covers setup and the Confirm mode for reviewing a plan before tool execution.
 
 For a one-line correction, editing it yourself may be quicker. For an unfamiliar project, help finding the relevant file may save more effort than generating the patch. In either case, read the resulting diff and run the relevant checks.
 

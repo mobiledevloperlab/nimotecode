@@ -157,12 +157,12 @@ Local Linux is unavailable on iPhone and iPad; use an SSH host for development c
 
 ## NimoteCode 2.5.0 · Upcoming
 
-- Connect to paired computers through personal Tailscale or supported Nimote Connect routes.
+- Connect to paired computers through personal Tailscale, or use Pro Nimote Connect routes.
 - Resume persistent tmux sessions with Pro, use inline terminal AI, and install or update NimoteHost and Nimote Connect over SSH.
 - Improved SSH recovery, terminal split panes, input, scrolling, and copy.
 - Improved phone and tablet layouts, editor folding, search highlights, Git file history, and remote file handling.
 - Faster, more reliable built-in Codex and Android Local Linux toolkits.
-- Free now includes basic Git, project search, and more everyday development tools, with Pro labels that match available access. Graphical push, pull, branch and stash operations, Git AI and advanced GitHub integration require Pro. Docker and Dev Containers require Pro and a compatible host. Debug sessions require Pro and a configured debug adapter.
+- Free includes basic Git (fetch, push, pull and branch switching), project search, 10 built-in Agent tasks per day, basic LSP and debugging, two active terminals, and basic Local Linux. Pro adds unlimited Agent tasks, terminal inline AI, advanced Git and GitHub workflows, Host, Docker and Dev Containers, advanced language and debugger actions, and batch SSH transfers.
 
 [Read the complete 2.5.0 release notes](https://nimotecode.com/releases/2.5.0) · [Current release 2.4.1](https://nimotecode.com/releases/2.4.1)
 
@@ -224,7 +224,7 @@ This is a vendor-authored, documentation-based snapshot, reviewed on the date ab
 
 ### Requirements and interpretation
 
-Check Free and Pro and your installed version for account-specific access. The NimoteHost service bundled with Nimote Connect powers managed sessions. Recovery, approvals and Task Inbox depend on the Host version, configuration and compatible Agent. The computer, service and managed process must stay running. Host sessions require Pro. Basic Local Linux runs on supported Android devices. Free includes basic Git, GitHub cloning, basic LSP and basic debugging. Git AI, advanced GitHub collaboration and advanced debugger controls require Pro.
+Check Free and Pro and your installed version for account-specific access. The NimoteHost service bundled with Nimote Connect powers managed sessions. Recovery, approvals and Task Inbox depend on the Host version, configuration and compatible Agent. The computer, service and managed process must stay running. Host sessions require Pro. Basic Local Linux runs on supported Android devices. Free includes basic Git, GitHub cloning, remote content search, 10 built-in Agent tasks per day, basic LSP and basic debugging. Git AI, advanced GitHub collaboration and advanced debugger controls require Pro.
 
 Blink Code integrates VS Code services; documented repository editing and extension access depend on the connected environment. LSP and AI Agent workflows were not independently confirmed for Blink and are not credited merely because it can open a remote IDE. Its local Unix commands do not constitute a full Linux environment. Mosh roaming and tmux reattachment have different requirements from structured Agent recovery.
 

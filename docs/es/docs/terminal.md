@@ -27,7 +27,7 @@ Abra Terminal en el espacio SSH o Local Linux activo. Ejecute `pwd` para confirm
 
 ## Buscar, copiar y analizar la salida
 
-El menú de sesión incluye búsqueda, portapapeles, **Analyze with AI**, borrado de salida y cierre de sesión. Analyze with AI envía el contexto del terminal para obtener una explicación. Revise el contenido seleccionado antes de enviarlo al proveedor.
+El menú de sesión incluye búsqueda, portapapeles, **Analyze with AI** (Pro), borrado de salida y cierre de sesión. Analyze with AI envía el contexto del terminal para obtener una explicación. Revise el contenido seleccionado antes de enviarlo al proveedor.
 
 </div>
 
@@ -65,7 +65,7 @@ Abra el menú de personalización para cambiar el nombre o color de una pestaña
 
 ## Terminal dividido e integrado
 
-Abre y ajusta varios paneles. Desde una ruta de archivo en la salida puedes abrirla en el IDE o enviar el texto seleccionado a la IA para analizarlo.
+Abre y ajusta varios paneles. Desde una ruta de archivo en la salida puedes abrirla en el IDE o enviar el texto seleccionado a la IA para analizarlo (Pro).
 
 ## NimoteCode 2.4.0
 

@@ -46,7 +46,7 @@ The upcoming NimoteCode 2.5.0 release is planned to let you [connect to a paired
 <details>
 <summary>Feature access</summary>
 
-The app shows feature access for the current account and platform. Advanced Git workflows, multiple terminals, Agent execution, Docker, advanced LSP, and debugging depend on the applicable Pro, trial, or Early Access entitlement.
+The app shows feature access for the current account and platform. Free includes basic Git, up to two active terminals, 10 built-in Agent tasks per day, remote content search, basic LSP and debugging, and basic Local Linux. Pro adds advanced Git and GitHub workflows, unlimited Agent tasks, terminal inline AI, more than two terminals, Host, Docker, advanced language and debugger actions, batch SSH transfers, and Local Linux development tool management.
 
 See [account and subscription](/docs/account-subscription) for access and restoration, or [Free and Pro](/pro) for the plan comparison.
 

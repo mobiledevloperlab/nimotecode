@@ -102,7 +102,8 @@ assert.notEqual(references[0], references[1])
 for (const path of ['docs/account-subscription.html', 'pro.html', 'download.html', 'llms-full.txt']) {
   assert.match(read(path), /(?:14 days|14-day)/i, `${path}: trial length missing`)
 }
-assert.match(references[1], /public internet access is planned/i)
+assert.match(references[1], /Managed Connect routing in NimoteCode requires Pro/i)
+assert.match(references[1], /10 built-in Agent tasks per day/i)
 for (const locale of ['', 'zh/', 'ja/', 'ko/', 'es/']) {
   const proPage = read(`${locale}pro.html`)
   const copy = pricingCopy[locale.slice(0, -1) || 'en']

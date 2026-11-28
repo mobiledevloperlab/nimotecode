@@ -58,7 +58,7 @@ tags: ["SSH", "移动开发", "AI Agent", "工具对比"]
 
 </div>
 
-NimoteCode 的 Git 状态、Diff 与历史免费，分支与写入操作需 Early Access Pro。Blink Code 是编辑器集成，Git / LSP 依赖接入的仓库或远程 IDE。Moshi 的 Diff 需 Pro 与主机 hook，当前所引文档说明的是 iOS 视图。Orca“不是完整移动编辑器”的结论仅针对移动 Companion，不针对其桌面编辑器。
+NimoteCode 的 Git 状态、Diff、历史以及获取、推送、拉取、分支切换等基础写入免费；高级 Git 操作需 Pro。Blink Code 是编辑器集成，Git / LSP 依赖接入的仓库或远程 IDE。Moshi 的 Diff 需 Pro 与主机 hook，当前所引文档说明的是 iOS 视图。Orca“不是完整移动编辑器”的结论仅针对移动 Companion，不针对其桌面编辑器。
 
 ### 3. AI、预览与任务继续运行
 
@@ -83,7 +83,7 @@ NimoteCode 的 Git 状态、Diff 与历史免费，分支与写入操作需 Earl
 
 | 产品 | 免费、试用与进阶权益 | 核对来源 |
 | --- | --- | --- |
-| NimoteCode | 无需订阅即可编辑文件、连接 SSH 工作区、同时使用最多两个终端及终端内搜索，使用基础 LSP 补全、诊断和跳转，自备模型服务进行独立 AI 聊天，以及暂存、取消暂存、提交文件及查看 Git 差异和历史。基础 LSP 需已配置可用的语言服务器。支持的 Android 设备可免费运行基础本地 Linux 环境。 免费版每天可运行 3 次内置 Agent 任务、搜索远程文件内容 10 次。额度于 UTC 00:00 重置。 | [官方说明](https://nimotecode.com/pro) |
+| NimoteCode | 无需订阅即可编辑文件、连接 SSH 工作区、同时使用最多两个终端及终端内搜索，使用基础 LSP 补全、诊断和跳转，自备模型服务进行独立 AI 聊天，以及获取、推送、拉取、分支、暂存、提交等基础 Git 操作，并可查看 Git 差异和历史。基础 LSP 需已配置可用的语言服务器。支持的 Android 设备可免费运行基础本地 Linux 环境。 免费版每天可运行 10 次内置 Agent 任务并使用远程内容搜索；内置 Agent 额度于 UTC 00:00 重置。 | [官方说明](https://nimotecode.com/pro) |
 | Termius | Starter 含 SSH/SFTP、本地保险库、AI 补全与端口转发；Pro 增加云保险库、跨设备同步、日志和代码片段。 | [官方说明](https://termius.com/pricing) |
 | Blink Shell | Blink+ 为付费产品并提供试用；另有限席位 Community Edition。各层具体功能权限未核实。 | [官方说明](https://docs.blink.sh/faq) |
 | Redock | 免费层覆盖日常使用；Pro 增加包括 Apple iCloud 同步在内的高级功能。其他行的权限未核实。 | [官方说明](https://redock.dev/faq/) |
@@ -198,7 +198,7 @@ NimoteCode 的重点是让文件、编辑器、终端、Git 审查和 AI 在同�
 
 与单纯操作主机 CLI 相比，它的选择理由主要是三个：**本地与 SSH 项目可以在同一应用中处理；需要时能直接编辑和审查；受支持的 Android 设备还能通过 PRoot 免 root 使用 Ubuntu。** 2.2.0 又加入 GitHub 工作流与实验性的 Local Linux 开发工具包。[工作区指南](/zh/docs/ssh) · [2.2.0 发布说明](/zh/releases/2.2.0)
 
-边界同样重要：Local Linux 仅支持兼容的 Android 8+ ARM64 / x86_64 设备，不适用于 iPhone / iPad；语言工具需要安装，系统授权的外部文件夹也不等于完整 Linux 环境。Agent、GitHub 集成、插件、Git 写操作、LSP、调试与 Local Linux 通过 Early Access Pro 开放。AI 需要自己的 Provider 或外部运行时，模型费用另计。[Local Linux](/zh/docs/local-linux) · [功能与权益](/zh/pro) · [AI 配置](/zh/docs/configuration)
+边界同样重要：Local Linux 仅支持兼容的 Android 8+ ARM64 / x86_64 设备，不适用于 iPhone / iPad；语言工具需要安装，系统授权的外部文件夹也不等于完整 Linux 环境。高级 Agent 用量、GitHub 协作、插件、高级 Git 写操作、高级 LSP、调试表达式和监视，以及 Local Linux 开发工具管理属于 Pro 功能；基础 Git、LSP、调试与 Local Linux 仍然免费。AI 需要自己的 Provider 或外部运行时，模型费用另计。[Local Linux](/zh/docs/local-linux) · [功能与权益](/zh/pro) · [AI 配置](/zh/docs/configuration)
 
 如果你只需要偶尔敲一条命令，不必因为功能更多而换工具；如果经常卡在“终端里做完以后，还要到哪里编辑和审查”，集成式工作区才值得试。
 

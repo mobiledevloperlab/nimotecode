@@ -46,7 +46,7 @@ La próxima versión de NimoteCode 2.5.0 permitirá [conectar con un equipo vinc
 <details>
 <summary>Acceso a funciones</summary>
 
-La app muestra el acceso de la cuenta y plataforma actuales. Escritura Git, varios terminales, ejecución de Agents, Docker, LSP y depuración dependen del acceso Pro, de prueba o Early Access correspondiente.
+La app muestra el acceso de la cuenta y plataforma actuales. Free incluye Git básico, hasta dos terminales activos, 10 tareas del Agent integrado al día, búsqueda de contenido remoto, LSP y depuración básicos, y Linux local básico. Pro añade flujos avanzados de Git y GitHub, tareas del Agent ilimitadas, IA integrada en el terminal, más de dos terminales, Host, Docker, acciones avanzadas de lenguaje y depuración, transferencias SSH por lotes y gestión de herramientas de Linux local.
 
 Consulta [cuenta y suscripción](/es/docs/account-subscription) para acceso y restauración, o [Early Access](/es/pro) para las condiciones actuales.
 

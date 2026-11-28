@@ -5,14 +5,14 @@ description: "Configuración, procedimientos y referencia de la interfaz: Búsqu
 
 # Búsqueda en el espacio de trabajo
 
-Free incluye 3 tareas del agente integrado y 10 búsquedas de contenido remoto al día. Se restablecen a las 00:00 UTC.
+La búsqueda de contenido remoto está incluida en Free y Pro.
 
 <div class="doc-section">
 <div class="doc-section__copy">
 
 ## Buscar en el contenido de archivos
 
-En un espacio SSH, abra Search e introduzca texto en **Search file content**. Active la distinción entre mayúsculas y minúsculas cuando corresponda, o las expresiones regulares para buscar patrones. Seleccione un resultado para abrir el archivo en la línea coincidente. La búsqueda de contenido remoto requiere Pro.
+En un espacio SSH, abra Search e introduzca texto en **Search file content**. Active la distinción entre mayúsculas y minúsculas cuando corresponda, o las expresiones regulares para buscar patrones. Seleccione un resultado para abrir el archivo en la línea coincidente. La búsqueda de contenido remoto está incluida en Free y Pro.
 
 En 2.5.0, seleccionar un resultado desplaza el editor hasta la coincidencia y la resalta.
 
