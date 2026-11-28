@@ -16,7 +16,7 @@ Este es el registro público de actualizaciones notables de productos. Para obte
 
 ### Versión 2.5.0 · Próximamente
 
-Conecta por SSH a equipos vinculados, reanuda sesiones tmux e instala NimoteHost por SSH.
+Conecta equipos vinculados, reanuda terminales persistentes con Pro, usa IA integrada en el terminal e instala Nimote Connect por SSH.
 
 [Leer las notas completas de 2.5.0](/es/releases/2.5.0)
 

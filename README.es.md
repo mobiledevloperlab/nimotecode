@@ -159,12 +159,12 @@ Local Linux no está disponible en iPhone o iPad; utiliza un host SSH para ejecu
 
 ## NimoteCode 2.5.0 · Próximamente
 
-- Conecta por SSH a equipos vinculados mediante Tailscale personal.
-- Retoma sesiones tmux con Pro. Instala o actualiza NimoteHost por SSH.
-- Mejoras en la reconexión SSH, la entrada, el desplazamiento y la copia en la terminal.
-- Nueva navegación móvil y resultados de búsqueda resaltados.
-- Codex integrado más rápido y kits de Linux local en Android.
-- Free permite ver el estado y las diferencias de Git, preparar y retirar cambios y crear commits. Las operaciones gráficas de push, pull, ramas y stash, Git AI y la integración avanzada de GitHub requieren Pro. Docker y los Dev Containers requieren Pro y un host compatible. La depuración requiere Pro y un adaptador configurado.
+- Conecta equipos vinculados mediante Tailscale personal o rutas Nimote Connect compatibles.
+- Retoma sesiones tmux con Pro, usa IA integrada en el terminal e instala o actualiza NimoteHost y Nimote Connect por SSH.
+- Mejoras en la reconexión SSH, los paneles del terminal, la entrada, el desplazamiento y la copia.
+- Mejores diseños para móvil y tableta, plegado del editor, búsqueda resaltada, historial Git y archivos remotos.
+- Codex integrado más rápido y fiable, y kits de Linux local en Android.
+- Free ahora incluye Git básico, búsqueda de proyectos y más herramientas de desarrollo diarias, con etiquetas Pro que reflejan el acceso real. Las operaciones gráficas de push, pull, ramas y stash, Git AI y la integración avanzada de GitHub requieren Pro. Docker y los Dev Containers requieren Pro y un host compatible. La depuración requiere Pro y un adaptador configurado.
 
 [Leer las notas completas de 2.5.0](https://nimotecode.com/es/releases/2.5.0) · [Versión publicada 2.4.1](https://nimotecode.com/es/releases/2.4.1)
 

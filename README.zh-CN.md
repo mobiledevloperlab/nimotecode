@@ -157,12 +157,12 @@ iPhone 和 iPad 不支持 Local Linux，可通过 SSH 主机运行开发命令�
 
 ## NimoteCode 2.5.0 · 待发布
 
-- 通过个人 Tailscale，以 SSH 连接已配对的电脑。
-- Pro 支持恢复 tmux 持久会话。可通过 SSH 安装或更新 NimoteHost。
-- 改善 SSH 重连、终端输入、滚动与复制。
-- 更新手机导航，工作区搜索可定位并高亮匹配内容。
-- 内置 Codex 响应更快，Android 本地 Linux 支持开发工具包。
-- Free 支持查看 Git 状态与差异、暂存、取消暂存和提交。图形化推送、拉取、分支、Stash、Git AI 及 GitHub 高级集成需要 Pro。 Docker 和 Dev Container 需要 Pro 及兼容的主机。 启动调试需要 Pro 和已配置的调试适配器。
+- 通过个人 Tailscale 或受支持的 Nimote Connect 路径连接已配对电脑。
+- Pro 支持恢复 tmux 持久会话和终端内嵌 AI；可通过 SSH 安装或更新 NimoteHost 与 Nimote Connect。
+- 改善 SSH 重连、终端分屏、输入、滚动与复制。
+- 改善手机和平板布局、编辑器折叠、搜索高亮、Git 文件历史与远程文件操作。
+- 内置 Codex 响应更快、更可靠，Android 本地 Linux 支持开发工具包。
+- Free 用户现在可以使用基础 Git、项目搜索和更多日常开发工具，Pro 权益提示与实际可用功能更加一致。图形化推送、拉取、分支、Stash、Git AI 及 GitHub 高级集成需要 Pro。Docker 和 Dev Container 需要 Pro 及兼容的主机。启动调试需要 Pro 和已配置的调试适配器。
 
 [阅读完整 2.5.0 发布说明](https://nimotecode.com/zh/releases/2.5.0) · [当前正式版本 2.4.1](https://nimotecode.com/zh/releases/2.4.1)
 

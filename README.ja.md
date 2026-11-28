@@ -159,12 +159,12 @@ Local Linux は iPhone・iPad では利用できません。開発コマンド�
 
 ## NimoteCode 2.5.0 · 公開予定
 
-- 個人用 Tailscale を使ってペアリング済みの PC に SSH 接続できます。
-- Pro で永続 tmux セッションを再開できます。SSH 経由で Nimote Connect をインストール・更新できます。
-- SSH の再接続、ターミナルの入力、スクロール、コピーを改善しました。
-- スマートフォンのナビゲーションを刷新し、ワークスペース検索の一致箇所を強調表示します。
-- 内蔵 Codex の高速化と、Android のローカル Linux 開発ツールキットに対応しました。
-- Free では Git の状態と差分の確認、ステージング、ステージ解除、コミットができます。GUI でのプッシュ、プル、ブランチとスタッシュの操作、Git AI、高度な GitHub 連携には Pro が必要です。 Docker と Dev Container には Pro と対応ホストが必要です。 デバッグには Pro と設定済みのデバッグアダプターが必要です。
+- 個人用 Tailscale または対応する Nimote Connect 経路でペアリング済み PC に接続できます。
+- Pro で永続 tmux セッションとターミナル内 AI を利用し、SSH 経由で NimoteHost と Nimote Connect をインストール・更新できます。
+- SSH の再接続、ターミナルの分割、入力、スクロール、コピーを改善しました。
+- スマートフォンとタブレットのレイアウト、エディターの折りたたみ、検索の強調表示、Git ファイル履歴、リモートファイル操作を改善しました。
+- 内蔵 Codex の速度と信頼性を改善し、Android のローカル Linux 開発ツールキットに対応しました。
+- Free では基本 Git、プロジェクト検索、その他の日常的な開発ツールを利用できるようになり、Pro 表示とアクセス案内が実際の機能と一致します。GUI でのプッシュ、プル、ブランチとスタッシュの操作、Git AI、高度な GitHub 連携には Pro が必要です。Docker と Dev Container には Pro と対応ホストが必要です。デバッグには Pro と設定済みのデバッグアダプターが必要です。
 
 [2.5.0 のリリースノートを読む](https://nimotecode.com/ja/releases/2.5.0) · [現在の公開版 2.4.1](https://nimotecode.com/ja/releases/2.4.1)
 

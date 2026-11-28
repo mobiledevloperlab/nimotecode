@@ -159,12 +159,12 @@ iPhone과 iPad에서는 Local Linux를 사용할 수 없으며 SSH 호스트에�
 
 ## NimoteCode 2.5.0 · 출시 예정
 
-- 개인 Tailscale을 통해 페어링된 컴퓨터에 SSH로 연결하세요.
-- Pro에서 지속 tmux 세션을 재개하고, SSH로 NimoteHost를 설치하거나 업데이트할 수 있습니다.
-- SSH 재연결과 터미널 입력, 스크롤, 복사를 개선했습니다.
-- 휴대전화 탐색 메뉴를 개편하고 작업 공간 검색 결과를 강조합니다.
-- 내장 Codex가 빨라졌으며 Android 로컬 Linux 개발 도구 모음을 지원합니다.
-- Free에서는 Git 상태와 차이 확인, 스테이징, 스테이징 취소 및 커밋을 지원합니다. GUI 푸시·풀·브랜치·스태시, Git AI 및 고급 GitHub 통합에는 Pro가 필요합니다. Docker 및 Dev Container에는 Pro와 호환 호스트가 필요합니다. 디버깅에는 Pro 및 구성된 디버그 어댑터가 필요합니다.
+- 개인 Tailscale 또는 지원되는 Nimote Connect 경로로 페어링된 컴퓨터에 연결하세요.
+- Pro에서 지속 tmux 세션과 터미널 내 AI를 사용하고 SSH로 NimoteHost와 Nimote Connect를 설치하거나 업데이트하세요.
+- SSH 재연결과 터미널 분할, 입력, 스크롤, 복사를 개선했습니다.
+- 휴대전화와 태블릿 레이아웃, 편집기 접기, 검색 강조, Git 파일 기록과 원격 파일 처리를 개선했습니다.
+- 내장 Codex의 속도와 안정성을 개선하고 Android 로컬 Linux 개발 도구 모음을 지원합니다.
+- Free에서 기본 Git, 프로젝트 검색과 더 많은 일상 개발 도구를 사용할 수 있으며 Pro 표시와 접근 안내가 실제 기능과 일치합니다. GUI 푸시·풀·브랜치·스태시, Git AI 및 고급 GitHub 통합에는 Pro가 필요합니다. Docker 및 Dev Container에는 Pro와 호환 호스트가 필요합니다. 디버깅에는 Pro 및 구성된 디버그 어댑터가 필요합니다.
 
 [2.5.0 전체 릴리스 노트 읽기](https://nimotecode.com/ko/releases/2.5.0) · [현재 출시 버전 2.4.1](https://nimotecode.com/ko/releases/2.4.1)
 

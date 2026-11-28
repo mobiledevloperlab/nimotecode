@@ -157,12 +157,12 @@ Local Linux is unavailable on iPhone and iPad; use an SSH host for development c
 
 ## NimoteCode 2.5.0 · Upcoming
 
-- SSH to paired computers via personal Tailscale.
-- Resume persistent tmux sessions with Pro. install or update Nimote Connect over SSH.
-- Improved SSH recovery, terminal input, scrolling, and copy.
-- New phone navigation and highlighted workspace search results.
-- Faster built-in Codex and Android Local Linux toolkits.
-- Free includes Git status, diffs, staging, unstaging and commits. Graphical push, pull, branch and stash operations, Git AI and advanced GitHub integration require Pro. Docker and Dev Containers require Pro and a compatible host. Debug sessions require Pro and a configured debug adapter.
+- Connect to paired computers through personal Tailscale or supported Nimote Connect routes.
+- Resume persistent tmux sessions with Pro, use inline terminal AI, and install or update NimoteHost and Nimote Connect over SSH.
+- Improved SSH recovery, terminal split panes, input, scrolling, and copy.
+- Improved phone and tablet layouts, editor folding, search highlights, Git file history, and remote file handling.
+- Faster, more reliable built-in Codex and Android Local Linux toolkits.
+- Free now includes basic Git, project search, and more everyday development tools, with Pro labels that match available access. Graphical push, pull, branch and stash operations, Git AI and advanced GitHub integration require Pro. Docker and Dev Containers require Pro and a compatible host. Debug sessions require Pro and a configured debug adapter.
 
 [Read the complete 2.5.0 release notes](https://nimotecode.com/releases/2.5.0) · [Current release 2.4.1](https://nimotecode.com/releases/2.4.1)
 
