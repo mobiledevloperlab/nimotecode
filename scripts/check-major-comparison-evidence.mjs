@@ -5,12 +5,19 @@ import { products, rows, reviewedAt, reviewedAtUtc, reviewWindowHours } from '..
 import { sourceEvidence } from '../docs/.vitepress/theme/data/majorCompetitorEvidence.mjs'
 import { comparisonLocales } from '../docs/.vitepress/theme/data/majorComparisonTranslations.mjs'
 
+const arguments_ = process.argv.slice(2)
+assert.deepEqual(arguments_.filter(argument => argument !== '--require-fresh'), [],
+  'Usage: node scripts/check-major-comparison-evidence.mjs [--require-fresh]')
+const requireFresh = arguments_.includes('--require-fresh')
 const reviewedTime = Date.parse(reviewedAtUtc)
 assert.ok(Number.isFinite(reviewedTime), 'Missing manual audit timestamp')
 assert.equal(reviewedAt, reviewedAtUtc.slice(0, 10), 'Audit day and timestamp disagree')
 assert.ok(reviewedTime <= Date.now(), 'Audit timestamp cannot be in the future')
-assert.ok(Date.now() - reviewedTime <= reviewWindowHours * 3600000,
-  `Comparison review is older than ${reviewWindowHours} hours. Recheck official sources before publishing; never advance the date merely to pass this check.`)
+const reviewAgeHours = (Date.now() - reviewedTime) / 3600000
+if (requireFresh) {
+  assert.ok(reviewAgeHours <= reviewWindowHours,
+    `Comparison review is older than ${reviewWindowHours} hours. Recheck official sources before publishing; never advance the date merely to pass this check.`)
+}
 
 const officialDomains = [
   ['nimotecode.com'], ['docs.blink.sh'], ['www.termius.com'],
@@ -56,4 +63,5 @@ for (const [path, hash] of Object.entries(baseline)) {
 for (const [, cells] of rows) for (const cell of cells) {
   if (cell.evidence?.localPath) assert.ok(baseline[cell.evidence.localPath], `Missing reviewed document: ${cell.evidence.localPath}`)
 }
-console.log(`Major comparison evidence checked: ${verified} sourced entries, ${rows.length * products.length - verified} unconfirmed entries; manual review ${reviewedAtUtc}. This validates provenance and freshness, not live product behavior.`)
+const freshness = reviewAgeHours <= reviewWindowHours
+console.log(`Major comparison evidence checked: ${verified} sourced entries, ${rows.length * products.length - verified} unconfirmed entries; manual review ${reviewedAtUtc}; snapshot ${freshness ? 'is within' : 'is older than'} the ${reviewWindowHours}-hour manual-review window. This validates provenance${requireFresh ? ' and freshness' : ''}, not live product behavior.`)

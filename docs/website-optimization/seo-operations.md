@@ -33,7 +33,7 @@ node scripts/seo/weekly.mjs .seo-cache/reports/weekly.json
 
 - 每日 14:17 UTC 检查五种语言的核心路由、robots、Sitemap、AI 参考文件、页面索引指令和核心页面链接。找不到页面的探针应返回 HTTP 404。
 - 每周一 14:41 UTC 增加全 Sitemap 扫描、Claude SEO 页面与 GEO 检查、模拟爬虫 UA、商店与公开 GitHub 发布及品牌提及样本。保留 35 天的 JSON 工件。周报尝试用最近的周报计算变化。无人值守步骤用静态规则和 HTTP 请求，模型调用次数为零。
-- 每次 PR 构建站点、Lint、类型检查、运行已有测试，并验证生产 HTML 中的元数据、双向 hreflang、JSON-LD、商店跳转与压缩资源预算。现有部署工作流亦运行 `docs:check`，以及独立的竞品证据时效门槛。现有 `compare:audit` 要求一次真实的 24 小时内人工证据核对。
+- 每次 PR 构建站点、Lint、类型检查、运行已有测试，并验证生产 HTML 中的元数据、双向 hreflang、JSON-LD、商店跳转与压缩资源预算。部署工作流运行 `compare:check`，校验竞品快照的官方来源、证据摘要、本地文档哈希及五语同步；快照超过人工复核窗口仍可按页面显示的日期发布，不会阻塞无关文档。`compare:audit` 仍要求一次真实的 24 小时内人工证据核对，修改竞品结论或复核日期前必须运行，不能只改时间绕过。
 - 从 **Actions → SEO and AI search checks → Run workflow** 可重跑日查或周查。经维护人员确认后可勾选 **Open a review issue**，仅在报告有异常时创建检查 Issue，已有同标题公开 Issue 时跳过。遇 HTTP 0、429、5xx 先复测并保留原结果。发现首页或核心转化页连续返回 404、错误 noindex、异常 canonical 时，人工建 Issue，写明 URL、两次证据、影响和回滚点。内容和订阅改动走人工审查的 PR。
 
 发布负责人对照商店公开版本、`theme/data/releases.ts`、Pro 表格、账户文档和两个 AI 参考文件。核实同一账号在对应地区的真实试用状态、续订和货币价格。客户端、Host Community 和 Connect 分别跟踪。核对发布渠道和支持平台，检查英语、简体中文、日语、韩语、西语五个版本。使用真实设备打开下载以及登录/购买恢复流程。不要把 release candidate、内部验收或开发分支当作公开稳定版本。
