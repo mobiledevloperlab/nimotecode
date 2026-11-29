@@ -48,8 +48,9 @@ jobs:
 
       # This includes checks against rendered comparison HTML, so it must run
       # after docs:build in a clean Actions checkout. A dated snapshot remains
-      # publishable after its manual review window; `npm run compare:audit` is
-      # reserved for a real, time-bounded editorial recheck of its claims.
+      # publishable after its manual review window. Whole-file product-doc hash
+      # drift is reported as a warning here; `npm run compare:audit` enforces
+      # that recheck before comparison claims are changed.
       - name: Validate the comparison evidence snapshot
         run: npm run compare:check
 

@@ -224,7 +224,7 @@ iPhone 和 iPad 不支持 Local Linux，可通过 SSH 主机运行开发命令�
 
 ### 使用条件与对比说明
 
-账号权益以免费与 Pro 说明及已安装版本为准。Nimote Connect 随附的 NimoteHost 服务提供托管会话。恢复、审批与 Task Inbox 取决于 Host 版本、配置及 Agent 兼容性。电脑、服务与托管进程需要持续运行，Host 会话需要 Pro。受支持的 Android 设备可免费使用基础 Local Linux。Free 包含基础 Git、GitHub 克隆、远程内容搜索、每日 10 次内置 Agent 任务、基础 LSP 和基础调试。Git AI、GitHub 高级协作和高级调试功能需要 Pro。在 Android 和 iOS 上使用 Nimote Connect 托管公网路径需要 Pro；直连 SSH 和个人 Tailscale 免费。
+账号权益以免费与 Pro 说明及已安装版本为准。Nimote Connect 随附的 NimoteHost 服务提供托管会话。恢复、审批与 Task Inbox 取决于 Host 版本、配置及 Agent 兼容性。电脑、服务与托管进程需要持续运行，Host 会话需要 Pro。受支持的 Android 设备可免费使用基础 Local Linux。Free 包含基础 Git、GitHub 克隆、远程内容搜索、每日 10 次内置 Agent 任务、基础 LSP 和基础调试。Git AI、GitHub 高级协作和高级调试功能需要 Pro。 在 Android 和 iOS 上使用 Nimote Connect 托管公网路径需要 Pro；直连 SSH 和个人 Tailscale 免费。
 
 Blink Code 集成 VS Code 服务；已记录的仓库编辑和扩展访问取决于所连接的环境。Blink 的 LSP 和 AI Agent 工作流未获逐项确认，不因其可打开远程 IDE 就直接计为支持。本地 Unix 命令工具不等于完整 Linux 环境。Mosh 网络漫游、tmux 重附着与结构化 Agent 恢复各有不同条件。
 

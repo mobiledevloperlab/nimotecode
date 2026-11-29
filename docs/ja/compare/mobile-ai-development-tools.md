@@ -12,7 +12,7 @@ pageClass: compare-page
 <details class="major-comparison-details">
 <summary>各製品の利用条件と根拠</summary>
 
-アカウントの権限は Free・Pro の説明とインストール済みのバージョンをご確認ください。Nimote Connect に含まれる NimoteHost サービスがセッションを管理します。復元、承認、Task Inbox は Host のバージョン、設定、Agent の互換性に依存します。コンピューター、サービス、管理対象プロセスの継続稼働が必要です。Host セッションには Pro が必要です。Free では対応 Android 端末の基本ローカル Linux、基本 Git、GitHub からのクローン、リモート内容検索、1 日 10 回の内蔵 Agent タスク、基本 LSP と基本デバッグが利用できます。Git AI、高度な GitHub コラボレーション、高度なデバッグ機能には Pro が必要です。
+アカウントの権限は Free・Pro の説明とインストール済みのバージョンをご確認ください。Nimote Connect に含まれる NimoteHost サービスがセッションを管理します。復元、承認、Task Inbox は Host のバージョン、設定、Agent の互換性に依存します。コンピューター、サービス、管理対象プロセスの継続稼働が必要です。Host セッションには Pro が必要です。Free では対応 Android 端末の基本ローカル Linux、基本 Git、GitHub からのクローン、リモート内容検索、1 日 10 回の内蔵 Agent タスク、基本 LSP と基本デバッグが利用できます。Git AI、高度な GitHub コラボレーション、高度なデバッグ機能には Pro が必要です。 Android と iOS で Nimote Connect の管理公開経路を使うには Pro が必要です。直接 SSH と個人用 Tailscale は無料です。
 
 Blink Code は VS Code サービスを統合します。文書にあるリポジトリ編集や拡張機能は接続先環境に依存します。Blink の LSP と AI Agent のワークフローは個別に確認できておらず、リモート IDE を開けることだけで対応とは判定していません。ローカルの Unix コマンド群は完全な Linux 環境ではありません。Mosh のローミング、tmux の再接続、構造化された Agent セッションの復元は条件が異なります。
 
