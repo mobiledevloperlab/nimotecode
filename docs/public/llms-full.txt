@@ -14,7 +14,7 @@
 
 - NimoteCode is the mobile client. Download it through [the official stores](https://nimotecode.com/download). The [release archive](https://nimotecode.com/releases/) identifies the current and upcoming mobile releases.
 - NimoteHost Community is an Apache-2.0 project with standalone CLI or desktop packages for Linux, macOS and Windows. See [NimoteHost documentation](https://nimotecode.com/docs/host) and [source and releases](https://github.com/mobiledevloperlab/nimotehost).
-- Nimote Connect pairs computers and provides a managed route to a computer's SSH server. Stable CLI packages for macOS, Linux, and Windows are free to install. Managed Connect routing in NimoteCode requires Pro on Android and iOS and a paired computer with remote access enabled. Direct SSH to a reachable address, including a personal Tailscale address, works independently of Connect. See [Connect downloads and setup](https://nimotecode.com/docs/connect).
+- Nimote Connect pairs computers and provides a managed route to a computer's SSH server. Stable CLI packages for macOS, Linux, and Windows are free to install. Managed Connect routing in NimoteCode requires Pro on Android and iOS and a paired computer with remote access enabled. Direct SSH to a reachable address, including a personal Tailscale address, works independently of Connect. See the [Nimote Connect overview](https://nimotecode.com/connect) and [Connect downloads and setup](https://nimotecode.com/docs/connect).
 
 ## Plans and trial
 

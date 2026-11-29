@@ -114,7 +114,7 @@ const localizedSeo = {
 function localizedSeoValue(path: string, value: string, kind: 'title' | 'description'): string {
   const locale = pageLocaleKey(path)
   // Fully localized landing pages must keep their own titles and descriptions.
-  if (/^(?:ja|ko|es)\/(?:index|android-ide|android-ssh-client|iphone-ssh-client|ipad-coding|termius-alternative|blink-shell-alternative|claude-code-from-phone|codex-from-phone|mobile-ai-coding|mobile-ide|ssh-ide|remote-coding|code-from-phone|docs\/windows-ssh-sftp|download)\.md$/.test(path)) return value
+  if (/^(?:ja|ko|es)\/(?:index|android-ide|android-ssh-client|iphone-ssh-client|ipad-coding|termius-alternative|blink-shell-alternative|claude-code-from-phone|codex-from-phone|mobile-ai-coding|mobile-ide|ssh-ide|remote-coding|code-from-phone|docs\/windows-ssh-sftp|download|connect)\.md$/.test(path)) return value
   const translation = localizedSeo[locale as keyof typeof localizedSeo]
   if (!translation || !value) return value
 

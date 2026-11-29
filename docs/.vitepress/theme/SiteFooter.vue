@@ -107,7 +107,7 @@ function localized(path: string) {
           <h2>{{ copy.product }}</h2>
           <a :href="localized('/features')">{{ copy.features }}</a>
           <a :href="localized('/pro')">Pro</a>
-          <a :href="localized('/docs/connect')">{{ copy.connect }}</a>
+          <a :href="localized('/connect')">{{ copy.connect }}</a>
           <a :href="localized('/resources/')">{{ copy.explore }}</a>
           <a :href="localized('/docs/quick-start')">{{ copy.docs }}</a>
           <a :href="localized('/download?utm_source=footer&utm_medium=website&utm_campaign=navigation')">{{ copy.download }}</a>

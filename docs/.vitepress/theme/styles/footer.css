@@ -107,6 +107,9 @@
 }
 
 .nimote-site-footer nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
   color: var(--nimote-text-secondary);
   font-size: var(--nimote-fs-sm);
   line-height: 1.6;
@@ -252,4 +255,14 @@
 @media (max-width: 600px) {
   .nimote-doc-footer { gap: 8px 16px; margin-top: 32px; }
   .nimote-doc-footer-copyright { margin-left: 0; }
+}
+
+/* Marketing footer links follow the same touch target floor as the compact
+   documentation footer on coarse pointers. */
+@media (pointer: coarse) {
+  .nimote-site-footer nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
 }

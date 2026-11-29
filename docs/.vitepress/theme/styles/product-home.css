@@ -99,7 +99,7 @@
 .product-review-toggle { align-self: start; display: inline-flex; align-items: center; gap: 12px; min-height: 44px; color: var(--nimote-link); font-size: 13px; cursor: pointer; }
 .product-review-card figcaption { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 12px; margin-top: auto; font-size: 12px; }
 .product-review-card time { display: block; margin-top: 4px; color: var(--nimote-text-secondary); }
-.product-review-card figcaption a { color: var(--nimote-link); }
+.product-review-card figcaption a { display: inline-flex; align-items: center; min-height: 32px; color: var(--nimote-link); }
 .product-host { margin-top: var(--nimote-section-space); }
 .product-hero-connect { display: inline-flex; margin-top: 10px; }
 .product-connect { margin-top: var(--nimote-section-space); padding: clamp(24px,4vw,48px); border: 1px solid var(--nimote-border); border-radius: 18px; background: var(--nimote-surface, transparent); text-align: center; }

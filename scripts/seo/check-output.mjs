@@ -10,7 +10,7 @@ const read = path => readFileSync(`${dist}/${path}`, 'utf8')
 const sitemap = new Set([...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]))
 const locales = new Map([['', 'en-US'], ['zh/', 'zh-CN'], ['ja/', 'ja-JP'], ['ko/', 'ko-KR'], ['es/', 'es-ES']])
 
-const searchableCore = ['index.html', 'features.html', 'pro.html', 'download.html', 'docs.html',
+const searchableCore = ['index.html', 'features.html', 'pro.html', 'download.html', 'connect.html', 'docs.html',
   'docs/quick-start.html', 'docs/faq.html', 'releases/index.html']
 const pages = new Map()
 const visibleText = html => html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, '')
