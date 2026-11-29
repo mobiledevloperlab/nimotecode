@@ -65,7 +65,7 @@ Then test from mobile data with Wi-Fi disabled. Reconnect and confirm the workin
 | Permission denied | Host username, authorized key and allowed login methods |
 | Commands fail after login | Working directory, dependencies and host permissions |
 
-Maintain host updates and access permissions after setup. The network path makes the machine reachable; it does not maintain the development environment for you.
+Maintain host updates and access permissions after setup. The network path makes the machine reachable; it does not maintain the development environment for you. If you are deciding between personal Tailscale and the Nimote Connect managed route, read [Nimote Connect vs Tailscale](/blog/nimote-connect-vs-tailscale).
 
 ## Demonstration
 

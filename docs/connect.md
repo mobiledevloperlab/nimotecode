@@ -44,7 +44,7 @@ The Windows package is CLI-only. The [setup guide](/docs/connect) covers package
 
 ## Keep sessions running with Host
 
-Nimote Connect also installs NimoteHost. With Host, managed terminals, tasks, and compatible Agent sessions keep running on the computer after the client disconnects. Reconnect to review output and respond to approvals. Host sessions require Pro.
+Nimote Connect also installs NimoteHost. With Host, managed terminals, tasks, and compatible Agent sessions keep running on the computer after the client disconnects. Reconnect to review output and respond to approvals. Host sessions require Pro. If you also need a private network for several services, see [Nimote Connect vs Tailscale](/blog/nimote-connect-vs-tailscale) before choosing a route.
 
 <div class="seo-cta">
   <p><strong>Set up Nimote Connect</strong></p>

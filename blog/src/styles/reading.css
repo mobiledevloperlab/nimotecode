@@ -513,3 +513,46 @@ ul:has(> .post-card) {
 .app-prose .tool-comparison tbody tr:nth-child(even) td:not(:first-child) {
   background: color-mix(in srgb, var(--muted) 35%, var(--background));
 }
+
+/* Conversion block shared by blog posts. The VitePress pages use the same
+   markup; the Astro blog needs its own compact button treatment. */
+.app-prose .seo-cta {
+  margin: 2.5rem 0 0;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--muted);
+}
+.app-prose .seo-cta > p:first-child { margin: 0; }
+.app-prose .seo-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1rem !important;
+}
+.app-prose .seo-cta-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.app-prose .seo-cta-actions a:hover { border-color: var(--accent); }
+.app-prose .seo-cta-actions a.primary {
+  background: var(--foreground);
+  border-color: var(--foreground);
+  color: var(--background);
+}
+.app-prose .seo-cta-actions a.secondary {
+  background: var(--background);
+  color: var(--foreground);
+}
+.app-prose .seo-cta-actions a.tertiary {
+  border-color: transparent;
+  color: var(--accent);
+}

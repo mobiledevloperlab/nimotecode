@@ -627,7 +627,8 @@ export default defineConfig({
               items: [
                 { text: 'All Guides', link: '/blog/' },
                 { text: 'Mobile SSH & AI Tools Compared', link: '/blog/best-ssh-clients' },
-                { text: 'How to Use Android as a Remote IDE with Tailscale and NimoteCode: Free SSH Access to Mac and Linux', link: '/blog/tailscale-ssh-android-mac-linux' }
+                { text: 'How to Use Android as a Remote IDE with Tailscale and NimoteCode: Free SSH Access to Mac and Linux', link: '/blog/tailscale-ssh-android-mac-linux' },
+                { text: 'Nimote Connect vs Tailscale: SSH from a Phone Without a Public IP', link: '/blog/nimote-connect-vs-tailscale' }
               ]
             },
             {
@@ -692,7 +693,8 @@ export default defineConfig({
               items: [
                 { text: '全部指南', link: '/zh/blog/' },
                 { text: '手机 SSH 与 AI 开发工具怎么选', link: '/zh/blog/best-ssh-clients' },
-                { text: '如何使用 Android 作为远程 IDE：借助 Tailscale 和 NimoteCode 免费 SSH 访问 Mac 与 Linux', link: '/zh/blog/tailscale-ssh-android-mac-linux' }
+                { text: '如何使用 Android 作为远程 IDE：借助 Tailscale 和 NimoteCode 免费 SSH 访问 Mac 与 Linux', link: '/zh/blog/tailscale-ssh-android-mac-linux' },
+                { text: 'Nimote Connect 与 Tailscale：手机 SSH 不开放公网端口怎么选', link: '/zh/blog/nimote-connect-vs-tailscale' }
               ]
             },
             {

@@ -65,7 +65,7 @@ sudo systemctl status ssh
 | 权限被拒绝 | 主机用户名、授权公钥与允许的登录方式 |
 | 登录后命令失败 | 工作目录、依赖与主机权限 |
 
-配置完成后，仍需维护主机更新与访问权限。网络通路让机器可达，不会代替你维护开发环境。
+配置完成后，仍需维护主机更新与访问权限。网络通路让机器可达，不会代替你维护开发环境。 如果你在个人 Tailscale 与 Nimote Connect 托管路径之间做选择，请阅读 [Nimote Connect 与 Tailscale 怎么选](/zh/blog/nimote-connect-vs-tailscale)。
 
 ## 操作演示
 

@@ -44,7 +44,7 @@ Windows 当前仅提供 CLI 包。[安装指南](/zh/docs/connect)包含安装�
 
 ## 用 Host 保持会话运行
 
-Nimote Connect 还会安装 NimoteHost。使用 Host 时，托管终端、任务和兼容 Agent 会话会在客户端断开后继续在电脑上运行。重新连接后可查看输出并处理审批。Host 会话需要 Pro。
+Nimote Connect 还会安装 NimoteHost。使用 Host 时，托管终端、任务和兼容 Agent 会话会在客户端断开后继续在电脑上运行。重新连接后可查看输出并处理审批。Host 会话需要 Pro。 如果你还需要一张覆盖多个服务的私有网络，可先阅读 [Nimote Connect 与 Tailscale 怎么选](/zh/blog/nimote-connect-vs-tailscale)。
 
 <div class="seo-cta">
   <p><strong>设置 Nimote Connect</strong></p>
