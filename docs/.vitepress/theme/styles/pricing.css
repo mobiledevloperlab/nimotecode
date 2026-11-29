@@ -245,3 +245,9 @@
   .vp-doc .pf-free-checklist { grid-template-columns: minmax(0, 1fr); }
   .pf-plan-actions .home-page-btn { width: 100%; }
 }
+
+/* Plan decision table below the comparison cards. */
+.pricing-page .vp-doc > div > h2 { text-align: center; }
+.pricing-page .vp-doc table { display: table; width: 100%; table-layout: fixed; }
+.pricing-page .vp-doc table th:first-child, .pricing-page .vp-doc table td:first-child { width: 78%; }
+.pricing-page .vp-doc table th:last-child, .pricing-page .vp-doc table td:last-child { width: 22%; }

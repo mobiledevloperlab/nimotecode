@@ -3,7 +3,7 @@
     "badge": "A mobile IDE for Android & iOS",
     "title": "Away from your desk.",
     "accent": "Still in your project.",
-    "intro": "NimoteCode brings code editing, SSH terminals, and AI agents to your phone and tablet. Connect to your development machine, make a change, run tests, and review the result. On supported builds, Nimote Connect adds paired public SSH access without opening a public SSH port yourself.",
+    "intro": "NimoteCode brings code editing, SSH terminals, and AI agents to your phone and tablet. Connect to your development machine, make a change, run tests, and review the result. Pro adds a Nimote Connect managed public route; direct SSH and personal Tailscale remain free.",
     "android": "Get for Android",
     "ios": "Get for iOS",
     "watch": "Watch the demo",
@@ -108,7 +108,7 @@
       "Open the result and review it yourself."
     ],
     "capabilityTitle": "Configure your workspace for the project.",
-    "capabilityNote": "Local and SSH workspaces, editing, two active terminals, basic Git, AI Chat, 10 built-in Agent tasks a day, remote content search, basic LSP and debugging, basic Local Linux, and terminal-backed Tasks are free. Pro unlocks unlimited Agent tasks, terminal inline AI, advanced Git and GitHub workflows, more terminals, Host, Docker, advanced language and debugger tools, batch SSH transfers, Local Linux development tool management, and Sync / Cache. Purchase availability and prices are shown in the app for your platform, account and region.",
+    "capabilityNote": "Local and SSH workspaces, editing, two active terminals, basic Git, AI Chat, 10 built-in Agent tasks a day, remote content search, basic LSP and debugging, basic Local Linux, and terminal-backed Tasks are free. Pro unlocks unlimited Agent tasks, terminal inline AI, advanced Git and GitHub workflows, more terminals, Host, Nimote Connect managed public routing, Docker, advanced language and debugger tools, batch SSH transfers, Local Linux development tool management, and Sync / Cache. Purchase availability and prices are shown in the app for your platform, account and region.",
     "allFeatures": "Explore all features",
     "capabilities": [
       [
@@ -150,9 +150,8 @@
     "startNote": "14-day free Pro trial. Without an upgrade or other valid Pro access, you return to Free.",
     "startLink": "Set up your first workspace",
     "byok": "AI models use BYOK (Bring Your Own Key). Add your own provider API key; model usage is billed separately by your provider. No model credits are included.",
-    "planLink": "See free features and Early Access",
+    "planLink": "Compare Free and Pro",
     "byokLabel": "Project commands require SSH or supported Android Local Linux.",
-    "earlyAccessDeadline": "Early Access ends November 30, 2026 at 23:59:59 Beijing time (UTC+8)",
     "communityBlogTitle": "Blog",
     "communityBlogCopy": "Notes on mobile development, remote work, and AI.",
     "fullComparisonLink": "See full comparison",
@@ -199,7 +198,7 @@
       "Let an agent read the project, propose a plan, and help execute it. Inspect the tool output and code changes.",
       "Keep terminals, tasks, and compatible coding Agents on your own computer. Reconnect to review output, respond to approvals, and continue the session."
     ],
-    "heroTasks": "Quick fixes · Remote checks · Working with an agent",
+    "heroTasks": "Example tasks: Quick fixes · Remote checks · Working with an agent",
     "modeTitles": [
       "Make the change.",
       "Use your own environment.",
@@ -242,13 +241,15 @@
       ]
     ],
     "connect": {
-      "eyebrow": "Nimote Connect · remote SSH",
+      "eyebrow": "Nimote Connect · public SSH",
       "title": "Your development machine, across networks.",
-      "intro": "The Connect preview is designed to route SSH from a compatible phone to a paired computer without publishing your own SSH port. NimoteHost adds optional persistent sessions.",
+      "intro": "Install Nimote Connect on the computer, pair it with your account, and select it in NimoteCode's Connect / Tailscale list. The route needs no public IP, port forwarding, or separate VPN.",
       "route": "A route to your own SSH server. Your SSH account and host-key check still protect the login.",
       "setup": "Install Connect on the computer, pair it with your account, then explicitly enable public access in the GUI or CLI.",
-      "availability": "Stable CLI packages are available for macOS, Linux, and Windows. Use the in-app installer on supported macOS or Linux hosts, or install manually on Windows.",
-      "guide": "Nimote Connect installation guide"
+      "availability": "Nimote Connect CLI packages are free for macOS, Linux, and Windows. Install from the app on macOS or Linux, or manually on Windows.",
+      "guide": "Nimote Connect installation guide",
+      "badge": "Pro",
+      "access": "Managed route: Pro on Android and iOS. Direct SSH and personal Tailscale: free."
     },
     "host": {
       "label": "Host sessions with Nimote Connect",
@@ -279,7 +280,7 @@
     "badge": "Android 与 iOS 移动 IDE",
     "title": "离开电脑，",
     "accent": "继续推进项目。",
-    "intro": "NimoteCode 将代码编辑、SSH 终端和 AI Agent 放进手机与平板。连接开发电脑，修改代码、运行测试，再核对结果。在支持的版本中，Nimote Connect 可通过设备绑定提供公网 SSH 接入，无需自行开放 SSH 公网端口。",
+    "intro": "NimoteCode 将代码编辑、SSH 终端和 AI Agent 放进手机与平板。连接开发电脑，修改代码、运行测试，再核对结果。Pro 可通过 Nimote Connect 托管公网路径连接已绑定电脑；直连 SSH 和个人 Tailscale 免费。",
     "android": "下载 Android 版",
     "ios": "下载 iOS 版",
     "watch": "观看产品演示",
@@ -384,7 +385,7 @@
       "打开产物，亲自确认实际效果。"
     ],
     "capabilityTitle": "按项目需要，配置你的工作区。",
-    "capabilityNote": "本地与 SSH 工作区、编辑器、两个活动终端、基础 Git、AI Chat、每日 10 次内置 Agent 任务、远程内容搜索、基础 LSP 与调试、基础 Local Linux，以及基于终端的 Tasks 均可免费使用。Pro 解锁不限次内置 Agent 任务、终端内嵌 AI、高级 Git 与 GitHub 工作流、更多终端、Host、Docker、高级语言与调试工具、SSH 批量传输、Local Linux 开发工具管理及 Sync / Cache。购买可用性与价格以应用为你的平台、账号和地区显示的内容为准。",
+    "capabilityNote": "本地与 SSH 工作区、编辑器、两个活动终端、基础 Git、AI Chat、每日 10 次内置 Agent 任务、远程内容搜索、基础 LSP 与调试、基础 Local Linux，以及基于终端的 Tasks 均可免费使用。Pro 解锁不限次内置 Agent 任务、终端内嵌 AI、高级 Git 与 GitHub 工作流、更多终端、Host、Nimote Connect 托管公网路径、Docker、高级语言与调试工具、SSH 批量传输、Local Linux 开发工具管理及 Sync / Cache。购买可用性与价格以应用为你的平台、账号和地区显示的内容为准。",
     "allFeatures": "了解全部功能",
     "capabilities": [
       [
@@ -426,9 +427,8 @@
     "startNote": "Pro 免费试用 14 天，到期如无订阅或其他有效 Pro 权益，自动回退免费版。",
     "startLink": "创建你的第一个工作区",
     "byok": "AI 模型采用 BYOK（自备 API Key）方式。需配置自己的模型服务商与 API Key，模型调用费用由服务商另行收取；NimoteCode 不包含模型额度。",
-    "planLink": "查看免费功能与 Early Access 权益",
+    "planLink": "对比免费版与 Pro",
     "byokLabel": "运行项目命令需 SSH 或受支持的 Android Local Linux 环境。",
-    "earlyAccessDeadline": "Early Access 截止：北京时间 2026 年 11 月 30 日 23:59:59",
     "communityBlogTitle": "博客",
     "communityBlogCopy": "移动开发、远程工作与 AI 的实践笔记。",
     "fullComparisonLink": "查看完整对比",
@@ -475,7 +475,7 @@
       "让 Agent 读取项目、提出计划并协助执行，工具输出和代码改动都可以检查。",
       "将终端、任务与兼容编程 Agent 托管在自己的电脑上。重新连接即可查看输出、处理审批，并回到原会话继续工作。"
     ],
-    "heroTasks": "临时修复 · 远程检查 · Agent 协作",
+    "heroTasks": "示例任务：临时修复 · 远程检查 · Agent 协作",
     "modeTitles": [
       "看清项目，完成修改。",
       "沿用熟悉的开发环境。",
@@ -520,11 +520,13 @@
     "connect": {
       "eyebrow": "Nimote Connect · 公网 SSH",
       "title": "跨网络连接自己的开发电脑。",
-      "intro": "Connect 预览版旨在让兼容的手机通过 SSH 连接已配对的电脑，无需自行向公网开放 SSH 端口。NimoteHost 会话为可选功能。",
+      "intro": "在电脑上安装 Nimote Connect 并完成绑定，然后在 NimoteCode 的 Connect / Tailscale 列表中选择这台电脑。托管路径无需公网 IP、端口转发或自建 VPN。",
       "route": "Connect 提供通往电脑 SSH 服务的路径；仍使用你的 SSH 账号登录并核对主机密钥。",
       "setup": "在电脑上安装 Connect、完成账号绑定，再通过 GUI 或 CLI 明确启用公网连接。",
-      "availability": "macOS、Linux 和 Windows 已提供正式 CLI 安装包。受支持的 macOS 和 Linux 可在 App 内安装，Windows 请手动安装。",
-      "guide": "Nimote Connect 安装指南"
+      "availability": "Nimote Connect CLI 安装包在 macOS、Linux 和 Windows 上免费提供；可在 App 内安装 macOS 和 Linux，Windows 请手动安装。",
+      "guide": "Nimote Connect 安装指南",
+      "badge": "Pro",
+      "access": "托管路径：Android 和 iOS 需 Pro。直连 SSH 和个人 Tailscale：免费。"
     },
     "host": {
       "label": "使用 Nimote Connect 的 Host 会话",
@@ -555,7 +557,7 @@
     "badge": "Android・iOS 向けモバイル IDE",
     "title": "デスクを離れても、",
     "accent": "プロジェクトは進められる。",
-    "intro": "NimoteCode はコード編集、SSH ターミナル、AI エージェントをスマートフォンとタブレットに。開発マシンに接続し、コードを変更してテストし、結果を確認できます。対応ビルドでは Nimote Connect により、SSH ポートを自分で公開せずにペアリングした PC に接続できます。",
+    "intro": "NimoteCode はコード編集、SSH ターミナル、AI エージェントをスマートフォンとタブレットに。開発マシンに接続し、コードを変更してテストし、結果を確認できます。Pro では Nimote Connect の管理公開経路を利用できます。直接 SSH と個人用 Tailscale は無料です。",
     "android": "Android 版を入手",
     "ios": "iOS 版を入手",
     "watch": "デモを見る",
@@ -660,7 +662,7 @@
       "結果を開き、自分で確認します。"
     ],
     "capabilityTitle": "プロジェクトに合わせてワークスペースを設定。",
-    "capabilityNote": "ローカルと SSH のワークスペース、編集、2 つのアクティブターミナル、基本 Git、AI Chat、1 日 10 回の内蔵 Agent タスク、リモート内容検索、基本 LSP とデバッグ、基本のローカル Linux、ターミナルベースのタスクは無料です。Pro では無制限の Agent タスク、ターミナル内 AI、高度な Git と GitHub ワークフロー、より多くのターミナル、Host、Docker、高度な言語・デバッグツール、SSH 一括転送、ローカル Linux の開発ツール管理、Sync / Cache を利用できます。購入可否と価格はアプリで確認してください。",
+    "capabilityNote": "ローカルと SSH のワークスペース、編集、2 つのアクティブターミナル、基本 Git、AI Chat、1 日 10 回の内蔵 Agent タスク、リモート内容検索、基本 LSP とデバッグ、基本のローカル Linux、ターミナルベースのタスクは無料です。Pro では無制限の Agent タスク、ターミナル内 AI、高度な Git と GitHub ワークフロー、より多くのターミナル、Host、Nimote Connect の管理公開経路、Docker、高度な言語・デバッグツール、SSH 一括転送、ローカル Linux の開発ツール管理、Sync / Cache を利用できます。購入可否と価格はアプリで確認してください。",
     "allFeatures": "すべての機能を見る",
     "capabilities": [
       [
@@ -702,9 +704,8 @@
     "startNote": "Pro を14日間無料体験。有効な購入やその他の Pro 利用権限がなければ無料版へ。",
     "startLink": "最初のワークスペースを作成",
     "byok": "AI モデルは BYOK（API キー持ち込み）方式です。自分のプロバイダーと API キーを設定してください。モデル利用料はプロバイダーから別途請求され、利用枠は含まれません。",
-    "planLink": "無料機能と Early Access を確認",
+    "planLink": "無料版と Pro を比較",
     "byokLabel": "プロジェクトのコマンド実行には SSH または対応する Android Local Linux 環境が必要です。",
-    "earlyAccessDeadline": "Early Access 終了：2026年11月30日 23:59:59 北京時間（UTC+8）",
     "communityBlogTitle": "ブログ",
     "communityBlogCopy": "モバイル開発、リモート作業、AI の実践ノート。",
     "fullComparisonLink": "詳しい比較を見る（英語）",
@@ -751,7 +752,7 @@
       "エージェントがプロジェクトを読み、計画と実行を支援。ツール出力とコード変更を確認できます。",
       "自分のパソコンでターミナル、タスク、対応 Agent を管理。再接続して出力を確認し、承認に応答して会話を続けられます。"
     ],
-    "heroTasks": "小さな修正 · リモートで確認 · エージェントと作業",
+    "heroTasks": "タスク例：小さな修正 · リモートで確認 · エージェントと作業",
     "modeTitles": [
       "必要な変更に集中。",
       "いつもの開発環境を使う。",
@@ -794,13 +795,15 @@
       ]
     ],
     "connect": {
-      "eyebrow": "Nimote Connect · リモート SSH",
+      "eyebrow": "Nimote Connect · 公開 SSH",
       "title": "ネットワークを越えて開発用 PC へ。",
-      "intro": "Connect のプレビュー版は、対応するスマートフォンからペアリング済みの PC への SSH 経路を提供するためのものです。SSH ポートを公開する必要はありません。NimoteHost セッションは任意です。",
+      "intro": "パソコンに Nimote Connect を導入してアカウントとペアリングし、NimoteCode の Connect / Tailscale 一覧でその PC を選びます。管理経路はパブリック IP、ポート転送、別途 VPN なしで SSH サーバーに到達します。",
       "route": "Connect は PC の SSH サーバーへの経路です。SSH アカウント認証とホスト鍵の確認は引き続き必要です。",
       "setup": "PC に Connect をインストールしてペアリングし、GUI または CLI で公開接続を明示的に有効にします。",
-      "availability": "macOS、Linux、Windows 用の安定版 CLI を配布しています。対応する macOS・Linux はアプリ内で、Windows は手動で導入できます。",
-      "guide": "Nimote Connect の導入ガイド"
+      "availability": "Nimote Connect の CLI パッケージは macOS、Linux、Windows で無料です。macOS と Linux はアプリ内、Windows は手動で導入できます。",
+      "guide": "Nimote Connect の導入ガイド",
+      "badge": "Pro",
+      "access": "管理経路：Android と iOS で Pro が必要。直接 SSH と個人用 Tailscale：無料。"
     },
     "host": {
       "label": "Nimote Connect の Host セッション",
@@ -831,7 +834,7 @@
     "badge": "Android 및 iOS용 모바일 IDE",
     "title": "컴퓨터 앞이 아니어도,",
     "accent": "프로젝트는 계속됩니다.",
-    "intro": "NimoteCode는 코드 편집, SSH 터미널, AI 에이전트를 휴대폰과 태블릿에 담았습니다. 개발 컴퓨터에 연결해 코드를 수정하고 테스트를 실행한 뒤 결과를 확인하세요. 지원되는 빌드에서는 Nimote Connect로 SSH 포트를 직접 공개하지 않고 연결된 컴퓨터에 접속할 수 있습니다.",
+    "intro": "NimoteCode는 코드 편집, SSH 터미널, AI 에이전트를 휴대폰과 태블릿에 담았습니다. 개발 컴퓨터에 연결해 코드를 수정하고 테스트를 실행한 뒤 결과를 확인하세요. Pro에서는 Nimote Connect 관리 공용 경로를 사용할 수 있습니다. 직접 SSH와 개인 Tailscale은 무료입니다.",
     "android": "Android 다운로드",
     "ios": "iOS 다운로드",
     "watch": "데모 보기",
@@ -936,7 +939,7 @@
       "결과를 열고 직접 확인합니다."
     ],
     "capabilityTitle": "프로젝트에 맞게 작업 공간을 구성하세요.",
-    "capabilityNote": "로컬 및 SSH 작업 공간, 편집기, 활성 터미널 2개, 기본 Git, AI Chat, 하루 10회의 내장 Agent 작업, 원격 내용 검색, 기본 LSP와 디버깅, 기본 로컬 Linux, 터미널 기반 작업은 무료입니다. Pro에서는 무제한 Agent 작업, 터미널 내 AI, 고급 Git 및 GitHub 워크플로, 더 많은 터미널, Host, Docker, 고급 언어 및 디버그 도구, SSH 일괄 전송, 로컬 Linux 개발 도구 관리, Sync / Cache를 이용할 수 있습니다. 구매 가능 여부와 가격은 앱에서 확인하세요.",
+    "capabilityNote": "로컬 및 SSH 작업 공간, 편집기, 활성 터미널 2개, 기본 Git, AI Chat, 하루 10회의 내장 Agent 작업, 원격 내용 검색, 기본 LSP와 디버깅, 기본 로컬 Linux, 터미널 기반 작업은 무료입니다. Pro에서는 무제한 Agent 작업, 터미널 내 AI, 고급 Git 및 GitHub 워크플로, 더 많은 터미널, Host, Nimote Connect 관리 공용 경로, Docker, 고급 언어 및 디버그 도구, SSH 일괄 전송, 로컬 Linux 개발 도구 관리, Sync / Cache를 이용할 수 있습니다. 구매 가능 여부와 가격은 앱에서 확인하세요.",
     "allFeatures": "모든 기능 보기",
     "capabilities": [
       [
@@ -978,9 +981,8 @@
     "startNote": "Pro 14일 무료 체험. 종료 시 구독 또는 다른 유효한 Pro 권한이 없으면 무료 버전으로 전환됩니다.",
     "startLink": "첫 작업 공간 만들기",
     "byok": "AI 모델은 BYOK(자신의 API 키 사용) 방식입니다. AI 제공업체와 API 키를 직접 설정하며, 모델 사용료는 해당 제공업체가 별도로 청구합니다. 모델 크레딧은 포함되지 않습니다.",
-    "planLink": "무료 기능 및 Early Access 확인",
+    "planLink": "무료 및 Pro 비교",
     "byokLabel": "프로젝트 명령 실행에는 SSH 또는 지원되는 Android Local Linux 환경이 필요합니다.",
-    "earlyAccessDeadline": "Early Access 종료: 2026년 11월 30일 23:59:59 베이징 시간 (UTC+8)",
     "communityBlogTitle": "블로그",
     "communityBlogCopy": "모바일 개발, 원격 작업, AI 활용에 관한 실용적인 글.",
     "fullComparisonLink": "전체 비교 보기 (영어)",
@@ -1027,7 +1029,7 @@
       "에이전트가 프로젝트를 읽고 계획과 실행을 돕습니다. 도구 출력과 코드 변경을 확인하세요.",
       "내 컴퓨터에서 터미널, 작업과 호환 Agent를 관리합니다. 다시 연결해 출력을 확인하고 승인을 처리하며 세션을 이어가세요."
     ],
-    "heroTasks": "작은 수정 · 원격 확인 · 에이전트와 협업",
+    "heroTasks": "예시 작업: 작은 수정 · 원격 확인 · 에이전트와 협업",
     "modeTitles": [
       "필요한 수정을 완료하세요.",
       "익숙한 개발 환경을 사용하세요.",
@@ -1070,13 +1072,15 @@
       ]
     ],
     "connect": {
-      "eyebrow": "Nimote Connect · 원격 SSH",
+      "eyebrow": "Nimote Connect · 공용 SSH",
       "title": "네트워크가 달라도 내 개발 컴퓨터에 연결하세요.",
-      "intro": "Connect 프리뷰는 SSH 포트를 직접 공개하지 않고 호환되는 휴대폰에서 페어링된 컴퓨터로 연결하는 SSH 경로를 제공하도록 설계되었습니다. NimoteHost 세션는 선택 사항입니다.",
+      "intro": "컴퓨터에 Nimote Connect를 설치하고 계정과 페어링한 뒤 NimoteCode의 Connect / Tailscale 목록에서 해당 컴퓨터를 선택하세요. 관리 경로는 공인 IP, 포트 포워딩 또는 별도 VPN 없이 SSH 서버에 연결합니다.",
       "route": "Connect는 컴퓨터의 SSH 서버로 가는 경로를 제공합니다. SSH 계정 인증과 호스트 키 확인은 그대로 필요합니다.",
       "setup": "컴퓨터에 Connect를 설치하고 계정에 연결한 뒤 GUI 또는 CLI에서 공용 접속을 명시적으로 켭니다.",
-      "availability": "macOS, Linux, Windows용 안정판 CLI 패키지가 제공됩니다. 지원되는 macOS와 Linux는 앱에서, Windows는 수동으로 설치하세요.",
-      "guide": "Nimote Connect 설치 가이드"
+      "availability": "Nimote Connect CLI 패키지는 macOS, Linux, Windows에서 무료입니다. macOS와 Linux는 앱에서, Windows는 수동으로 설치하세요.",
+      "guide": "Nimote Connect 설치 가이드",
+      "badge": "Pro",
+      "access": "관리 경로: Android 및 iOS에서 Pro 필요. 직접 SSH 및 개인 Tailscale: 무료."
     },
     "host": {
       "label": "Nimote Connect의 Host 세션",
@@ -1107,7 +1111,7 @@
     "badge": "Un IDE móvil para Android e iOS",
     "title": "Lejos de tu escritorio.",
     "accent": "Dentro de tu proyecto.",
-    "intro": "NimoteCode reúne edición de código, terminales SSH y agentes de IA en tu móvil y tablet. Conecta con tu equipo, modifica código, ejecuta pruebas y revisa el resultado. En versiones compatibles, Nimote Connect permite SSH público a equipos vinculados sin abrir tú mismo un puerto SSH público.",
+    "intro": "NimoteCode reúne edición de código, terminales SSH y agentes de IA en tu móvil y tablet. Conecta con tu equipo, modifica código, ejecuta pruebas y revisa el resultado. Pro añade una ruta pública gestionada con Nimote Connect; SSH directo y Tailscale personal siguen siendo gratuitos.",
     "android": "Para Android",
     "ios": "Para iOS",
     "watch": "Ver la demo",
@@ -1212,7 +1216,7 @@
       "Abre el resultado y revísalo."
     ],
     "capabilityTitle": "Configura el espacio de trabajo para tu proyecto.",
-    "capabilityNote": "Los espacios locales y SSH, el editor, dos terminales activos, Git básico, AI Chat, 10 tareas del Agent integrado al día, la búsqueda de contenido remoto, LSP y depuración básicos, Linux local básico, y las tareas de terminal son gratuitos. Pro desbloquea tareas del Agent ilimitadas, IA integrada en el terminal, flujos avanzados de Git y GitHub, más terminales, Host, Docker, herramientas avanzadas de lenguaje y depuración, transferencias SSH por lotes, gestión de herramientas de Linux local y Sync / Cache. Consulta disponibilidad de compra y precios en la app.",
+    "capabilityNote": "Los espacios locales y SSH, el editor, dos terminales activos, Git básico, AI Chat, 10 tareas del Agent integrado al día, la búsqueda de contenido remoto, LSP y depuración básicos, Linux local básico, y las tareas de terminal son gratuitos. Pro desbloquea tareas del Agent ilimitadas, IA integrada en el terminal, flujos avanzados de Git y GitHub, más terminales, Host, la ruta pública gestionada de Nimote Connect, Docker, herramientas avanzadas de lenguaje y depuración, transferencias SSH por lotes, gestión de herramientas de Linux local y Sync / Cache. Consulta disponibilidad de compra y precios en la app.",
     "allFeatures": "Explorar todas las funciones",
     "capabilities": [
       [
@@ -1254,9 +1258,8 @@
     "startNote": "Prueba Pro gratis 14 días. Al finalizar, vuelves a Gratis si no tienes una suscripción u otro acceso Pro vigente.",
     "startLink": "Crea tu primer espacio de trabajo",
     "byok": "Los modelos de IA usan BYOK (tu propia clave API). Configura tu proveedor y tu clave; el proveedor cobra el uso del modelo por separado. No se incluyen créditos de IA.",
-    "planLink": "Ver funciones gratuitas y Early Access",
+    "planLink": "Comparar Gratis y Pro",
     "byokLabel": "Los comandos del proyecto requieren SSH o un entorno Android Local Linux compatible.",
-    "earlyAccessDeadline": "Early Access termina el 30 de noviembre de 2026 a las 23:59:59, hora de Pekín (UTC+8)",
     "communityBlogTitle": "Blog",
     "communityBlogCopy": "Notas sobre desarrollo móvil, trabajo remoto e IA.",
     "fullComparisonLink": "Ver la comparación completa (en inglés)",
@@ -1303,7 +1306,7 @@
       "Deja que el agente lea el proyecto, proponga un plan y ayude a ejecutarlo. Revisa las salidas y los cambios.",
       "Gestiona terminales, tareas y Agents compatibles en tu ordenador. Reconecta para revisar salidas, responder aprobaciones y continuar la sesión."
     ],
-    "heroTasks": "Pequeños cambios · Revisiones remotas · Trabajo con agentes",
+    "heroTasks": "Tareas de ejemplo: Pequeños cambios · Revisiones remotas · Trabajo con agentes",
     "modeTitles": [
       "Haz el cambio.",
       "Usa tu propio entorno.",
@@ -1346,13 +1349,15 @@
       ]
     ],
     "connect": {
-      "eyebrow": "Nimote Connect · SSH remoto",
+      "eyebrow": "Nimote Connect · SSH público",
       "title": "Tu ordenador de desarrollo, desde otra red.",
-      "intro": "La versión preliminar de Connect ofrece una ruta SSH desde un móvil compatible a un ordenador vinculado sin publicar su puerto SSH. El modo Host es opcional.",
+      "intro": "Instala Nimote Connect en el ordenador, vincúlalo a tu cuenta y selecciona el equipo vinculado en la lista Connect / Tailscale de NimoteCode. La ruta no necesita IP pública, reenvío de puertos ni una VPN aparte.",
       "route": "Connect proporciona una ruta al servidor SSH de tu ordenador. Siguen siendo necesarios tu cuenta SSH y la verificación de la clave del equipo.",
       "setup": "Instala Connect en el ordenador, vincúlalo a tu cuenta y activa expresamente el acceso público desde la GUI o la CLI.",
-      "availability": "Hay paquetes CLI estables para macOS, Linux y Windows. Usa el asistente en macOS o Linux compatibles e instala manualmente en Windows.",
-      "guide": "Guía de instalación de Nimote Connect"
+      "availability": "Los paquetes CLI de Nimote Connect son gratuitos para macOS, Linux y Windows. Instala desde la app en macOS y Linux, o manualmente en Windows.",
+      "guide": "Guía de instalación de Nimote Connect",
+      "badge": "Pro",
+      "access": "Ruta gestionada: Pro en Android e iOS. SSH directo y Tailscale personal: gratis."
     },
     "host": {
       "label": "Sesiones Host con Nimote Connect",

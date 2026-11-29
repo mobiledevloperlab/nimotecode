@@ -10,7 +10,7 @@ description: プロジェクトをスマートフォンで開き、開発用コ�
 <details>
 <summary>2.5.0 の新機能</summary>
 
-NimoteCode 2.5.0 では、[個人用 Tailscale でペアリング済みの PC に接続](/ja/docs/ssh#paired-computers)、[tmux で SSH ターミナルを再開](/ja/docs/terminal#persistent-ssh-terminal)、[SSH で NimoteHost をセットアップ](/ja/docs/host/getting-started#install-over-ssh)できます。
+NimoteCode 2.5.0 では、[個人用 Tailscale でペアリング済みの PC に接続](/ja/docs/ssh#paired-computers)するか [Pro の Nimote Connect 経路](/ja/docs/connect)を利用でき、[tmux で SSH ターミナルを再開](/ja/docs/terminal#persistent-ssh-terminal)、[SSH で NimoteHost をセットアップ](/ja/docs/host/getting-started#install-over-ssh)もできます。
 
 [2.5.0 の新機能](/ja/releases/2.5.0)
 
@@ -46,9 +46,9 @@ NimoteCode 2.5.0 では、[個人用 Tailscale でペアリング済みの PC �
 <details>
 <summary>機能の利用権限</summary>
 
-利用できる機能はアプリで確認できます。Free には基本 Git、最大 2 つのアクティブターミナル、1 日 10 回の内蔵 Agent タスク、リモート内容検索、基本 LSP とデバッグ、基本のローカル Linux が含まれます。Pro では高度な Git と GitHub のワークフロー、無制限の Agent タスク、ターミナル内 AI、3 つ以上のターミナル、Host、Docker、高度な言語・デバッグ操作、SSH 一括転送、ローカル Linux の開発ツール管理を利用できます。
+利用できる機能はアプリで確認できます。Free には基本 Git、最大 2 つのアクティブターミナル、1 日 10 回の内蔵 Agent タスク、リモート内容検索、基本 LSP とデバッグ、基本のローカル Linux が含まれます。Pro では高度な Git と GitHub のワークフロー、無制限の Agent タスク、ターミナル内 AI、3 つ以上のターミナル、Host、Nimote Connect の管理公開経路、Docker、高度な言語・デバッグ操作、SSH 一括転送、ローカル Linux の開発ツール管理を利用できます。
 
-利用権限と復元は[アカウントとサブスクリプション](/ja/docs/account-subscription)、現在の条件は [Early Access](/ja/pro) を参照してください。
+利用権限と復元は[アカウントとサブスクリプション](/ja/docs/account-subscription)、[無料版と Pro](/ja/pro)の比較も参照してください。
 
 </details>
 

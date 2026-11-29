@@ -7,7 +7,15 @@ description: "Nimote Connect 패키지 선택, GUI와 CLI 설치, 원격 접속 
 
 Nimote Connect는 컴퓨터의 SSH 서버로 이어지는 관리형 네트워크 경로를 제공합니다. NimoteCode의 **Connect / Tailscale** 목록에서 이 관리형 경로로 페어링된 컴퓨터를 선택할 때 설치합니다. 이미 접속 가능한 SSH 주소(개인 Tailscale IP 또는 MagicDNS 이름 포함)가 있다면 Connect 없이 직접 SSH를 사용할 수 있습니다. NimoteHost는 독립적으로 실행되며 인증된 SSH 연결을 통해 고급 기능을 제공합니다.
 
-Android와 iOS에서 관리형 Connect 경로로 페어링된 컴퓨터를 선택하려면 Pro가 필요합니다. 직접 SSH와 개인 Tailscale에는 Connect나 Pro가 필요하지 않습니다.
+Android와 iOS에서 관리형 Connect 경로로 페어링된 컴퓨터를 선택하려면 Pro가 필요합니다. 데스크톱 패키지 설치는 무료입니다. 직접 SSH와 개인 Tailscale에는 Connect나 Pro가 필요하지 않습니다.
+
+| 필요한 작업 | 방법 | Pro |
+| --- | --- | --- |
+| 이미 접근 가능한 컴퓨터에 휴대폰에서 SSH | 직접 SSH | 무료 |
+| 내 tailnet으로 네트워크를 넘어 컴퓨터에 연결 | 개인 Tailscale | 무료 |
+| 공인 IP, 포트 포워딩 또는 별도 VPN 없이 페어링된 컴퓨터에 연결 | Nimote Connect 관리 경로 | Android 및 iOS에서 Pro |
+| 연결을 끊은 뒤에도 터미널, 작업 및 Agent 세션 계속 실행 | NimoteHost | Pro |
+
 
 NimoteCode의 연결된 기기 목록에서 공용 네트워크로 접속하려면 컴퓨터에 Nimote Connect를 설치하고 계정에 연결한 뒤 원격 접속을 활성화해야 합니다. 이미 접속 가능한 SSH 주소나 개인 Tailscale 주소를 통한 직접 SSH에는 필요하지 않습니다.
 

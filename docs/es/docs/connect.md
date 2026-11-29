@@ -7,7 +7,15 @@ description: "Paquetes compatibles, instalación de GUI y CLI, acceso remoto y a
 
 Nimote Connect proporciona una ruta de red gestionada al servidor SSH del ordenador. Instálalo cuando quieras seleccionar ese equipo vinculado mediante la ruta gestionada en la lista **Connect / Tailscale** de NimoteCode. Si ya tienes una dirección SSH accesible, incluida tu propia IP de Tailscale o nombre MagicDNS, puedes usar SSH directamente sin Connect. NimoteHost funciona por separado y ofrece funciones avanzadas a través de SSH autenticado.
 
-Seleccionar un equipo vinculado mediante la ruta gestionada de Connect requiere Pro en Android e iOS. El SSH directo y Tailscale personal no requieren Connect ni Pro.
+Seleccionar un equipo vinculado mediante la ruta gestionada de Connect requiere Pro en Android e iOS. La instalación del paquete de escritorio es gratuita. El SSH directo y Tailscale personal no requieren Connect ni Pro.
+
+| Necesito… | Usa | ¿Pro? |
+| --- | --- | --- |
+| SSH desde el móvil a un ordenador ya accesible | SSH directo | Gratis |
+| Llegar al ordenador a través de mi propia tailnet | Tailscale personal | Gratis |
+| Llegar a un equipo vinculado sin IP pública, reenvío de puertos ni una VPN aparte | Ruta gestionada de Nimote Connect | Pro en Android e iOS |
+| Mantener terminales, tareas y sesiones de Agent tras desconectarme | NimoteHost | Pro |
+
 
 Para usar la conexión pública desde la lista de dispositivos vinculados de NimoteCode, instala Nimote Connect en el ordenador, vincúlalo a tu cuenta y activa el acceso remoto. Una dirección SSH pública que ya controlas, incluida una dirección Tailscale propia, puede usarse con SSH directo sin Connect.
 

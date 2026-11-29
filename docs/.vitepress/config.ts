@@ -114,7 +114,7 @@ const localizedSeo = {
 function localizedSeoValue(path: string, value: string, kind: 'title' | 'description'): string {
   const locale = pageLocaleKey(path)
   // Fully localized landing pages must keep their own titles and descriptions.
-  if (/^(?:ja|ko|es)\/(?:index|android-ide|android-ssh-client|iphone-ssh-client|ipad-coding|termius-alternative|blink-shell-alternative|claude-code-from-phone|codex-from-phone|mobile-ai-coding|mobile-ide|ssh-ide|remote-coding|code-from-phone|docs\/windows-ssh-sftp)\.md$/.test(path)) return value
+  if (/^(?:ja|ko|es)\/(?:index|android-ide|android-ssh-client|iphone-ssh-client|ipad-coding|termius-alternative|blink-shell-alternative|claude-code-from-phone|codex-from-phone|mobile-ai-coding|mobile-ide|ssh-ide|remote-coding|code-from-phone|docs\/windows-ssh-sftp|download)\.md$/.test(path)) return value
   const translation = localizedSeo[locale as keyof typeof localizedSeo]
   if (!translation || !value) return value
 
@@ -454,7 +454,7 @@ function faqSchema(context: TransformContext): object | null {
 // Load the primary UI font asynchronously so it never blocks first paint.
 // The fallback stack in tokens.css renders immediately, and the web font
 // swaps in once the stylesheet finishes loading.
-const FONT_LATIN = 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap'
+const FONT_LATIN = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap'
 const FONT_ZH = 'https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap'
 const FONT_JA = 'https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap'
 const FONT_KO = 'https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap'

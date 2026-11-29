@@ -7,7 +7,7 @@ description: Explore NimoteCode documentation for its four modes, SSH and Androi
 
 Start with [Quick start](/docs/quick-start) to open a workspace, edit a file, and run a command. Then choose the guide for the work you want to do.
 
-In NimoteCode 2.5.0, you can [connect to a paired computer through personal Tailscale](/docs/ssh#paired-computers), [resume an SSH terminal with tmux](/docs/terminal#persistent-ssh-terminal), or [set up Nimote Connect over SSH](/docs/host/getting-started#install-over-ssh).
+In NimoteCode 2.5.0, you can [connect to a paired computer through personal Tailscale](/docs/ssh#paired-computers) or a [Pro Nimote Connect route](/docs/connect), [resume an SSH terminal with tmux](/docs/terminal#persistent-ssh-terminal), or [set up Nimote Connect over SSH](/docs/host/getting-started#install-over-ssh).
 
 ## Choose where your work runs
 
@@ -60,7 +60,7 @@ The four app modes choose the interface; the workspace chooses where files and c
 
 ### Machines
 
-Open **Machines → Add Machine** and choose SSH, Nimote Connect, Local Network, or Tailscale. Select the machine to open its workspace in IDE, Terminal, or AI. Add NimoteHost for persistent sessions, remote tasks, and approvals. NimoteHost features require compatible tools and Pro access.
+Open **Machines → Add Machine** and choose SSH, Nimote Connect, Local Network, or Tailscale. Select the machine to open its workspace in IDE, Terminal, or AI. Add NimoteHost for persistent sessions, remote tasks, and approvals. NimoteHost features require compatible tools and Pro access. Selecting a paired computer through the Nimote Connect managed route requires Pro on Android and iOS; direct SSH and personal Tailscale do not.
 
 [Machines](/docs/host) · [Install Nimote Connect](/docs/host/getting-started) · [Get help](/docs/host/troubleshooting)
 

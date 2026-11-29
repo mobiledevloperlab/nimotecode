@@ -7,7 +7,7 @@ description: 了解 NimoteCode 的四种模式、SSH 和 Android 本地 Linux，
 
 首次使用先按[快速开始](/zh/docs/quick-start)完成打开工作区、编辑文件和运行命令，再按当前任务选择指南。
 
-在 NimoteCode 2.5.0 中，可[通过个人 Tailscale 连接已配对电脑](/zh/docs/ssh#paired-computers)、[用 tmux 恢复 SSH 终端](/zh/docs/terminal#persistent-ssh-terminal)，也可[通过 SSH 安装 Nimote Connect](/zh/docs/host/getting-started#install-over-ssh)。
+在 NimoteCode 2.5.0 中，可[通过个人 Tailscale 连接已配对电脑](/zh/docs/ssh#paired-computers)或使用 [Pro 的 Nimote Connect 路径](/zh/docs/connect)、[用 tmux 恢复 SSH 终端](/zh/docs/terminal#persistent-ssh-terminal)，也可[通过 SSH 安装 Nimote Connect](/zh/docs/host/getting-started#install-over-ssh)。
 
 ## 先确定文件和命令在哪里运行
 
@@ -60,7 +60,7 @@ description: 了解 NimoteCode 的四种模式、SSH 和 Android 本地 Linux，
 
 ### 开发主机
 
-在**开发主机 → 添加开发主机**选择 SSH、Nimote Connect、局域网或 Tailscale。选择机器后可在 IDE、终端或 AI 中打开它的工作区。需要持久化会话、远程任务或审批时，可设置 NimoteHost。高级功能需要兼容工具和 Pro 权益。
+在**开发主机 → 添加开发主机**选择 SSH、Nimote Connect、局域网或 Tailscale。选择机器后可在 IDE、终端或 AI 中打开它的工作区。需要持久化会话、远程任务或审批时，可设置 NimoteHost。高级功能需要兼容工具和 Pro 权益。在 Android 和 iOS 上通过 Nimote Connect 托管路径选择已绑定电脑需要 Pro；直连 SSH 和个人 Tailscale 不需要。
 
 [开发主机](/zh/docs/host) · [安装 Nimote Connect](/zh/docs/host/getting-started) · [故障排查](/zh/docs/host/troubleshooting)
 

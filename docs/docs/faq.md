@@ -17,6 +17,10 @@ No. NimoteCode can open a local project, use Android Local Linux, or connect to 
 
 Edit files, connect to SSH workspaces, use up to two terminals at once, including terminal search, access basic LSP completion, diagnostics, navigation and debugging, use standalone AI chat with your own model service, review and write basic Git including fetch, push, pull, branches, staging and commits, and view Git diffs and history for free. Basic LSP requires a configured language server. Basic Android Local Linux is free on supported devices. Free includes 10 built-in Agent tasks per day and remote content search; the Agent allowance resets at 00:00 UTC. [Free and Pro](/pro).
 
+## Can I connect to a paired computer without Pro?
+
+Direct SSH and personal Tailscale are free. Selecting a paired computer through Nimote Connect's managed public route requires Pro on Android and iOS, plus a paired computer with remote access enabled. See [Nimote Connect](/docs/connect).
+
 ## Which AI providers can I configure?
 
 The app provides provider templates and supports compatible custom endpoints. Provider availability, model access and cost are determined by your own provider account and settings. See [Configuration](/docs/configuration).

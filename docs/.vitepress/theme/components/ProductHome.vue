@@ -58,7 +58,6 @@ const formatReviewDate = (date: string) => new Intl.DateTimeFormat(locale.value,
             </div>
             <div class="product-hero-meta"><p class="product-start-note">{{ copy.startNote }}</p><p class="product-hero-tasks">{{ copy.heroTasks }}</p></div>
             <a class="product-text-link product-hero-connect" :href="local('/docs/connect')">{{ copy.connect.guide }} <span aria-hidden="true">→</span></a>
-            <p class="product-deadline"><a :href="local('/pro')">{{ copy.earlyAccessDeadline }} →</a></p>
           </div>
         </div>
         <figure class="product-showcase" :aria-label="copy.illustration">
@@ -71,9 +70,10 @@ const formatReviewDate = (date: string) => new Intl.DateTimeFormat(locale.value,
     <section class="product-container product-section" aria-labelledby="workflow-title">
       <WorkspaceModes />
       <section class="product-connect" aria-labelledby="connect-title">
-        <div class="product-section-heading"><div><p class="product-eyebrow">{{ copy.connect.eyebrow }}</p><h2 id="connect-title">{{ copy.connect.title }}</h2></div></div>
+        <div class="product-section-heading"><div><p class="product-eyebrow">{{ copy.connect.eyebrow }} <span class="product-connect-badge">{{ copy.connect.badge }}</span></p><h2 id="connect-title">{{ copy.connect.title }}</h2></div></div>
         <p class="product-connect-intro">{{ copy.connect.intro }}</p>
         <div class="product-connect-details"><p>{{ copy.connect.route }}</p><p>{{ copy.connect.setup }}</p></div>
+        <p class="product-connect-access">{{ copy.connect.access }}</p>
         <a class="product-text-link" :href="local('/docs/connect')">{{ copy.connect.guide }} <span aria-hidden="true">→</span></a>
         <p class="product-connect-availability">{{ copy.connect.availability }}</p>
       </section>
@@ -117,8 +117,7 @@ const formatReviewDate = (date: string) => new Intl.DateTimeFormat(locale.value,
         <div class="product-capability-grid"><a v-for="(capability, index) in copy.capabilities" :key="capability[0]" :href="local(`/docs/${capabilityLinks[index]}`)"><MockIcon :name="['branch', 'code', 'search', 'globe', 'terminal', 'plus', 'terminal'][index]" /><div><h3>{{ capability[0] }}</h3><p>{{ capability[1] }}</p></div></a></div>
         <div class="product-access"><div class="product-access-conditions"><p class="product-capability-note">{{ copy.capabilityNote }}</p>
         <p class="product-byok-note">{{ copy.byok }}</p>
-        </div><div class="product-access-actions"><div class="product-access-links"><a class="product-text-link" :href="local('/pro')">{{ copy.planLink }}<span aria-hidden="true">→</span></a><a class="product-release" :href="local(`/releases/${latestRelease.version}`)"><span>v{{ latestRelease.version }}</span>{{ copy.release }} →</a></div>
-        <p class="product-deadline"><a :href="local('/pro')">{{ copy.earlyAccessDeadline }} →</a></p></div></div>
+        </div><div class="product-access-actions"><div class="product-access-links"><a class="product-text-link" :href="local('/pro')">{{ copy.planLink }}<span aria-hidden="true">→</span></a><a class="product-release" :href="local(`/releases/${latestRelease.version}`)"><span>v{{ latestRelease.version }}</span>{{ copy.release }} →</a></div></div></div>
       </div>
       </details>
     </section>

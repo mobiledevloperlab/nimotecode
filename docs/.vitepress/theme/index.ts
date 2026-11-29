@@ -8,7 +8,6 @@ import ProductHome from './components/ProductHome.vue'
 import ProductFeatures from './components/ProductFeatures.vue'
 import ResourceHub from './components/ResourceHub.vue'
 import WorkspaceModes from './components/WorkspaceModes.vue'
-import HostDownload from './components/HostDownload.vue'
 import ConnectDownload from './components/ConnectDownload.vue'
 import ImagePlaceholder from './components/ImagePlaceholder.vue'
 import DocScreenshot from './components/DocScreenshot.vue'
@@ -44,7 +43,6 @@ const theme: Theme = {
     app.component('ProductFeatures', ProductFeatures)
     app.component('ResourceHub', ResourceHub)
     app.component('WorkspaceModes', WorkspaceModes)
-    app.component('HostDownload', HostDownload)
     app.component('ConnectDownload', ConnectDownload)
     app.component('ImagePlaceholder', ImagePlaceholder)
     app.component('DocScreenshot', DocScreenshot)

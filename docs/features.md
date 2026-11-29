@@ -10,7 +10,7 @@ description: Open your project on mobile, connect to your development machine, t
 <details>
 <summary>New in 2.5.0</summary>
 
-NimoteCode 2.5.0 lets you [connect to a paired computer through personal Tailscale](/docs/ssh#paired-computers), [resume an SSH terminal with tmux](/docs/terminal#persistent-ssh-terminal), or [set up Nimote Connect over SSH](/docs/host/getting-started#install-over-ssh).
+NimoteCode 2.5.0 lets you [connect to a paired computer through personal Tailscale](/docs/ssh#paired-computers) or a [Pro Nimote Connect route](/docs/connect), [resume an SSH terminal with tmux](/docs/terminal#persistent-ssh-terminal), or [set up Nimote Connect over SSH](/docs/host/getting-started#install-over-ssh).
 
 [New in 2.5.0](/releases/2.5.0)
 
@@ -46,7 +46,7 @@ NimoteCode 2.5.0 lets you [connect to a paired computer through personal Tailsca
 <details>
 <summary>Feature access</summary>
 
-The app shows feature access for the current account and platform. Free includes basic Git, up to two active terminals, 10 built-in Agent tasks per day, remote content search, basic LSP and debugging, and basic Local Linux. Pro adds advanced Git and GitHub workflows, unlimited Agent tasks, terminal inline AI, more than two terminals, Host, Docker, advanced language and debugger actions, batch SSH transfers, and Local Linux development tool management.
+The app shows feature access for the current account and platform. Free includes basic Git, up to two active terminals, 10 built-in Agent tasks per day, remote content search, basic LSP and debugging, and basic Local Linux. Pro adds advanced Git and GitHub workflows, unlimited Agent tasks, terminal inline AI, more than two terminals, Host, Nimote Connect managed public routing on Android and iOS, Docker, advanced language and debugger actions, batch SSH transfers, and Local Linux development tool management.
 
 See [account and subscription](/docs/account-subscription) for access and restoration, or [Free and Pro](/pro) for the plan comparison.
 

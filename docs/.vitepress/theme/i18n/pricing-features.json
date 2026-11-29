@@ -1,7 +1,7 @@
 {
   "en": {
     "features": {
-      "freeTitle": "Included for free",
+      "freeTitle": "Free",
       "freeDescription": "Use local and SSH workspaces, edit files, and open up to two active terminals with search. Free includes Git basics including fetch, push, pull, and creating or switching branches, GitHub cloning, remote content search, basic LSP and debugging, single-file transfers and single-folder downloads over SSH, and individual tasks. Use your own model provider for AI chat and the daily allowance of built-in Agent tasks. Supported Android devices also include Local Linux. The built-in Agent allowance resets at 00:00 UTC. LSP needs a configured language server. AI chat and built-in Agent tasks use your model provider. The app shows your remaining allowance.",
       "presentation": {
         "limits": [
@@ -17,12 +17,13 @@
           "SSH single-file transfers and single-folder downloads",
           "Remote project content search",
           "Local Linux on supported Android",
-          "Run individual tasks"
+          "Run individual tasks",
+          "Direct SSH and personal Tailscale"
         ],
         "terms": "Free plan details",
         "finePrint": "The built-in Agent allowance resets at 00:00 UTC. LSP needs a configured language server. AI chat and built-in Agent tasks use your model provider. The app shows your remaining allowance.",
         "proHighlights": [
-          "Resume managed terminals, tasks, and compatible Agent sessions with the Host service bundled with Nimote Connect.",
+          "Connect to a paired computer through Nimote Connect's managed public route, and keep managed terminals, tasks, and Agent sessions running with the bundled Host service. Pro required.",
           "Run built-in Agent tasks beyond the Free daily allowance, connect external ACP agents, and use AI in the terminal. Bring your own model provider.",
           "Rename or delete Git branches, manage stashes, use Git AI, and collaborate on GitHub issues and pull requests.",
           "Use more than two active terminals, resume tmux sessions over SSH, and manage Docker and Dev Containers."
@@ -34,8 +35,8 @@
       "groups": [
         {
           "id": "host",
-          "name": "NimoteHost sessions",
-          "description": "Use the NimoteHost service included with Nimote Connect to run managed terminals, tasks, and compatible Agent sessions over SSH. Keep the computer and service running so you can reconnect and continue working."
+          "name": "Nimote Connect & Host",
+          "description": "Connect through Nimote Connect's managed public route, then keep managed terminals, tasks, and compatible Agent sessions running with the bundled NimoteHost service. The managed route and Host sessions require Pro."
         },
         {
           "id": "agent",
@@ -80,7 +81,7 @@
       "trustLine": "No ads. No model credits. Store terms and regional availability apply.",
       "trial": {
         "title": "Try Pro free for 14 days",
-        "body": "Claim your trial in the app. After 14 days, you return to Free unless you have a paid subscription or other valid Pro access, such as Early Access. Trial eligibility is shown in the app.",
+        "body": "Claim your trial in the app. After 14 days, you return to Free unless you have a paid subscription or other valid Pro access. Trial eligibility is shown in the app.",
         "cta": "Try Pro for 14 days",
         "link": "/download"
       },
@@ -97,7 +98,7 @@
           "name": "Pro",
           "price": "See store pricing",
           "period": "Varies by region",
-          "summary": "Eligible users can claim a 14-day Pro trial in the app.",
+          "summary": "Claim a 14-day Pro trial in the app.",
           "cta": "Download NimoteCode",
           "link": "/download",
           "highlight": true
@@ -107,7 +108,7 @@
   },
   "zh": {
     "features": {
-      "freeTitle": "免费基础功能",
+      "freeTitle": "免费版",
       "freeDescription": "在本地或 SSH 工作区编辑文件，使用最多两个活动终端及终端搜索。免费版包含基础 Git（包括获取、推送、拉取及新建或切换分支）、GitHub 克隆、远程内容搜索、基础 LSP 和调试、SSH 单文件传输及单目录下载，以及独立任务。AI 聊天和有每日额度的内置 Agent 任务使用你自备的模型服务。 受支持的 Android 设备还可使用 Local Linux。 内置 Agent 日额度在 UTC 00:00 重置。LSP 需要配置语言服务器。AI 聊天和内置 Agent 使用你自备的模型服务，剩余额度以 App 内显示为准。",
       "presentation": {
         "limits": [
@@ -123,12 +124,13 @@
           "SSH 单文件传输和单目录下载",
           "远程项目内容搜索",
           "受支持 Android 设备的 Local Linux",
-          "运行独立任务"
+          "运行独立任务",
+          "直连 SSH 与个人 Tailscale"
         ],
         "terms": "免费版使用条件",
         "finePrint": "内置 Agent 日额度在 UTC 00:00 重置。LSP 需要配置语言服务器。AI 聊天和内置 Agent 使用你自备的模型服务，剩余额度以 App 内显示为准。",
         "proHighlights": [
-          "使用 Nimote Connect 随附的 Host 服务，重连后接续托管终端、任务和兼容的 Agent 会话。",
+          "通过 Nimote Connect 托管公网路径连接已绑定电脑，并用随附 Host 服务持续运行托管终端、任务和 Agent 会话。需要 Pro。",
           "运行内置 Agent 任务不受免费日额度限制，可连接外部 ACP Agent，并在终端中使用 AI。需自备模型服务。",
           "重命名或删除 Git 分支、管理 Stash、使用 Git AI，并在 GitHub 上协作处理 Issue 和 Pull Request。",
           "同时使用两个以上的终端，通过 SSH 恢复 tmux 会话，并管理 Docker 和 Dev Containers。"
@@ -140,8 +142,8 @@
       "groups": [
         {
           "id": "host",
-          "name": "NimoteHost 会话",
-          "description": "通过 SSH 使用 Nimote Connect 随附的 NimoteHost 服务，运行托管终端、任务和兼容的 Agent 会话。电脑和服务持续运行时，可重新连接接续工作。"
+          "name": "Nimote Connect 与 Host",
+          "description": "通过 Nimote Connect 托管公网路径连接已绑定电脑，并用随附 Host 服务持续运行托管终端、任务和 Agent 会话。托管路径和 App 内 Host 会话需要 Pro。"
         },
         {
           "id": "agent",
@@ -186,7 +188,7 @@
       "trustLine": "无广告、无模型额度；以商店条款和地区可用性为准。",
       "trial": {
         "title": "免费试用 Pro 14 天",
-        "body": "在应用内领取 14 天免费试用。到期后，如无付费订阅或 Early Access 等其他有效 Pro 权益，将自动回退到免费版，免费功能可继续使用。试用资格以应用内显示为准。",
+        "body": "在应用内领取 14 天免费试用。到期后，如无付费订阅或其他有效 Pro 权益，将自动回退到免费版，免费功能可继续使用。试用资格以应用内显示为准。",
         "cta": "试用 Pro 14 天",
         "link": "/zh/download"
       },
@@ -203,7 +205,7 @@
           "name": "Pro",
           "price": "查看商店价格",
           "period": "依地区与账号显示",
-          "summary": "符合资格的用户可在 App 内领取 14 天 Pro 试用。",
+          "summary": "可在 App 内领取 14 天 Pro 试用。",
           "cta": "下载 NimoteCode",
           "link": "/zh/download",
           "highlight": true
@@ -213,7 +215,7 @@
   },
   "ja": {
     "features": {
-      "freeTitle": "無料の基本機能",
+      "freeTitle": "無料版",
       "freeDescription": "ローカルまたは SSH のワークスペースでファイルを編集し、検索付きのアクティブなターミナルを最大 2 つ使えます。フェッチ、プッシュ、プル、ブランチの作成・切り替えを含む基本的な Git、GitHub のクローン、リモートの内容検索、基本的な LSP とデバッグ、SSH での単一ファイル転送と単一フォルダのダウンロード、個別タスクが Free に含まれます。AI チャットと日次枠内の内蔵 Agent タスクには、ご自身のモデル提供元を使います。 対応する Android 端末ではローカル Linux も利用できます。 内蔵 Agent の日次枠は UTC 00:00 にリセットされます。LSP には設定済みの言語サーバーが必要です。AI チャットと内蔵 Agent はご自身のモデル提供元を使います。残り回数はアプリで確認できます。",
       "presentation": {
         "limits": [
@@ -229,12 +231,13 @@
           "SSH での単一ファイル転送と単一フォルダのダウンロード",
           "リモートプロジェクトの内容検索",
           "対応 Android 端末のローカル Linux",
-          "個別タスクの実行"
+          "個別タスクの実行",
+          "直接 SSH と個人用 Tailscale"
         ],
         "terms": "無料プランの利用条件",
         "finePrint": "内蔵 Agent の日次枠は UTC 00:00 にリセットされます。LSP には設定済みの言語サーバーが必要です。AI チャットと内蔵 Agent はご自身のモデル提供元を使います。残り回数はアプリで確認できます。",
         "proHighlights": [
-          "Nimote Connect に含まれる Host で、ターミナル、タスク、対応する Agent セッションを再接続して続けられます。",
+          "Nimote Connect の管理公開経路でペアリング済み PC に接続し、同梱の Host サービスで管理ターミナル、タスク、Agent セッションを継続できます。Pro が必要です。",
           "無料版の日次枠を超えて内蔵 Agent を使い、外部 ACP Agent に接続したり、ターミナルで AI を利用したりできます。モデル提供元はご自身で用意してください。",
           "Git ブランチの名前変更・削除、スタッシュ管理、Git AI、GitHub の Issue と Pull Request の共同作業を利用できます。",
           "同時に3つ以上のターミナルを使い、SSH で tmux セッションを再開し、Docker と Dev Containers を管理できます。"
@@ -246,8 +249,8 @@
       "groups": [
         {
           "id": "host",
-          "name": "NimoteHost セッション",
-          "description": "Nimote Connect に含まれる NimoteHost サービスを使い、SSH 経由でターミナル、タスク、対応する Agent セッションを管理できます。PC とサービスを稼働させておけば、再接続して作業を続けられます。"
+          "name": "Nimote Connect と Host",
+          "description": "Nimote Connect の管理公開経路でペアリング済み PC に接続し、同梱の Host サービスで管理ターミナル、タスク、対応 Agent セッションを継続します。管理経路と Host セッションには Pro が必要です。"
         },
         {
           "id": "agent",
@@ -292,7 +295,7 @@
       "trustLine": "広告なし。モデルクレジットなし。ストアの条件と地域ごとの提供状況が適用されます。",
       "trial": {
         "title": "Pro を14日間無料で試す",
-        "body": "アプリで14日間の無料トライアルを開始できます。終了後、有料サブスクリプションや Early Access などの有効な Pro 利用権限がなければ、自動で無料版に戻ります。対象条件はアプリで確認してください。",
+        "body": "アプリで14日間の無料トライアルを開始できます。終了後、有料サブスクリプションやその他の有効な Pro 利用権限がなければ、自動で無料版に戻ります。対象条件はアプリで確認してください。",
         "cta": "Pro を14日間試す",
         "link": "/ja/download"
       },
@@ -309,7 +312,7 @@
           "name": "Pro",
           "price": "ストアで価格を確認",
           "period": "地域・アカウントによって異なります",
-          "summary": "対象ユーザーはアプリで Pro を14日間試せます。",
+          "summary": "アプリで Pro を14日間試せます。",
           "cta": "NimoteCode をダウンロード",
           "link": "/ja/download",
           "highlight": true
@@ -319,7 +322,7 @@
   },
   "ko": {
     "features": {
-      "freeTitle": "무료 기본 기능",
+      "freeTitle": "무료",
       "freeDescription": "로컬 또는 SSH 워크스페이스에서 파일을 편집하고 검색 가능한 활성 터미널을 최대 2개 사용할 수 있습니다. 가져오기, 푸시, 풀, 브랜치 생성과 전환을 포함한 기본 Git, GitHub 복제, 원격 내용 검색, 기본 LSP와 디버깅, SSH 단일 파일 전송 및 단일 폴더 다운로드, 개별 작업을 무료로 이용할 수 있습니다. AI 채팅과 일일 한도 내의 내장 Agent 작업에는 본인의 모델 제공업체를 사용합니다. 지원되는 Android 기기에서는 로컬 Linux도 이용할 수 있습니다. 내장 Agent의 일일 한도는 UTC 00:00에 초기화됩니다. LSP에는 설정된 언어 서버가 필요합니다. AI 채팅과 내장 Agent는 본인의 모델 제공업체를 사용합니다. 남은 횟수는 앱에서 확인할 수 있습니다.",
       "presentation": {
         "limits": [
@@ -335,12 +338,13 @@
           "SSH 단일 파일 전송과 단일 폴더 다운로드",
           "원격 프로젝트 내용 검색",
           "지원되는 Android 기기의 로컬 Linux",
-          "개별 작업 실행"
+          "개별 작업 실행",
+          "직접 SSH 및 개인 Tailscale"
         ],
         "terms": "무료 플랜 이용 조건",
         "finePrint": "내장 Agent의 일일 한도는 UTC 00:00에 초기화됩니다. LSP에는 설정된 언어 서버가 필요합니다. AI 채팅과 내장 Agent는 본인의 모델 제공업체를 사용합니다. 남은 횟수는 앱에서 확인할 수 있습니다.",
         "proHighlights": [
-          "Nimote Connect에 포함된 Host로 터미널, 작업, 호환 Agent 세션에 다시 연결해 작업을 이어가세요.",
+          "Nimote Connect 관리 공용 경로로 페어링된 컴퓨터에 연결하고, 함께 제공되는 Host 서비스로 관리 터미널, 작업 및 Agent 세션을 계속 실행하세요. Pro가 필요합니다.",
           "무료 일일 한도를 넘어 내장 Agent를 사용하고 외부 ACP Agent를 연결하거나 터미널에서 AI를 사용하세요. 모델 제공업체는 직접 준비해야 합니다.",
           "Git 브랜치 이름 변경과 삭제, 스태시 관리, Git AI, GitHub Issue와 Pull Request 협업을 이용하세요.",
           "터미널을 동시에 세 개 이상 사용하고 SSH로 tmux 세션을 재개하며 Docker와 Dev Containers를 관리하세요."
@@ -352,8 +356,8 @@
       "groups": [
         {
           "id": "host",
-          "name": "NimoteHost 세션",
-          "description": "Nimote Connect에 포함된 NimoteHost 서비스로 SSH를 통해 터미널, 작업과 호환 Agent 세션을 관리하세요. 컴퓨터와 서비스를 계속 실행하면 다시 연결해 작업을 이어갈 수 있습니다."
+          "name": "Nimote Connect 및 Host",
+          "description": "Nimote Connect 관리 공용 경로로 페어링된 컴퓨터에 연결하고, 함께 제공되는 Host 서비스로 관리 터미널, 작업 및 Agent 세션을 계속 실행하세요. 관리 경로와 Host 세션에는 Pro가 필요합니다."
         },
         {
           "id": "agent",
@@ -398,7 +402,7 @@
       "trustLine": "광고 없음. 모델 크레딧 없음. 스토어 약관과 지역별 이용 가능 여부가 적용됩니다.",
       "trial": {
         "title": "Pro 14일 무료 체험",
-        "body": "앱에서 14일 무료 체험을 시작하세요. 종료 시 유료 구독이나 Early Access 등 유효한 Pro 권한이 없으면 자동으로 무료 버전으로 돌아갑니다. 체험 자격은 앱에서 확인하세요.",
+        "body": "앱에서 14일 무료 체험을 시작하세요. 종료 시 유료 구독이나 기타 유효한 Pro 권한이 없으면 자동으로 무료 버전으로 돌아갑니다. 체험 자격은 앱에서 확인하세요.",
         "cta": "Pro 14일 체험하기",
         "link": "/ko/download"
       },
@@ -415,7 +419,7 @@
           "name": "Pro",
           "price": "스토어 가격 확인",
           "period": "지역과 계정에 따라 다름",
-          "summary": "자격이 있는 사용자는 앱에서 Pro를 14일간 체험할 수 있습니다.",
+          "summary": "앱에서 Pro를 14일간 체험할 수 있습니다.",
           "cta": "NimoteCode 다운로드",
           "link": "/ko/download",
           "highlight": true
@@ -425,7 +429,7 @@
   },
   "es": {
     "features": {
-      "freeTitle": "Funciones gratuitas",
+      "freeTitle": "Gratis",
       "freeDescription": "Edita archivos en espacios locales o SSH y usa hasta dos terminales activos con búsqueda. Free incluye Git básico, incluidas las operaciones fetch, push y pull y la creación y el cambio de ramas, clonación de GitHub, búsqueda de contenido remoto, LSP y depuración básicos, transferencias de un solo archivo y descargas de una sola carpeta por SSH, y tareas individuales. Usa tu propio proveedor de modelos para chatear con IA y ejecutar tareas del agente integrado hasta el límite diario. Los dispositivos Android compatibles también incluyen Linux local. El cupo del Agent integrado se reinicia a las 00:00 UTC. LSP requiere un servidor de lenguaje configurado. El chat de IA y las tareas del Agent integrado usan tu proveedor de modelos. Consulta el cupo restante en la app.",
       "presentation": {
         "limits": [
@@ -441,12 +445,13 @@
           "Transferencia de archivos individuales y descarga de una carpeta por SSH",
           "Búsqueda de contenido en proyectos remotos",
           "Linux local en Android compatible",
-          "Ejecución de tareas individuales"
+          "Ejecución de tareas individuales",
+          "SSH directo y Tailscale personal"
         ],
         "terms": "Condiciones del plan gratuito",
         "finePrint": "El cupo del Agent integrado se reinicia a las 00:00 UTC. LSP requiere un servidor de lenguaje configurado. El chat de IA y las tareas del Agent integrado usan tu proveedor de modelos. Consulta el cupo restante en la app.",
         "proHighlights": [
-          "Retoma terminales gestionados, tareas y sesiones de Agent compatibles con el servicio Host incluido en Nimote Connect.",
+          "Conecta con un equipo vinculado mediante la ruta pública gestionada de Nimote Connect y mantén terminales, tareas y sesiones de Agent con el servicio Host incluido. Requiere Pro.",
           "Ejecuta tareas del Agent integrado por encima del cupo diario de Free, conecta agentes ACP externos y usa IA en el terminal. Usa tu propio proveedor de modelos.",
           "Renombra o elimina ramas de Git, gestiona stashes, usa Git AI y colabora en issues y pull requests de GitHub.",
           "Usa más de dos terminales activos, reanuda sesiones tmux por SSH y administra Docker y Dev Containers."
@@ -458,8 +463,8 @@
       "groups": [
         {
           "id": "host",
-          "name": "Sesiones de NimoteHost",
-          "description": "Usa el servicio NimoteHost incluido con Nimote Connect para ejecutar terminales, tareas y sesiones de Agent compatibles por SSH. Mantén el equipo y el servicio en ejecución para reconectar y continuar."
+          "name": "Nimote Connect y Host",
+          "description": "Conecta mediante la ruta pública gestionada de Nimote Connect y mantén terminales, tareas y sesiones de Agent con el servicio Host incluido. La ruta y las sesiones Host requieren Pro."
         },
         {
           "id": "agent",
@@ -504,7 +509,7 @@
       "trustLine": "Sin anuncios ni créditos de modelos. Se aplican las condiciones de la tienda y la disponibilidad regional.",
       "trial": {
         "title": "Prueba Pro gratis durante 14 días",
-        "body": "Activa la prueba gratuita de 14 días en la app. Al terminar, volverás a Gratis salvo que tengas una suscripción de pago u otro acceso Pro vigente, como Early Access. Consulta los requisitos en la app.",
+        "body": "Activa la prueba gratuita de 14 días en la app. Al terminar, volverás a Gratis salvo que tengas una suscripción de pago u otro acceso Pro vigente. Consulta los requisitos en la app.",
         "cta": "Probar Pro durante 14 días",
         "link": "/es/download"
       },
@@ -521,7 +526,7 @@
           "name": "Pro",
           "price": "Consultar precio",
           "period": "Según la región",
-          "summary": "Si cumples los requisitos, puedes activar una prueba de Pro de 14 días en la app.",
+          "summary": "Activa una prueba de Pro de 14 días en la app.",
           "cta": "Descargar NimoteCode",
           "link": "/es/download",
           "highlight": true

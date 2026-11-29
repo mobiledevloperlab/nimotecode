@@ -75,7 +75,7 @@ for (const [prefix, lang] of locales) {
     assert.equal(app.offers.price, '0')
     assert.ok(!app.aggregateRating && !app.review, `${url}: unsupported ratings`)
   }
-  for (const [route, count] of [['docs/faq', 6], ['android-ide', 4]]) {
+  for (const [route, count] of [['docs/faq', 7], ['android-ide', 4]]) {
     const url = `${site}/${prefix}${route}`
     const faq = pages.get(url).schema.find(item => item['@type'] === 'FAQPage')
     assert.equal(faq?.mainEntity.length, count, `${url}: FAQ coverage`)
@@ -108,6 +108,8 @@ for (const locale of ['', 'zh/', 'ja/', 'ko/', 'es/']) {
   const proPage = read(`${locale}pro.html`)
   const copy = pricingCopy[locale.slice(0, -1) || 'en']
   const proPlan = copy.pricing.plans.find(plan => plan.highlight)
+  assert.ok(copy.features.presentation.proHighlights.some(text => /Nimote Connect/i.test(text)), `${locale}pro: Pro highlights must include the Nimote Connect route`)
+  assert.ok(copy.features.groups.some(group => group.id === 'host' && /Nimote Connect/i.test(`${group.name} ${group.description}`)), `${locale}pro: Connect and Host entitlement group must mention Nimote Connect`)
   const proCard = proPage.match(/<article class="(?=[^"]*\bpf-plan-card\b)(?=[^"]*\bis-featured\b)[^"]+">([\s\S]*?)<\/article>/)?.[1] ?? ''
   assert.ok(proCard, `${locale}pro: missing Pro plan card`)
   const highlights = proCard.match(/class="pf-highlights">([\s\S]*?)<\/ul>/)?.[1] ?? ''

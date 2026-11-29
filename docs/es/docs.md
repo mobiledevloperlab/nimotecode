@@ -7,7 +7,7 @@ description: "Conoce los cuatro modos de NimoteCode, SSH, Linux en Android, prog
 
 Empieza con [Inicio rápido](/es/docs/quick-start) para abrir un espacio, editar un archivo y ejecutar un comando. Después elige la guía para tu tarea.
 
-En NimoteCode 2.5.0 puedes [conectar con un equipo vinculado mediante Tailscale personal](/es/docs/ssh#paired-computers), [reanudar un terminal SSH con tmux](/es/docs/terminal#persistent-ssh-terminal) o [instalar Nimote Connect por SSH](/es/docs/host/getting-started#install-over-ssh).
+En NimoteCode 2.5.0 puedes [conectar con un equipo vinculado mediante Tailscale personal](/es/docs/ssh#paired-computers) o una [ruta Pro de Nimote Connect](/es/docs/connect), [reanudar un terminal SSH con tmux](/es/docs/terminal#persistent-ssh-terminal) o [instalar Nimote Connect por SSH](/es/docs/host/getting-started#install-over-ssh).
 
 ## Elige dónde están los archivos y se ejecutan los comandos
 
@@ -60,7 +60,7 @@ Los cuatro modos de la aplicación eligen la interfaz; el espacio determina dón
 
 ### Máquinas
 
-En **Máquinas → Añadir máquina**, elige SSH, Nimote Connect, Red local o Tailscale. Selecciona la máquina para abrir su espacio en el IDE, el terminal o la IA. Configura NimoteHost para sesiones persistentes, tareas remotas y aprobaciones. Las funciones de NimoteHost requieren herramientas compatibles y acceso Pro.
+En **Máquinas → Añadir máquina**, elige SSH, Nimote Connect, Red local o Tailscale. Selecciona la máquina para abrir su espacio en el IDE, el terminal o la IA. Configura NimoteHost para sesiones persistentes, tareas remotas y aprobaciones. Las funciones de NimoteHost requieren herramientas compatibles y acceso Pro. Seleccionar un equipo vinculado mediante la ruta gestionada de Nimote Connect requiere Pro en Android e iOS; SSH directo y Tailscale personal no lo requieren.
 
 [Máquinas](/es/docs/host) · [Instalar Nimote Connect](/es/docs/host/getting-started) · [Solucionar problemas](/es/docs/host/troubleshooting)
 

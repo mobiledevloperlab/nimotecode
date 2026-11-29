@@ -3,7 +3,6 @@ import { computed } from 'vue'
 import { useData } from 'vitepress'
 import MockIcon from './MockIcon.vue'
 import productLinks from '../data/product-links.json'
-import homeTranslations from '../i18n/home.json'
 
 const { lang } = useData()
 const translations = {
@@ -42,7 +41,6 @@ const platforms = computed(() => [
         </a>
       </div>
       <p class="download-page__note">{{ copy.note }}</p>
-      <p class="download-page__note"><a :href="local('/pro')">{{ (homeTranslations[locale] ?? homeTranslations.en).earlyAccessDeadline }} →</a></p>
     </section>
     <nav class="download-page__help" :aria-label="copy.help">
       <a :href="local('/docs/quick-start')">{{ copy.start }} <span aria-hidden="true">→</span></a>

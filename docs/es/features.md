@@ -10,7 +10,7 @@ description: Abre tu proyecto desde el móvil y conéctate a tu ordenador para e
 <details>
 <summary>Novedades en 2.5.0</summary>
 
-NimoteCode 2.5.0 permite [conectar con un equipo vinculado mediante Tailscale personal](/es/docs/ssh#paired-computers), [reanudar un terminal SSH con tmux](/es/docs/terminal#persistent-ssh-terminal) o [instalar Nimote Connect por SSH](/es/docs/host/getting-started#install-over-ssh).
+NimoteCode 2.5.0 permite [conectar con un equipo vinculado mediante Tailscale personal](/es/docs/ssh#paired-computers) o una [ruta Pro de Nimote Connect](/es/docs/connect), [reanudar un terminal SSH con tmux](/es/docs/terminal#persistent-ssh-terminal) o [instalar Nimote Connect por SSH](/es/docs/host/getting-started#install-over-ssh).
 
 [Novedades en 2.5.0](/es/releases/2.5.0)
 
@@ -46,9 +46,9 @@ NimoteCode 2.5.0 permite [conectar con un equipo vinculado mediante Tailscale pe
 <details>
 <summary>Acceso a funciones</summary>
 
-La app muestra el acceso de la cuenta y plataforma actuales. Free incluye Git básico, hasta dos terminales activos, 10 tareas del Agent integrado al día, búsqueda de contenido remoto, LSP y depuración básicos, y Linux local básico. Pro añade flujos avanzados de Git y GitHub, tareas del Agent ilimitadas, IA integrada en el terminal, más de dos terminales, Host, Docker, acciones avanzadas de lenguaje y depuración, transferencias SSH por lotes y gestión de herramientas de Linux local.
+La app muestra el acceso de la cuenta y plataforma actuales. Free incluye Git básico, hasta dos terminales activos, 10 tareas del Agent integrado al día, búsqueda de contenido remoto, LSP y depuración básicos, y Linux local básico. Pro añade flujos avanzados de Git y GitHub, tareas del Agent ilimitadas, IA integrada en el terminal, más de dos terminales, Host, la ruta pública gestionada de Nimote Connect, Docker, acciones avanzadas de lenguaje y depuración, transferencias SSH por lotes y gestión de herramientas de Linux local.
 
-Consulta [cuenta y suscripción](/es/docs/account-subscription) para acceso y restauración, o [Early Access](/es/pro) para las condiciones actuales.
+Consulta [cuenta y suscripción](/es/docs/account-subscription) para acceso y restauración, o [Gratis y Pro](/es/pro) para comparar los planes.
 
 </details>
 

@@ -17,6 +17,10 @@ No. Puede abrir un proyecto local, usar Android Local Linux o conectar con un es
 
 Edita archivos, conecta espacios SSH, usa hasta dos terminales simultáneos con búsqueda, accede al autocompletado, diagnóstico, navegación y depuración LSP básicos, usa el chat de IA independiente con tu propio servicio, revisa y escribe Git básico (fetch, push, pull, ramas, preparación y commits) y consulta las diferencias y el historial gratis. LSP básico requiere un servidor de lenguaje configurado. Linux local básico es gratuito en dispositivos Android compatibles. Free incluye 10 tareas del agente integrado al día y búsqueda de contenido remoto; el cupo del Agent se restablece a las 00:00 UTC. [Free y Pro](/es/pro).
 
+## ¿Puedo conectar con un equipo vinculado sin Pro?
+
+SSH directo y Tailscale personal son gratuitos. Seleccionar un equipo vinculado mediante la ruta pública gestionada de Nimote Connect requiere Pro en Android e iOS, además de un equipo vinculado con acceso público activado. Consulta [Nimote Connect](/es/docs/connect).
+
 ## ¿Qué proveedores de IA puedo configurar?
 
 La aplicación ofrece plantillas de proveedores y admite endpoints personalizados compatibles. La disponibilidad, el acceso a modelos y el coste dependen de su cuenta y ajustes del proveedor. Consulte [Configuración](/es/docs/configuration).

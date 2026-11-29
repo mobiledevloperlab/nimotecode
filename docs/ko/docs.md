@@ -7,7 +7,7 @@ description: "NimoteCode의 네 가지 모드, SSH, Android Local Linux, AI 코�
 
 [빠른 시작](/ko/docs/quick-start)에서 작업 공간 열기, 파일 편집, 명령 실행을 먼저 완료하세요. 다음으로 현재 작업에 맞는 가이드를 선택하세요.
 
-NimoteCode 2.5.0에서는 [개인 Tailscale로 페어링된 컴퓨터에 연결](/ko/docs/ssh#paired-computers), [tmux로 SSH 터미널 재개](/ko/docs/terminal#persistent-ssh-terminal), [SSH로 NimoteHost 설정](/ko/docs/host/getting-started#install-over-ssh)을 할 수 있습니다.
+NimoteCode 2.5.0에서는 [개인 Tailscale로 페어링된 컴퓨터에 연결](/ko/docs/ssh#paired-computers)하거나 [Pro Nimote Connect 경로](/ko/docs/connect)를 사용할 수 있고, [tmux로 SSH 터미널 재개](/ko/docs/terminal#persistent-ssh-terminal), [SSH로 NimoteHost 설정](/ko/docs/host/getting-started#install-over-ssh)도 할 수 있습니다.
 
 ## 파일과 명령을 실행할 위치 선택
 
@@ -60,7 +60,7 @@ NimoteCode 2.5.0에서는 [개인 Tailscale로 페어링된 컴퓨터에 연결]
 
 ### 개발 머신
 
-**개발 머신 → 개발 머신 추가**에서 SSH, Nimote Connect, 로컬 네트워크 또는 Tailscale을 선택합니다. 머신을 선택해 IDE, 터미널 또는 AI에서 작업 공간을 엽니다. 영구 세션, 원격 작업 또는 승인이 필요하면 NimoteHost를 설정합니다. NimoteHost 기능에는 호환 도구와 Pro 이용 권한이 필요합니다.
+**개발 머신 → 개발 머신 추가**에서 SSH, Nimote Connect, 로컬 네트워크 또는 Tailscale을 선택합니다. 머신을 선택해 IDE, 터미널 또는 AI에서 작업 공간을 엽니다. 영구 세션, 원격 작업 또는 승인이 필요하면 NimoteHost를 설정합니다. NimoteHost 기능에는 호환 도구와 Pro 이용 권한이 필요합니다. Android 및 iOS에서 Nimote Connect 관리 공용 경로로 페어링된 컴퓨터를 선택하려면 Pro가 필요합니다. 직접 SSH와 개인 Tailscale은 필요하지 않습니다.
 
 [개발 머신](/ko/docs/host) · [Nimote Connect 설치](/ko/docs/host/getting-started) · [문제 해결](/ko/docs/host/troubleshooting)
 

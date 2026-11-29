@@ -10,7 +10,7 @@ description: 휴대폰에서 프로젝트를 열고 개발 컴퓨터에 연결�
 <details>
 <summary>2.5.0 새로운 기능</summary>
 
-NimoteCode 2.5.0에서는 [개인 Tailscale로 페어링된 컴퓨터에 연결](/ko/docs/ssh#paired-computers), [tmux로 SSH 터미널 재개](/ko/docs/terminal#persistent-ssh-terminal), [SSH로 NimoteHost 설정](/ko/docs/host/getting-started#install-over-ssh)을 할 수 있습니다.
+NimoteCode 2.5.0에서는 [개인 Tailscale로 페어링된 컴퓨터에 연결](/ko/docs/ssh#paired-computers)하거나 [Pro Nimote Connect 경로](/ko/docs/connect)를 사용할 수 있고, [tmux로 SSH 터미널 재개](/ko/docs/terminal#persistent-ssh-terminal), [SSH로 NimoteHost 설정](/ko/docs/host/getting-started#install-over-ssh)도 할 수 있습니다.
 
 [2.5.0 새로운 기능](/ko/releases/2.5.0)
 
@@ -46,9 +46,9 @@ NimoteCode 2.5.0에서는 [개인 Tailscale로 페어링된 컴퓨터에 연결]
 <details>
 <summary>기능 이용 권한</summary>
 
-현재 계정과 플랫폼에서 사용할 수 있는 기능은 앱에 표시됩니다. Free에는 기본 Git, 최대 2개의 활성 터미널, 하루 10회의 내장 Agent 작업, 원격 내용 검색, 기본 LSP와 디버깅, 기본 로컬 Linux가 포함됩니다. Pro에서는 고급 Git 및 GitHub 워크플로, 무제한 Agent 작업, 터미널 내 AI, 3개 이상의 터미널, Host, Docker, 고급 언어 및 디버그 작업, SSH 일괄 전송, 로컬 Linux 개발 도구 관리를 사용할 수 있습니다.
+현재 계정과 플랫폼에서 사용할 수 있는 기능은 앱에 표시됩니다. Free에는 기본 Git, 최대 2개의 활성 터미널, 하루 10회의 내장 Agent 작업, 원격 내용 검색, 기본 LSP와 디버깅, 기본 로컬 Linux가 포함됩니다. Pro에서는 고급 Git 및 GitHub 워크플로, 무제한 Agent 작업, 터미널 내 AI, 3개 이상의 터미널, Host, Nimote Connect 관리 공용 경로, Docker, 고급 언어 및 디버그 작업, SSH 일괄 전송, 로컬 Linux 개발 도구 관리를 사용할 수 있습니다.
 
-권한과 복원은 [계정 및 구독](/ko/docs/account-subscription), 현재 조건은 [Early Access](/ko/pro)에서 확인하세요.
+권한과 복원은 [계정 및 구독](/ko/docs/account-subscription), [무료 및 Pro](/ko/pro) 비교에서 확인하세요.
 
 </details>
 

@@ -16,7 +16,7 @@
 - [SSH Workspace](https://nimotecode.com/docs/ssh): Connect to a development machine you can access.
 - [AI Chat and Agent](https://nimotecode.com/docs/ai): Bring your own model provider and API key.
 - [NimoteHost Community](https://nimotecode.com/docs/host): Open-source service for persistent host-side workflows.
-- [Nimote Connect](https://nimotecode.com/docs/connect): Desktop companion, installation and network prerequisites.
+- [Nimote Connect](https://nimotecode.com/docs/connect): Managed public SSH route and desktop companion. Installing is free; using the route from the app requires Pro on Android and iOS.
 - [Account and subscription](https://nimotecode.com/docs/account-subscription): Verify eligibility and restore purchases.
 - [FAQ](https://nimotecode.com/docs/faq): Platforms, workspace setup and plan questions.
 

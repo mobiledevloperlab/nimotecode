@@ -7,7 +7,15 @@ description: "Choose the correct Nimote Connect package for macOS, Linux or Wind
 
 Nimote Connect supplies a managed network route to the computer's SSH server. Install it on the computer when you want to select that paired computer through the managed route in NimoteCode's **Connect / Tailscale** list. If you already have a reachable SSH address, including your own Tailscale IP or MagicDNS name, you can use SSH directly without Connect.
 
-Selecting a paired computer through managed Connect routing requires Pro on Android and iOS. Direct SSH and personal Tailscale do not require Connect or Pro.
+Selecting a paired computer through managed Connect routing requires Pro on Android and iOS. The desktop package is free to install. Direct SSH and personal Tailscale do not require Connect or Pro.
+
+| I need to… | Use | Pro? |
+| --- | --- | --- |
+| SSH from my phone to a computer I can already reach | Direct SSH | Free |
+| Reach my computer across networks with my own tailnet | Personal Tailscale | Free |
+| Reach a paired computer without a public IP, port forwarding, or a separate VPN | Nimote Connect managed route | Pro on Android and iOS |
+| Keep terminals, tasks, and Agent sessions running after I disconnect | NimoteHost | Pro |
+
 
 The package also installs NimoteHost. Host provides persistent tasks and Agent sessions after SSH authentication, but it is not required for SSH or Terminal access.
 

@@ -7,7 +7,15 @@ description: "Nimote Connect の対応パッケージ、セットアップ、CLI
 
 Nimote Connect は、パソコンの SSH サーバーへの管理されたネットワーク経路を提供します。NimoteCode の **Connect / Tailscale** 一覧で、この管理経路からペアリング済みのパソコンを選ぶときにインストールします。既存の SSH アドレス（個人用 Tailscale IP や MagicDNS 名を含む）に接続できる場合は、Connect なしで直接 SSH を利用できます。NimoteHost は独立して動作し、認証済みの SSH 接続を通じて高度な機能を提供します。
 
-Android と iOS で管理された Connect 経路からペアリング済み PC を選ぶには Pro が必要です。直接 SSH と個人用 Tailscale には Connect も Pro も不要です。
+Android と iOS で管理された Connect 経路からペアリング済み PC を選ぶには Pro が必要です。デスクトップ版のインストールは無料です。直接 SSH と個人用 Tailscale には Connect も Pro も不要です。
+
+| 必要なこと | 方法 | Pro |
+| --- | --- | --- |
+| すでに到達できる PC へスマートフォンから SSH する | 直接 SSH | 無料 |
+| 自分の tailnet でネットワークを越えて PC に接続する | 個人用 Tailscale | 無料 |
+| パブリック IP、ポート転送、別途 VPN なしでペアリング済み PC に接続する | Nimote Connect 管理経路 | Android と iOS で Pro |
+| 切断後もターミナル、タスク、Agent セッションを継続する | NimoteHost | Pro |
+
 
 NimoteCode の公開ネットワーク経由のデバイス接続には、接続先 PC への Nimote Connect のインストール、アカウントとのペアリング、公開接続の有効化が必要です。既存の SSH アドレスや個人用 Tailscale アドレスへの直接 SSH 接続には不要です。
 

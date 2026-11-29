@@ -17,6 +17,10 @@ description: 快速了解 NimoteCode 的本地、Android 本地 Linux 与 SSH �
 
 无需订阅即可编辑文件、连接 SSH 工作区、同时使用最多两个终端及终端内搜索，使用基础 LSP 补全、诊断、跳转和调试，自备模型服务进行独立 AI 聊天，免费查看和写入基础 Git（包括获取、推送、拉取、分支、暂存和提交），以及查看 Git 差异和历史。基础 LSP 需已配置可用的语言服务器。支持的 Android 设备可免费运行基础本地 Linux 环境。 免费版每天可运行 10 次内置 Agent 任务并使用远程内容搜索；内置 Agent 额度于 UTC 00:00 重置。 [Free 与 Pro](/zh/pro).
 
+## 不购买 Pro 能连接已配对电脑吗？
+
+直连 SSH 和个人 Tailscale 免费。在 Android 和 iOS 上，通过 Nimote Connect 托管公网路径选择已绑定电脑需要 Pro，并且电脑已完成绑定并开启公网访问。请参阅 [Nimote Connect](/zh/docs/connect)。
+
 ## 可配置哪些 AI Provider？
 
 应用提供 Provider 模板，也支持兼容的自定义端点。具体模型访问与费用由你的 Provider 账户和配置决定，建议参考 [配置指南](/zh/docs/configuration)。

@@ -7,7 +7,7 @@ description: "NimoteCode の4つのモード、SSH、Android Local Linux、AI �
 
 まず[クイックスタート](/ja/docs/quick-start)でワークスペースを開き、編集とコマンド実行を試してください。その後、目的に合うガイドを選びます。
 
-NimoteCode 2.5.0 では、[個人用 Tailscale でペアリング済みの PC に接続](/ja/docs/ssh#paired-computers)、[tmux で SSH ターミナルを再開](/ja/docs/terminal#persistent-ssh-terminal)、[SSH で NimoteHost をセットアップ](/ja/docs/host/getting-started#install-over-ssh)できます。
+NimoteCode 2.5.0 では、[個人用 Tailscale でペアリング済みの PC に接続](/ja/docs/ssh#paired-computers)するか [Pro の Nimote Connect 経路](/ja/docs/connect)を利用でき、[tmux で SSH ターミナルを再開](/ja/docs/terminal#persistent-ssh-terminal)、[SSH で NimoteHost をセットアップ](/ja/docs/host/getting-started#install-over-ssh)もできます。
 
 ## ファイルとコマンドの実行場所を選ぶ
 
@@ -60,7 +60,7 @@ NimoteCode 2.5.0 では、[個人用 Tailscale でペアリング済みの PC �
 
 ### 開発マシン
 
-**開発マシン → 開発マシンを追加**から、SSH、Nimote Connect、ローカルネットワーク、Tailscale を選びます。マシンを選び、IDE、ターミナル、AI でワークスペースを開きます。永続セッション、リモートタスク、承認が必要な場合は NimoteHost を設定します。NimoteHost の機能には対応するツールと Pro が必要です。
+**開発マシン → 開発マシンを追加**から、SSH、Nimote Connect、ローカルネットワーク、Tailscale を選びます。マシンを選び、IDE、ターミナル、AI でワークスペースを開きます。永続セッション、リモートタスク、承認が必要な場合は NimoteHost を設定します。NimoteHost の機能には対応するツールと Pro が必要です。Android と iOS では、Nimote Connect の管理公開経路でペアリング済み PC を選ぶのに Pro が必要です。直接 SSH と個人用 Tailscale は不要です。
 
 [開発マシン](/ja/docs/host) · [Nimote Connect を導入](/ja/docs/host/getting-started) · [トラブルシューティング](/ja/docs/host/troubleshooting)
 

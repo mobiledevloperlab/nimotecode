@@ -40,6 +40,15 @@ for (const [locale, content] of Object.entries(copy)) {
   }
   assert.ok(html.includes('aria-labelledby="host-title"'), `${path}: Host section missing`)
   assert.ok(html.includes('aria-labelledby="connect-title"') && html.includes(`href="${locale === 'en' ? '' : `/${locale}`}/docs/connect"`), `${path}: independent Connect section or guide link missing`)
+  assert.ok(html.includes('class="product-connect-badge"') && body.includes(content.connect.badge), `${path}: Connect Pro badge missing`)
+  assert.ok(body.includes(content.connect.access), `${path}: Connect Pro and free boundary missing`)
+  assert.ok(content.connect.badge === 'Pro' && content.connect.access.includes('Pro'), `${path}: Connect must state its Pro boundary`)
+  for (const text of [content.intro, content.connect.intro]) {
+    for (const word of ['preview', '预览', 'プレビュー', '미리보기', 'preliminar']) {
+      assert.ok(!text.toLowerCase().includes(word), `${path}: shipped Connect copy still says ${word}`)
+    }
+  }
+  assert.ok(!('earlyAccessDeadline' in content), `${path}: remove the hardcoded Early Access deadline`)
   for (const text of [content.eyebrow, content.caption, ...Object.values(content.host).filter(value => typeof value === 'string'), ...content.host.benefits.flat()]) {
     assert.ok(body.includes(text), `${path}: Host value or open-source copy missing: ${text}`)
   }
