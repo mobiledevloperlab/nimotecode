@@ -42,7 +42,7 @@ tags: ["Nimote Connect", "Tailscale", "SSH", "远程开发", "移动开发", "�
 - **移动网络：** 部分蜂窝网络会阻止入站连接或非常用端口。
 - **主机休眠：** 笔记本一合盖，路由规则再完美也连不上。
 
-Tailscale 和 Nimote Connect 都避免开放入站 SSH 端口。但两者都不能替代 SSH 认证：你仍然需要主机上的 SSH 账号、可用的密钥或密码，并在首次连接时核对主机密钥。
+Tailscale 和 Nimote Connect 都避免开放入站 SSH 端口。这类需求常被称作“内网穿透”或“端口映射”，但两者都不是把任意端口映射到公网的通用工具：Tailscale 是私有网络，Nimote Connect 是托管 SSH 路径。它们也都不能替代 SSH 认证：你仍然需要主机上的 SSH 账号、可用的密钥或密码，并在首次连接时核对主机密钥。
 
 ## 方案一：Tailscale + 普通 SSH
 
@@ -194,9 +194,9 @@ Windows 使用 `%LOCALAPPDATA%\NimoteConnect\nimoteconn.exe`。[安装指南](/z
 
 安装包免费。Android 和 iOS 上通过托管路径选择已绑定电脑需要 Pro；直连 SSH 和个人 Tailscale 免费，Host 会话需要 Pro。
 
-### 没有公网 IP、在 CGNAT 后面能用吗？
+### 没有公网 IP、在 CGNAT 后面，或想避免内网穿透时怎么 SSH？
 
-两者都避免入站端口转发。Tailscale 面向 NAT/CGNAT 网络设计，可能走直连或中继；Nimote Connect 使用通往已绑定电脑的托管路径。无论哪种，电脑都要保持唤醒，SSH 服务都要运行。
+两者都避免入站端口转发，也都不是通用内网穿透/端口映射工具。Tailscale 面向 NAT/CGNAT 网络设计，可能走直连或中继；Nimote Connect 使用通往已绑定电脑的托管 SSH 路径。无论哪种，电脑都要保持唤醒，SSH 服务都要运行。
 
 ### 哪个更安全？
 
@@ -210,7 +210,7 @@ Windows 使用 `%LOCALAPPDATA%\NimoteConnect\nimoteconn.exe`。[安装指南](/z
 
 端口转发会把一台私有电脑变成公网目标。Tailscale 和 Nimote Connect 都避免这个默认选项，但它们不能互相替代：Tailscale 是面向多服务的私有网络；Nimote Connect 是 NimoteCode 内通往一台已绑定电脑的托管路径。
 
-先看问题的范围。需要一张网络，就用 Tailscale；只需要一台电脑、不想管理网络，就用 Nimote Connect。无论选哪条路，在把真实工作交给它之前，都要检查 SSH 认证、主机密钥和访问撤销。
+先看问题的范围。需要一张网络，就用 Tailscale；只需要一台电脑、不想管理网络，就用 Nimote Connect。无论选哪条路，在把真实工作交给它之前，都要检查 SSH 认证、主机密钥和访问撤销。如果你主要需要终端而不是 IDE，可以继续比较[手机 SSH 客户端](/zh/blog/best-ssh-clients)。
 
 <div class="seo-cta">
   <p><strong>不开放公网端口，连接自己的电脑</strong></p>

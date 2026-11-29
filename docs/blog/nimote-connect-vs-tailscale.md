@@ -42,7 +42,7 @@ There are also practical blockers:
 - **Mobile networks:** some cellular networks block inbound connections or unusual ports.
 - **Host sleep:** a laptop that suspends is unreachable even with a perfect router rule.
 
-Both Tailscale and Nimote Connect avoid opening an inbound SSH port. Neither replaces SSH authentication. You still need an SSH account, a key or password accepted by the host, and host-key verification on the first connection.
+Both Tailscale and Nimote Connect avoid opening an inbound SSH port. Neither is a general-purpose port-forwarding or reverse-tunnel service: Tailscale is a private network, and Nimote Connect is a managed SSH route. Neither replaces SSH authentication. You still need an SSH account, a key or password accepted by the host, and host-key verification on the first connection.
 
 ## Option 1: Tailscale plus ordinary SSH
 
@@ -194,7 +194,7 @@ Yes. They are separate connection choices. Use Tailscale for services that belon
 
 The package is free to install. Selecting a paired computer through the managed route requires Pro on Android and iOS. Direct SSH and personal Tailscale remain free, and Host sessions require Pro.
 
-### Which option works behind CGNAT?
+### Which option works behind CGNAT or without port forwarding?
 
 Both are designed to avoid inbound port forwarding. Tailscale is built for NAT and CGNAT networks and may use a direct path or a relay. Nimote Connect uses a managed route to the paired computer. In both cases, the host must be awake and its SSH server must be running.
 
@@ -210,7 +210,7 @@ We do not publish a speed ranking. Latency depends on the network path, relays, 
 
 Port forwarding turns a private computer into a public target. Tailscale and Nimote Connect both avoid that default, but they are not interchangeable: Tailscale is a private network for many services; Nimote Connect is a managed route to one paired computer inside NimoteCode.
 
-Start with the scope of your problem. If you need the network, use Tailscale. If you need the one computer without the network administration, use Nimote Connect. Then verify SSH authentication, host keys and access revocation before you trust either path with real work.
+Start with the scope of your problem. If you need the network, use Tailscale. If you need the one computer without the network administration, use Nimote Connect. Then verify SSH authentication, host keys and access revocation before you trust either path with real work. If you mainly need a terminal rather than an IDE, compare [mobile SSH clients](/blog/best-ssh-clients).
 
 <div class="seo-cta">
   <p><strong>Reach your computer without opening a port</strong></p>
