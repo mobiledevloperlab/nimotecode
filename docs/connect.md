@@ -1,6 +1,6 @@
 ---
 title: "Nimote Connect: public SSH to your computer | NimoteCode"
-description: "Connect your phone to a paired computer without a public IP, port forwarding, or a separate VPN. Nimote Connect is free to install; the managed route requires Pro on Android and iOS."
+description: "Use Nimote Connect to reach a paired computer without a public IP, port forwarding or a separate VPN. Free to install; the managed route requires Pro."
 lastUpdated: "2026-11-28"
 pageClass: "seo-product-guide"
 ---

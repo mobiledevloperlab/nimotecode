@@ -1,8 +1,31 @@
 <script setup lang="ts">
-import { onBeforeUnmount, onMounted } from 'vue'
+import { onBeforeUnmount, onMounted, watch } from 'vue'
+import { useData, useRoute } from 'vitepress'
 import { analyticsChoice } from './websitePrivacy'
 
 type Gtag = (command: 'event', eventName: string, parameters: Record<string, string>) => void
+
+const route = useRoute()
+const { lang } = useData()
+let stopRouteWatch: (() => void) | undefined
+let trackedPagePath = ''
+let organicTracked = false
+
+function analyticsParameters(extra: Record<string, string> = {}): Record<string, string> {
+  return {
+    source_page: window.location.pathname,
+    page_language: lang.value,
+    acquisition_source: new URL(window.location.href).searchParams.get('utm_source') || 'unattributed',
+    ...extra
+  }
+}
+
+function sendEvent(eventName: string, parameters: Record<string, string> = {}) {
+  if (analyticsChoice() !== 'allow') return
+  const gtag = (window as unknown as { gtag?: Gtag }).gtag
+  if (!gtag) return
+  gtag('event', eventName, analyticsParameters(parameters))
+}
 
 function ctaLocation(link: HTMLAnchorElement): string {
   if (link.closest('.VPNav')) return 'navigation'
@@ -44,10 +67,13 @@ function eventFor(link: HTMLAnchorElement, sourcePath: string): string | null {
   const url = new URL(link.href, window.location.origin)
 
   if (url.hostname === 'play.google.com') {
-    return 'android_store_click'
+    return 'google_play_click'
   }
   if (url.hostname === 'apps.apple.com') {
-    return 'store_click'
+    return 'app_store_click'
+  }
+  if (url.hostname === 'github.com') {
+    return 'github_click'
   }
   if (link.closest('.home-page-guide-grid')) {
     return 'homepage_guide_click'
@@ -62,7 +88,7 @@ function eventFor(link: HTMLAnchorElement, sourcePath: string): string | null {
     return 'docs_start'
   }
   if (url.pathname.endsWith('/download')) {
-    return link.closest('.seo-cta') ? 'seo_download_click' : 'download_click'
+    return isBlogPost(sourcePath) ? 'blog_to_download_conversion' : 'download_click'
   }
   if (url.pathname.endsWith('/support') && url.searchParams.get('utm_campaign') === 'ios_availability') {
     return 'ios_availability_interest'
@@ -86,21 +112,69 @@ function trackClick(event: MouseEvent) {
 
   const sourcePath = window.location.pathname
   const eventName = eventFor(link, sourcePath)
-  const gtag = (window as unknown as { gtag?: Gtag }).gtag
-  if (!eventName || !gtag) return
+  if (!eventName) return
 
   const url = new URL(link.href, window.location.origin)
-  gtag('event', eventName, {
+  sendEvent(eventName, {
     cta_location: ctaLocation(link),
     link_text: (link.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
     destination_path: `${url.hostname}${url.pathname}`,
-    campaign: url.searchParams.get('utm_campaign') || 'none',
-    source_page: sourcePath
+    campaign: url.searchParams.get('utm_campaign') || 'none'
   })
 }
 
-onMounted(() => document.addEventListener('click', trackClick))
-onBeforeUnmount(() => document.removeEventListener('click', trackClick))
+function trackPageView(path: string) {
+  const pathname = new URL(path, window.location.origin).pathname
+  if (trackedPagePath === pathname) return
+  const normalized = pathname.replace(/^\/(?:zh|ja|ko|es)(?=\/)/, '')
+  const eventName = normalized === '/download' ? 'download_page_view'
+    : normalized === '/pro' ? 'pro_page_view'
+      : normalized === '/connect' ? 'connect_page_view'
+        : normalized === '/docs/quick-start' ? 'quick_start_view'
+          : null
+  if (eventName && analyticsChoice() === 'allow') {
+    sendEvent(eventName)
+    trackedPagePath = pathname
+  }
+}
+
+function isOrganicLanding(): boolean {
+  const url = new URL(window.location.href)
+  if (url.searchParams.get('utm_medium') === 'organic') return true
+  if (!document.referrer) return false
+  const referrer = new URL(document.referrer).hostname
+  return /(^|\.)(google|bing|yahoo|duckduckgo|baidu|yandex)\./i.test(referrer) ||
+    /(^|\.)(chatgpt|perplexity|gemini|copilot)\./i.test(referrer)
+}
+
+function trackOrganicLanding() {
+  if (organicTracked || !isOrganicLanding() || analyticsChoice() !== 'allow') return
+  sendEvent('organic_landing', {
+    landing_page: window.location.pathname,
+    referrer_host: document.referrer ? new URL(document.referrer).hostname : 'utm_tagged'
+  })
+  organicTracked = true
+}
+
+function analyticsReady() {
+  trackPageView(route.path)
+  trackOrganicLanding()
+}
+
+onMounted(() => {
+  document.addEventListener('click', trackClick)
+  window.addEventListener('nimote:analytics-ready', analyticsReady)
+  stopRouteWatch = watch(() => route.path, trackPageView)
+  // WebsitePrivacy and this component are siblings in the rendered layout.
+  // Run once after the complete synchronous mount so an existing consent
+  // choice cannot be missed because of sibling mount order.
+  queueMicrotask(analyticsReady)
+})
+onBeforeUnmount(() => {
+  document.removeEventListener('click', trackClick)
+  window.removeEventListener('nimote:analytics-ready', analyticsReady)
+  stopRouteWatch?.()
+})
 </script>
 
 <template>

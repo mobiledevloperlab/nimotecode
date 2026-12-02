@@ -2,6 +2,7 @@
 title: "ARM64 Performance Tested: Can a Mobile Processor Handle Everyday Linux Development?"
 description: "CoreMark, SQLite compilation, and parallel-build results from NimoteCode Local Linux on Android, assessing whether ARM64 can handle everyday Linux development tasks."
 date: "2026-11-04"
+lastUpdated: "2026-12-02"
 author: "NimoteCode Team"
 tags: ["ARM64", "Android", "Linux", "mobile development", "performance testing"]
 ---
@@ -24,12 +25,15 @@ The actual test results were more interesting than I expected.
 
 ## 1. Test environment: Local linux deployed by NimoteCode, using built-in Ubuntu
 
-This test uses Ubuntu 24.04.4 LTS, running in an ARM64 container environment.
+The original test used Ubuntu 24.04.4 LTS in an ARM64 PRoot user space on a OnePlus Ace5. The exact NimoteCode build and run date were not recorded in the original notes; do not treat the publication date or the later screenshots as substitutes for those missing fields.
 
 The hardware configuration is as follows:
 
 | Item | Configuration |
 | ------ | --------------------------------------------------- |
+| Test device | OnePlus Ace5 |
+| NimoteCode version | Not recorded for the original benchmark |
+| Test date | Not recorded; article published November 4, 2026 |
 | Operating system | Ubuntu 24.04.4 LTS |
 | Architecture | ARM64 / AArch64 |
 | CPU | 8 cores |
@@ -46,17 +50,19 @@ There are some limitations to the test environment. The container blocks some CP
 
 An indirect estimate of about 2.34 GHz was obtained using a dependent addition chain, but since instruction latency and actual scheduling behavior cannot be fully confirmed, this value is not used as a basis for formal performance analysis.
 
-**It should be noted that this data comes from the PRoot environment of NimoteCode on the real Android machine. Therefore, it reflects the computing and compilation capabilities of the current ARM64 test environment and cannot be directly regarded as the actual test results of Android Local Linux.**
-
-Therefore, it reflects the computing and compilation capabilities of the current ARM64 test environment and cannot be directly regarded as the actual test results of Android Local Linux.
+**These results describe only the recorded OnePlus Ace5, dependencies and workload. Because the original app build and exact run date are missing, they are not a current NimoteCode 2.5.0 benchmark or a performance promise for other Android devices.**
 
 For instructions on installing and setting up Local Linux in NimoteCode, see <https://nimotecode.com/docs/local-linux>.
 
-![local linux deploy](/images/placeholders/local-linux-deploy-snapshot.png?v=f4270b66bc9e)
+![NimoteCode 2.4.1 Local Linux status](/images/placeholders/local-linux-deploy-snapshot.png?v=f4270b66bc9e)
 
-**The actual test directly allows deepseek-flash to perform environment deployment and actual testing.**
+> Screenshot update: the figures below remain the original historical results and were not rerun when the illustrations changed. The images show a separate NimoteCode 2.4.1 (build 66) Android installation and cannot verify the historical scores.
 
-![deepseek-flash run benchmark](/images/placeholders/benchmarktest.png?v=a2ecb1f64e48)
+**2.4.1 environment smoke check (not a CoreMark or SQLite benchmark)**
+
+![A 64 MiB dd smoke check in NimoteCode 2.4.1 Local Linux](/images/placeholders/benchmarktest.png?v=a2ecb1f64e48)
+
+The screenshot runs `time dd if=/dev/zero of=/dev/null bs=1M count=64` only to confirm that the shell executes a command. It is not a disk, CPU or compilation benchmark.
 
 ## 2. CoreMark: Single-core is about 23,400, multi-core is over 144,000
 

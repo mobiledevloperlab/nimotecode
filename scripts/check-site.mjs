@@ -114,9 +114,15 @@ valuesByValue(indexable.map(({ file, description }) => ({ file, value: descripti
 
 const sitemap = readFileSync(resolve(dist, 'sitemap.xml'), 'utf8')
 const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1])
+const sitemapEntries = [...sitemap.matchAll(/<url><loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod><\/url>/g)]
+const today = new Date().toISOString().slice(0, 10)
 const canonicalUrls = new Set(indexable.filter(({ value }) => value).map(({ value }) => new URL(value).href))
 if (!sitemapUrls.length) failures.push('Sitemap has no URLs')
 if (new Set(sitemapUrls).size !== sitemapUrls.length) failures.push('Sitemap has duplicate URLs')
+if (sitemapEntries.length !== sitemapUrls.length) failures.push('Every Sitemap URL must have one lastmod')
+for (const [, url, lastmod] of sitemapEntries) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(lastmod) || lastmod > today) failures.push(`Invalid Sitemap lastmod: ${url} -> ${lastmod}`)
+}
 for (const url of sitemapUrls) {
   const path = new URL(url).pathname
   if (redirects.has(path) || !canonicalUrls.has(url) || !outputFile(url)) {

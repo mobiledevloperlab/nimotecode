@@ -1,5 +1,6 @@
 export const latestRelease = {
   "version": "2.5.0",
+  "isoDate": "2026-11-29",
   "date": {
     "en": "November 29, 2026",
     "zh": "2026 年 11 月 29 日",

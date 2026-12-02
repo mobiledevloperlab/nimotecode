@@ -27,7 +27,11 @@ const {
 const canonicalPath = new URL(canonicalURL).pathname;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const suffix = canonicalPath.slice(base.length).replace(/\/$/, "");
-const noindex = ["/search", "/404"].includes(suffix);
+// Search, taxonomy, archive and paginated collection pages remain useful for
+// people and internal navigation, but they do not add standalone search value.
+// Keep the blog homepage and every article indexable.
+const noindex = ["/search", "/404", "/archives", "/tags"].includes(suffix) ||
+  suffix.startsWith("/tags/") || suffix === "/posts" || suffix.startsWith("/posts/");
 // Tag slugs are translated; do not invent counterpart URLs for them.
 const paired = !noindex && !suffix.startsWith("/tags/");
 const enURL = `https://nimotecode.com/blog${suffix || "/"}`;
@@ -139,6 +143,48 @@ const rssHref = getAssetPath("rss.xml");
     <slot />
     <script>
       import "@/scripts/theme";
+    </script>
+    <script is:inline>
+      // Reuse the main site's explicit analytics choice. The blog never loads
+      // Google Analytics or emits an event without that existing opt-in.
+      (() => {
+        let allowed = false;
+        try { allowed = localStorage.getItem("nimote.website.analytics.v1") === "allow"; } catch {}
+        if (!allowed) return;
+
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+        window.gtag("consent", "default", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
+        window.gtag("js", new Date());
+        window.gtag("config", "G-JML9VGDMXJ", { send_page_view: true, anonymize_ip: true });
+        const loader = document.createElement("script");
+        loader.async = true;
+        loader.src = "https://www.googletagmanager.com/gtag/js?id=G-JML9VGDMXJ";
+        document.head.appendChild(loader);
+
+        const parameters = extra => ({
+          source_page: location.pathname,
+          page_language: document.documentElement.lang,
+          acquisition_source: new URL(location.href).searchParams.get("utm_source") || "unattributed",
+          ...extra,
+        });
+        const referrer = document.referrer ? new URL(document.referrer).hostname : "";
+        if (/(^|\.)(google|bing|yahoo|duckduckgo|baidu|yandex|chatgpt|perplexity|gemini|copilot)\./i.test(referrer) ||
+            new URL(location.href).searchParams.get("utm_medium") === "organic") {
+          window.gtag("event", "organic_landing", parameters({ landing_page: location.pathname, referrer_host: referrer || "utm_tagged" }));
+        }
+        document.addEventListener("click", event => {
+          const link = event.target instanceof Element ? event.target.closest("a[href]") : null;
+          if (!link) return;
+          const destination = new URL(link.href, location.origin);
+          let name = null;
+          if (destination.origin === location.origin && /\/(?:zh\/)?download\/?$/.test(destination.pathname)) name = "blog_to_download_conversion";
+          else if (destination.hostname === "play.google.com") name = "google_play_click";
+          else if (destination.hostname === "apps.apple.com") name = "app_store_click";
+          else if (destination.hostname === "github.com") name = "github_click";
+          if (name) window.gtag("event", name, parameters({ destination_path: `${destination.hostname}${destination.pathname}` }));
+        });
+      })();
     </script>
   </body>
 </html>

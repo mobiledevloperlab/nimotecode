@@ -49,6 +49,7 @@ export function startAnalytics(path: string) {
     document.head.appendChild(script)
   }
   trackPage(path)
+  window.dispatchEvent(new CustomEvent('nimote:analytics-ready'))
 }
 export function setAnalyticsChoice(choice: 'allow' | 'deny') {
   memoryChoice = choice

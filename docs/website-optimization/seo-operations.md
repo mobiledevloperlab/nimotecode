@@ -53,7 +53,7 @@ node scripts/seo/weekly.mjs .seo-cache/reports/weekly.json
 
 ## 转化记录
 
-在现有 GA4 属性按 `source_page`、页面语言与获客来源观察同意后的 `android_store_click`、`store_click`、`download_click` 和 `seo_download_click`。商店报表用 App Store Connect 的 App Analytics 或 Play Console 的获客报告，记录时间窗口、地区、下载入口与安装。用带标记的官网入口验证渠道，分别汇总出站点击和商店转化。
+在现有 GA4 属性按 `source_page`、`page_language` 与 `acquisition_source` 观察用户同意后的 `organic_landing`、`download_page_view`、`app_store_click`、`google_play_click`、`github_click`、`pro_page_view`、`connect_page_view`、`quick_start_view` 和 `blog_to_download_conversion`。`download_click` 继续用于非博客页面上的通用下载 CTA；新的采集不再发送 `android_store_click`、`store_click` 或 `seo_download_click`，但历史报表应保留旧事件，避免把事件更名误判成流量骤降。商店报表用 App Store Connect 的 App Analytics 或 Play Console 的获客报告，记录时间窗口、地区、下载入口与安装。用带标记的官网入口验证渠道，分别汇总出站点击和商店转化。
 
 ## 30、60、90 天
 

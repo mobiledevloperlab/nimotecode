@@ -9,6 +9,7 @@ import { productCopy } from './theme/product'
 import productLinks from './theme/data/product-links.json'
 import homeTranslations from './theme/i18n/home.json'
 import { products as majorCompetitors } from './theme/data/majorCompetitors.mjs'
+import { latestRelease } from './theme/data/releases'
 import { guideLayout } from './guide-layout'
 import { docsSidebar } from './docs-navigation'
 
@@ -244,12 +245,15 @@ function pageSchemas(context: TransformContext): object[] {
         name: 'NimoteCode',
         applicationCategory: 'DeveloperApplication',
         operatingSystem: 'Android, iOS, iPadOS',
+        softwareVersion: latestRelease.version,
+        datePublished: latestRelease.isoDate,
         url: siteUrl,
         image: socialImage,
         description,
         publisher: { '@id': `${siteUrl}/#organization` },
         downloadUrl: [productLinks.android, productLinks.ios],
         sameAs: [productLinks.repository, productLinks.android, productLinks.ios],
+        releaseNotes: `${siteUrl}/releases/${latestRelease.version}`,
         ...(isHome ? { featureList: [...homeCopy.facts, ...homeCopy.features.map(([name]) => name), ...homeCopy.capabilities.map(([name]) => name)] } : {}),
         offers: {
           '@type': 'Offer',
@@ -522,7 +526,7 @@ export default defineConfig({
   // duplicate them under /public/ with their own titles and canonical URLs.
   // The Cloudflare runbook is internal operations documentation, so it stays in
   // the repository without becoming a route on the public site.
-  srcExclude: ['**/node_modules/**', '**/dist/**', 'public/**', 'cloudflare-r2-protection.md', 'repo-growth-audit.md', 'repo-growth-result.md', 'website-optimization/**'],
+  srcExclude: ['**/node_modules/**', '**/dist/**', 'public/**', 'cloudflare-r2-protection.md', 'repo-growth-audit.md', 'repo-growth-result.md', 'seo-growth-optimization-report.md', 'website-optimization/**'],
   // These retired workflow URLs are retained as 301 redirects in public/_redirects
   // so existing articles and external links continue to resolve to the single demo.
   ignoreDeadLinks: [/^\/(?:zh\/)?use-cases\/(?:remote-hotfix|on-call-diagnostics|ai-agent)\/?$/],
@@ -536,6 +540,18 @@ export default defineConfig({
     const title = localizedSeoValue(pageData.relativePath, pageData.title, 'title')
     const description = localizedSeoValue(pageData.relativePath, pageData.description, 'description')
     return { title, description }
+  },
+  transformHtml(code) {
+    // VitePress renders the configured logo twice for light/dark themes but
+    // does not expose intrinsic dimensions in themeConfig. Supplying them in
+    // SSR output prevents a layout shift before the stylesheet loads.
+    return code.replace(
+      /<img class="VPImage (dark|light) logo" src="\/app_icon\.png" alt/g,
+      '<img class="VPImage $1 logo" src="/app_icon.png" width="32" height="32" alt'
+    ).replace(
+      /(<a\b[^>]*href="mailto:[^"]+"[^>]*>[\s\S]*?<\/a>)/g,
+      '<!--email_off-->$1<!--/email_off-->'
+    )
   },
   transformHead(context) {
     const url = pageCanonicalUrl(context)

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T09:46:16.755Z",
+  "generatedAt": "2026-12-02T05:54:46.064Z",
   "packages": [
     {
       "tag": "v1.2.1",
@@ -11,8 +11,8 @@
       "prerelease": false,
       "fileName": "nimote-connect-1.2.1-darwin-amd64.tar.gz",
       "downloadUrl": "https://github.com/mobiledevloperlab/nimote-connect/releases/download/v1.2.1/nimote-connect-1.2.1-darwin-amd64.tar.gz",
-      "sizeBytes": 16186973,
-      "sha256": "c8742f2057df18ec2a609a164947681fe559f969f6535ee7ad39df218165178f"
+      "sizeBytes": 16186978,
+      "sha256": "4ac917c09fa401f2fbb692bcc065b36588318df47c7c97c9681e0c93c792dd92"
     },
     {
       "tag": "v1.2.1",
@@ -23,8 +23,8 @@
       "prerelease": false,
       "fileName": "nimote-connect-1.2.1-darwin-arm64.tar.gz",
       "downloadUrl": "https://github.com/mobiledevloperlab/nimote-connect/releases/download/v1.2.1/nimote-connect-1.2.1-darwin-arm64.tar.gz",
-      "sizeBytes": 15076585,
-      "sha256": "cd711162c06ce4598c7f558622d67f43b757ce032059ad69774bb9ed00b3a923"
+      "sizeBytes": 15076589,
+      "sha256": "1cbc7098d1fbda6ad7fdebd8ed1b11010ece940f67f5b524c653a83bfa823c52"
     },
     {
       "tag": "v1.2.1",
@@ -35,8 +35,8 @@
       "prerelease": false,
       "fileName": "nimote-connect-1.2.1-linux-amd64.tar.gz",
       "downloadUrl": "https://github.com/mobiledevloperlab/nimote-connect/releases/download/v1.2.1/nimote-connect-1.2.1-linux-amd64.tar.gz",
-      "sizeBytes": 13176283,
-      "sha256": "15581549a18bef5902420e6c8444388cc89974c591f48a7a37fe01a2acb8e22a"
+      "sizeBytes": 13176323,
+      "sha256": "902279558a93f21380f2acc9d83b30e449afa3efa49c80b80247b9e28040719c"
     },
     {
       "tag": "v1.2.1",
@@ -47,8 +47,8 @@
       "prerelease": false,
       "fileName": "nimote-connect-1.2.1-linux-arm64.tar.gz",
       "downloadUrl": "https://github.com/mobiledevloperlab/nimote-connect/releases/download/v1.2.1/nimote-connect-1.2.1-linux-arm64.tar.gz",
-      "sizeBytes": 11908135,
-      "sha256": "f423f528a6f49369f042c7889a64d785d7f416494e9efa79ac105c78672855de"
+      "sizeBytes": 11908101,
+      "sha256": "39cc719c9cbebe3e86101372f46916ce483b189d5bce1793fec9dbb9593fe838"
     },
     {
       "tag": "v1.2.1",
@@ -59,8 +59,8 @@
       "prerelease": false,
       "fileName": "nimote-connect-1.2.1-windows-amd64.zip",
       "downloadUrl": "https://github.com/mobiledevloperlab/nimote-connect/releases/download/v1.2.1/nimote-connect-1.2.1-windows-amd64.zip",
-      "sizeBytes": 13345150,
-      "sha256": "2fc1785a86224a0bfd7487c5b725145feba0d7e99435ab2c24c7a2f371d1289c"
+      "sizeBytes": 13345212,
+      "sha256": "2af89534a07516f6c135e725422dc094d624ccd1b9c5949ad091177d198c774a"
     },
     {
       "tag": "v1.2.1",
@@ -71,8 +71,8 @@
       "prerelease": false,
       "fileName": "nimote-connect-1.2.1-windows-arm64.zip",
       "downloadUrl": "https://github.com/mobiledevloperlab/nimote-connect/releases/download/v1.2.1/nimote-connect-1.2.1-windows-arm64.zip",
-      "sizeBytes": 11945258,
-      "sha256": "814d7466479869cf2ad1b08ad5afe406f07857ef4837bd448c964661970689f2"
+      "sizeBytes": 11945320,
+      "sha256": "62147e7277c1542df4fc6012331ad400bc0f75872bc685e895bdfd682e0cc416"
     }
   ]
 }

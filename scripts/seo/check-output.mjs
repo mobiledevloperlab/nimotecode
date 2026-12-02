@@ -3,6 +3,7 @@ import { gzipSync } from 'node:zlib'
 import { readFileSync } from 'node:fs'
 import productLinks from '../../docs/.vitepress/theme/data/product-links.json' with { type: 'json' }
 import pricingCopy from '../../docs/.vitepress/theme/i18n/pricing-features.json' with { type: 'json' }
+import { latestRelease } from '../../docs/.vitepress/theme/data/releases.ts'
 
 const dist = 'docs/.vitepress/dist'
 const site = 'https://nimotecode.com'
@@ -73,6 +74,9 @@ for (const [prefix, lang] of locales) {
     assert.equal(app?.['@id'], `${site}/#application`)
     assert.deepEqual(app.downloadUrl, [productLinks.android, productLinks.ios])
     assert.equal(app.offers.price, '0')
+    assert.equal(app.softwareVersion, latestRelease.version)
+    assert.equal(app.datePublished, latestRelease.isoDate)
+    assert.equal(app.releaseNotes, `${site}/releases/${latestRelease.version}`)
     assert.ok(!app.aggregateRating && !app.review, `${url}: unsupported ratings`)
   }
   for (const [route, count] of [['docs/faq', 7], ['android-ide', 4]]) {
@@ -88,7 +92,28 @@ for (const [prefix, lang] of locales) {
   for (const url of Object.values(productLinks)) {
     assert.ok(download.includes(`href="${url}`), `${prefix}/download: missing SSR destination ${url}`)
   }
+  for (const fact of [latestRelease.version, '14', 'BYOK', 'Local Linux', 'Nimote Connect']) {
+    assert.ok(visibleText(download).includes(fact), `${prefix}/download: missing decision fact ${fact}`)
+  }
 }
+
+for (const prefix of ['blog', 'zh/blog']) {
+  for (const path of ['archives.html', 'posts.html', 'posts/2.html', 'tags.html']) {
+    const html = read(`${prefix}/${path}`)
+    assert.match(html, /<meta name="robots" content="noindex, follow"/,
+      `${prefix}/${path}: collection must be noindex, follow`)
+    const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1]
+    assert.ok(canonical && !sitemap.has(canonical), `${prefix}/${path}: noindex collection entered Sitemap`)
+  }
+}
+
+const analytics = readFileSync('docs/.vitepress/theme/SiteAnalytics.vue', 'utf8')
+for (const event of ['organic_landing', 'download_page_view', 'app_store_click', 'google_play_click',
+  'github_click', 'pro_page_view', 'connect_page_view', 'quick_start_view', 'blog_to_download_conversion']) {
+  assert.match(analytics, new RegExp(`['"]${event}['"]`), `Analytics event missing: ${event}`)
+}
+assert.doesNotMatch(analytics, /['"](?:android_store_click|store_click)['"]/,
+  'Retired store event names would double-count standardized store clicks')
 
 const references = ['llms.txt', 'llms-full.txt'].map(read)
 for (const [index, file] of references.entries()) {
@@ -132,6 +157,8 @@ for (const locale of ['', 'zh/', 'ja/', 'ko/', 'es/']) {
 }
 assert.match(read('releases/2.5.0.html'), /November 29, 2026/)
 assert.doesNotMatch(read('releases/2.5.0.html'), /Upcoming/)
+assert.match(read('support.html'), /<!--email_off--><a href="mailto:support@nimotecode\.com/,
+  'Support email must opt out of Cloudflare rewriting to /cdn-cgi/l/email-protection')
 assert.ok(![...sitemap].some(url => url.includes('/website-optimization/')))
 
 const byteBudgets = { 'index.html': 28000, 'download.html': 20000, 'pro.html': 21000 }

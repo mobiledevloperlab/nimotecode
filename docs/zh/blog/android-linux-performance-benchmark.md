@@ -2,6 +2,7 @@
 title: "ARM64 性能实测：一颗移动处理器，能否胜任日常 Linux 开发？"
 description: "在 Android 手机上的 NimoteCode Local Linux 环境中测试 ARM64 的 CoreMark、SQLite 编译和并行构建性能，评估其处理日常 Linux 开发任务的能力。"
 date: "2026-11-04"
+lastUpdated: "2026-12-02"
 author: "NimoteCode 团队"
 tags: ["ARM64", "Android", "Linux", "移动开发", "性能测试"]
 ---
@@ -24,12 +25,15 @@ tags: ["ARM64", "Android", "Linux", "移动开发", "性能测试"]
 
 ## 一、测试环境：NimoteCode部署的Local linux，使用内置Ubuntu
 
-本次测试使用 Ubuntu 24.04.4 LTS，运行于 ARM64 容器环境。
+原测试在 OnePlus Ace5 的 ARM64 PRoot 用户空间中使用 Ubuntu 24.04.4 LTS。原始记录没有保存当时的 NimoteCode 精确版本和执行日期；不能用文章发布日期或后来补拍的截图代替这两个缺失字段。
 
 硬件配置如下：
 
 | 项目     | 配置                                                  |
 | ------ | --------------------------------------------------- |
+| 测试设备 | OnePlus Ace5 |
+| NimoteCode 版本 | 原始 benchmark 未记录 |
+| 测试日期 | 未记录；文章发布于 2026-11-04 |
 | 系统     | Ubuntu 24.04.4 LTS                                  |
 | 架构     | ARM64 / AArch64                                     |
 | CPU    | 8 核                                                 |
