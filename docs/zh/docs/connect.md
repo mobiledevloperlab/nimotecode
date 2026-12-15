@@ -14,10 +14,10 @@ Nimote Connect 提供通往电脑 SSH 服务的托管网络路径。若要在 Ni
 | 从手机 SSH 到已经可访问的电脑 | 直连 SSH | 免费 |
 | 通过自己的 tailnet 跨网络访问电脑 | 个人 Tailscale | 免费 |
 | 无需公网 IP、端口转发或自建 VPN，连接已绑定电脑 | Nimote Connect 托管路径 | Android 和 iOS 需 Pro |
-| 断开连接后继续运行终端、任务和 Agent 会话 | NimoteHost | Pro |
+| 断开连接后继续运行终端、任务和 Agent 会话 | Host 服务 | Pro |
 
 
-安装包还会部署 NimoteHost。Host 用于 SSH 认证后的持久任务和 Agent 会话，但并不是通过 SSH 或终端访问电脑的前提。
+安装包还会部署 Host 服务。Host 用于 SSH 认证后的持久任务和 Agent 会话，但并不是通过 SSH 或终端访问电脑的前提。
 
 | 功能 | Connect | Host |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ Windows PowerShell：
 
 等待 `remote-access status` 显示电脑已经就绪或注册成功。然后在 NimoteCode 中打开 **开发主机 → Connect / Tailscale**，选择电脑并使用这台电脑的 SSH 账号认证；首次连接请核对 SSH 主机指纹。
 
-如果所选版本包含可选桌面程序，macOS 可打开 `~/Applications/NimoteConn.app`，Linux 可运行 `~/.local/bin/nimoteconn gui --connect`。GUI 和 CLI 操作的是同一用户的远程访问开关。当前公开的 Windows 包只有 CLI。
+如果所选版本包含可选的 NimoteConn 桌面程序，macOS 可打开 `~/Applications/NimoteConn.app`，Linux 可运行 `~/.local/bin/nimoteconn gui --connect`。GUI 和 CLI 操作的是同一用户的远程访问开关。当前公开的 Windows 包只有 CLI。
 
 ## 常用命令
 

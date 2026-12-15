@@ -17,9 +17,8 @@
 </p>
 
 <p align="center">
-  <a href="https://nimotecode.com/es/releases/2.5.0"><img src="https://img.shields.io/badge/NimoteCode-2.5.0-2563EB?style=flat-square" alt="NimoteCode 2.5.0"></a>
+  <a href="https://nimotecode.com/es/releases/2.5.3"><img src="https://img.shields.io/badge/NimoteCode-2.5.3-2563EB?style=flat-square" alt="NimoteCode 2.5.3"></a>
   <a href="https://nimotecode.com/es/docs"><img src="https://img.shields.io/badge/docs-online-2563EB?style=flat-square" alt="Documentation"></a>
-  <a href="https://github.com/mobiledevloperlab/nimotehost"><img src="https://img.shields.io/badge/NimoteHost-Apache--2.0-64748B?style=flat-square" alt="NimoteHost companion license: Apache-2.0"></a>
 </p>
 
 <p align="center">
@@ -27,8 +26,8 @@
   <a href="#workflow">Flujo de trabajo</a> ·
   <a href="#workspace-modes">Cuatro modos</a> ·
   <a href="#quick-start">Inicio rápido</a> ·
-  <a href="#latest-release">2.5.0 · Publicada</a> ·
-  <a href="#nimotehost">NimoteHost</a> ·
+  <a href="#latest-release">2.5.3 · Publicada</a> ·
+  <a href="#nimote-connect-desktop">Nimote Connect para el ordenador</a> ·
   <a href="https://nimotecode.com/es/docs">Documentación</a> ·
   <a href="https://github.com/mobiledevloperlab/nimote_issues/issues">Informar de un problema</a>
 </p>
@@ -59,7 +58,7 @@ Explora el espacio de trabajo en el vídeo, o [ábrelo directamente](https://git
 | **Desarrollar en tablet** | Explorador, búsqueda, paneles divididos y vistas previas de Markdown y web. |
 | **Verificar cada cambio** | Comandos y tareas del proyecto junto al estado, historial y diferencias Git. |
 | **Colaborar con IA** | Chat, Agent integrado, herramientas MCP y agentes ACP compatibles. |
-| **Retomar trabajo remoto** | Sesiones gestionadas por NimoteHost que continúan en tu ordenador tras desconectar. |
+| **Retomar trabajo remoto** | Sesiones gestionadas por el servicio Host que continúan en tu ordenador tras desconectar. |
 | **Trabajar localmente en Android** | Ubuntu mediante PRoot, Bash, Git y SSH sin root. |
 
 <a id="workspace-modes"></a>
@@ -93,11 +92,11 @@ Cada tarea dispone de una vista dedicada. El proyecto sigue a mano al pasar de a
   <tr>
     <td valign="top"><strong>Host</strong></td>
     <td valign="top">Volver al trabajo que sigue en tu ordenador.</td>
-    <td valign="top">Terminales, Agents compatibles, tareas y registros de verificación gestionados por NimoteHost.</td>
+    <td valign="top">Terminales, Agents compatibles, tareas y registros de verificación gestionados por el servicio Host.</td>
   </tr>
 </table>
 
-**IDE, Terminal y AI conservan el proyecto y el estado del explorador al cambiar de modo. Host conecta con sesiones gestionadas por NimoteHost.** Investiga en IDE, ejecuta una prueba en Terminal, pide un cambio a AI y retoma una tarea remota mediante Host.
+**IDE, Terminal y AI conservan el proyecto y el estado del explorador al cambiar de modo. Host conecta con sesiones gestionadas por el servicio Host.** Investiga en IDE, ejecuta una prueba en Terminal, pide un cambio a AI y retoma una tarea remota mediante Host.
 
 SSH, edición, revisión Git, ejecución de Agents y recuperación de sesiones forman un flujo de desarrollo conectado. Amplíalo con Docker y Compose por SSH, Dev Containers, servicios de lenguaje, depuración y plugins personalizados.
 
@@ -132,7 +131,7 @@ Sigue un flujo móvil completo: abre el proyecto SSH, inspecciona el código, co
 
 <sub>Capturas reales de NimoteCode 2.4.1 para Android mediante ADB. Haz clic para ver el tamaño original.</sub>
 
-¿Necesitas salir? El [modo Host](#nimotehost) permite volver a sesiones compatibles gestionadas por NimoteHost en tu ordenador.
+¿Necesitas salir? El [modo Host](#nimote-connect-desktop) permite volver a sesiones compatibles gestionadas por el servicio Host en tu ordenador.
 
 <a id="quick-start"></a>
 
@@ -151,34 +150,30 @@ Sigue un flujo móvil completo: abre el proyecto SSH, inspecciona el código, co
 | **Local** | En tu dispositivo, para explorar y editar. | Una carpeta accesible; las carpetas externas autorizadas tienen limitaciones de herramientas. |
 | **SSH** | En un host Linux, macOS o Windows. | Servidor SSH accesible, proyecto y herramientas instaladas. |
 | **Android Local Linux** | Ubuntu en Android; proyectos locales compartidos en `/mnt/local`. | Android 8+ ARM64 / x86_64 compatible. |
-| **Host** | En tu ordenador, bajo NimoteHost. | SSH y un NimoteHost compatible en ejecución. |
+| **Host** | En tu ordenador, gestionado por el servicio Host. | SSH y un servicio Host compatible en ejecución. |
 
 Local Linux no está disponible en iPhone o iPad; utiliza un host SSH para ejecutar comandos de desarrollo. Git, LSP, depuración, Tasks, vigilancia de archivos y Agent necesitan una ruta nativa. Las funciones dependen del entorno, las herramientas instaladas y los permisos de acceso de la aplicación.
 
 <a id="latest-release"></a>
 
-## NimoteCode 2.5.0 · Publicada
+## NimoteCode 2.5.3 · Publicada
 
-- Conecta equipos vinculados mediante Tailscale personal o usa las rutas Nimote Connect de Pro.
-- Retoma sesiones tmux con Pro, usa IA integrada en el terminal e instala o actualiza NimoteHost y Nimote Connect por SSH.
-- Mejoras en la reconexión SSH, los paneles del terminal, la entrada, el desplazamiento y la copia.
-- Mejores diseños para móvil y tableta, plegado del editor, búsqueda resaltada, historial Git y archivos remotos.
-- Codex integrado más rápido y fiable, y kits de Linux local en Android.
-- Free incluye Git básico (fetch, push, pull y cambio de ramas), búsqueda de proyectos, 10 tareas del Agent integrado al día, LSP y depuración básicos, dos terminales activos y Linux local básico. Pro añade tareas del Agent ilimitadas, IA integrada en el terminal, flujos avanzados de Git y GitHub, Host, Docker y Dev Containers, acciones avanzadas de lenguaje y depuración, y transferencias SSH por lotes.
+- Gestiona varias cuentas de IA, inicia sesión con agentes compatibles y usa Pi Coding Agent o agentes ACP y Pi personalizados. Las opciones del modo Host dependen del paquete Nimote Connect y la configuración local.
+- Reabre espacios locales o SSH y recupera pestañas, archivo activo, cursor y desplazamiento.
+- Abre y guarda archivos con codificaciones antiguas, con protección frente a la pérdida de caracteres.
+- Añade equipos a favoritos y busca comandos guardados; mejora los controles de agentes, Markdown y diseño móvil.
 
-[Leer las notas completas de 2.5.0](https://nimotecode.com/es/releases/2.5.0) · [Versión anterior 2.4.1](https://nimotecode.com/es/releases/2.4.1)
+[Leer las notas completas de 2.5.3](https://nimotecode.com/es/releases/2.5.3) · [Versión anterior 2.5.1](https://nimotecode.com/es/releases/2.5.1)
 
-<a id="nimotehost"></a>
+<a id="nimote-connect-desktop"></a>
 
-## NimoteHost: sal de la app y vuelve a tu trabajo
+## Nimote Connect para el ordenador
 
-El complemento opcional y autoalojado para Linux, macOS y Windows mantiene sesiones en tu ordenador. Desconecta el móvil y vuelve por SSH a terminales o conversaciones compatibles de **Codex, Claude Code y OpenCode**.
+Nimote Connect es el complemento para vincular ordenadores y habilitar, de forma opcional, el acceso público al servidor SSH. Sus paquetes incluyen la CLI `nimoteconn` y los servicios Connect y Host. El servicio Host admite sesiones gestionadas de terminal, tareas y agentes compatibles a través de SSH.
 
-Revisa herramientas, permisos, tareas y verificaciones según las capacidades del Host. Elige CLI o gestor de escritorio, o compila y amplía el código completo **Apache-2.0**.
+Usa `nimoteconn` para consultar el estado, activar o desactivar el acceso remoto y generar diagnósticos. La GUI solo se incluye cuando una versión ofrece un paquete compatible. Los paquetes públicos actuales para Windows solo incluyen CLI. La ruta pública gestionada y las sesiones Host en Android e iOS requieren Pro; SSH directo y Tailscale personal siguen siendo gratuitos.
 
-Instala un paquete compatible con el sistema y CPU del ordenador, mantenlo en ejecución y conecta mediante **Host → SSH connections** en NimoteCode 2.4.1 o posterior. Reiniciar Host o el sistema interrumpe procesos. Los Agents requieren instalación y autenticación propias; los espacios SSH normales funcionan sin Host.
-
-[Instalación](https://nimotecode.com/es/docs/host/getting-started) · [Código fuente](https://github.com/mobiledevloperlab/nimotehost) · [Nimote Connect Releases](https://github.com/mobiledevloperlab/nimote-connect/releases)
+[Guía de instalación](https://nimotecode.com/es/docs/connect) · [Guía de Host](https://nimotecode.com/es/docs/host) · [Versiones de Nimote Connect](https://github.com/mobiledevloperlab/nimote-connect/releases)
 
 ## IA con tus herramientas y proveedores
 
@@ -224,7 +219,7 @@ Esta es una instantánea documental del equipo de NimoteCode, verificada en la f
 
 ### Condiciones e interpretación
 
-Consulta Gratis y Pro y tu versión instalada. El servicio NimoteHost incluido con Nimote Connect gestiona las sesiones. La recuperación, las aprobaciones y Task Inbox dependen de la versión de Host, la configuración y el Agent compatible. El ordenador, el servicio y el proceso deben seguir activos. Las sesiones de Host requieren Pro. Free incluye Linux local básico en Android compatible, Git básico, clonación desde GitHub, búsqueda de contenido remoto, 10 tareas diarias del Agent integrado, LSP básico y depuración básica. Git AI, la colaboración avanzada en GitHub y los controles de depuración avanzados requieren Pro. La ruta pública gestionada de Nimote Connect requiere Pro en Android e iOS; SSH directo y Tailscale personal son gratuitos.
+Consulta Gratis y Pro y tu versión instalada. El servicio Host incluido con Nimote Connect gestiona las sesiones. La recuperación, las aprobaciones y Task Inbox dependen de la versión de Host, la configuración y el Agent compatible. El ordenador, el servicio y el proceso deben seguir activos. Las sesiones de Host requieren Pro. Free incluye Linux local básico en Android compatible, Git básico, clonación desde GitHub, búsqueda de contenido remoto, 10 tareas diarias del Agent integrado, LSP básico y depuración básica. Git AI, la colaboración avanzada en GitHub y los controles de depuración avanzados requieren Pro. La ruta pública gestionada de Nimote Connect requiere Pro en Android e iOS; SSH directo y Tailscale personal son gratuitos.
 
 Blink Code integra servicios de VS Code; la edición de repositorios y las extensiones documentadas dependen del entorno conectado. No se han confirmado por separado los flujos LSP y AI Agent de Blink y no se les atribuye soporte solo porque pueda abrir un IDE remoto. Sus comandos Unix locales no constituyen un entorno Linux completo. La movilidad de Mosh, la reconexión de tmux y la recuperación estructurada de Agent tienen requisitos distintos.
 
@@ -276,13 +271,12 @@ Las prioridades son valoraciones de producto del equipo de NimoteCode, no cuotas
 
 [Informar de un problema](https://github.com/mobiledevloperlab/nimote_issues/issues) · [Discord](https://discord.gg/tTxbpqYmhR) · [X](https://x.com/mobiledevlab) · [Web](https://nimotecode.com/es/)
 
-Incluye versión, dispositivo y sistema, tipo de espacio, pasos de reproducción y logs sin credenciales. Las correcciones de documentación, traducciones y ejemplos son bienvenidas mediante pull requests. Para código Host, visita [NimoteHost](https://github.com/mobiledevloperlab/nimotehost).
+Incluye versión, dispositivo y sistema, tipo de espacio, pasos de reproducción y logs sin credenciales. Las correcciones de documentación, traducciones y ejemplos son bienvenidas mediante pull requests. Para los flujos Host, consulta la [guía de Host](https://nimotecode.com/es/docs/host).
 
 ## Acerca de este repositorio
 
 **NimoteCode es una aplicación comercial de código cerrado.** Este repositorio contiene la web oficial, documentación, guías y notas de versión; no contiene el código de la aplicación.
 
-[NimoteHost](https://github.com/mobiledevloperlab/nimotehost) utiliza Apache-2.0; [Linux Presets](https://github.com/mobiledevloperlab/nimote-linux-presets/blob/master/LICENSE), MIT. Los [paquetes de código y avisos de Local Linux](https://nimotecode.com/es/docs/local-linux-source) cubren componentes de terceros. Estas licencias se aplican a sus componentes respectivos, no a la aplicación ni a todo este repositorio.
 
 <details>
 <summary>Mantener el sitio y la documentación</summary>

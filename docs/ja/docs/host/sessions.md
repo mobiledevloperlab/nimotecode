@@ -1,6 +1,6 @@
 ---
-title: "接続・ターミナル・タスク | NimoteHost"
-description: "NimoteHost：接続・ターミナル・タスクの手順と注意点。"
+title: "接続・ターミナル・タスク | Host サービス"
+description: "Host サービス：接続・ターミナル・タスクの手順と注意点。"
 ---
 
 # 接続・ターミナル・タスク

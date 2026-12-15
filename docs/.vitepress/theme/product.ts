@@ -17,7 +17,7 @@ export const product = {
     'Unlimited built-in AI Agent tasks, external ACP agents and terminal inline AI',
     'Advanced Git workflows and GitHub collaboration',
     'More than two terminal sessions',
-    'Persistent sessions with SSH and a running NimoteHost service',
+    'Persistent sessions with SSH and the running Host service bundled with Nimote Connect',
     'Host, Docker, Compose and Dev Containers on SSH hosts',
     'Advanced LSP code actions, guided installation and debugger expressions',
     'Batch SSH file operations and Sync / Cache',

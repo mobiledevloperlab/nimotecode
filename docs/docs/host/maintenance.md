@@ -1,35 +1,28 @@
 ---
-title: "Service management and updates | NimoteHost"
-description: "NimoteHost: service management and updates."
+title: "Service status and updates | Host service"
+description: "Check the Nimote Connect services and update the bundled Host service."
 ---
 
-# Service management and updates
+# Service status and updates
 
-Use the CLI on the computer running Host, under the same account you use for SSH. The examples assume the installed command is on PATH. Otherwise use the full path shown below.
-
-Run one command to confirm the service is available. For commands below, replace `nimotehost` with the full path if needed.
+Run these commands on the computer where Nimote Connect is installed, using the same user account that installed it. The `nimoteconn` CLI is installed at `~/.local/bin/nimoteconn` on macOS and Linux, and `%LOCALAPPDATA%\NimoteConnect\nimoteconn.exe` on Windows.
 
 ```sh
-"$HOME/.local/share/nimotehost/nimotehost" deploy status
+~/.local/bin/nimoteconn status
+~/.local/bin/nimoteconn host status
 ```
+
+In Windows PowerShell:
 
 ```powershell
-& "$env:LOCALAPPDATA\NimoteHost\nimotehost.exe" deploy status
+& "$env:LOCALAPPDATA\NimoteConnect\nimoteconn.exe" status
+& "$env:LOCALAPPDATA\NimoteConnect\nimoteconn.exe" host status
 ```
 
-## Check and start Host
-
-| Command | Effect |
-| --- | --- |
-| `nimotehost --version` | Show the installed CLI’s version. |
-| `nimotehost deploy status` | Check the managed installation. `"running": false` means the service is stopped. |
-| `nimotehost deploy start` | Start an already installed background service and wait until it responds. |
-| `nimotehost deploy stop` | Stop an idle background service. The command refuses to interrupt active work. |
-| `nimotehost agents` | Check which Agent tools the running Host can find. |
-| `nimotehost tools refresh` | Refresh Host’s tool discovery after changing the tool installation or configuration, without restarting sessions. |
+The first command checks the Connect service; the second checks the bundled Host service. If the CLI is on `PATH`, you can use `nimoteconn` in place of the full path.
 
 ## Update Nimote Connect
 
-Finish active Host tasks, then use the Nimote Connect update prompt in NimoteCode on supported macOS and Linux computers. For manual updates or uninstall, follow the [Nimote Connect guide](/docs/connect) and use the original installation account.
+Finish active Host work before updating. On supported macOS and Linux computers, use the Nimote Connect update action in NimoteCode. For manual installation or removal, follow the [Nimote Connect guide](/docs/connect) and use the original installation account.
 
-[Nimote Connect Releases](https://github.com/mobiledevloperlab/nimote-connect/releases) · [Overview](/docs/host)
+[Nimote Connect releases](https://github.com/mobiledevloperlab/nimote-connect/releases) · [Host service overview](/docs/host)

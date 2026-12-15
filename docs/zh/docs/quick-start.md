@@ -5,7 +5,7 @@ description: "快速开始的配置、操作步骤与界面说明。"
 
 # 快速开始
 
-在**开发主机 → 添加开发主机**选择 SSH、Nimote Connect、局域网或 Tailscale。选择机器后可在 IDE、终端或 AI 中打开它的工作区。需要持久化会话、远程任务或审批时，可设置 NimoteHost。高级功能需要兼容工具和 Pro 权益。
+在**开发主机 → 添加开发主机**选择 SSH、Nimote Connect、局域网或 Tailscale。选择机器后可在 IDE、终端或 AI 中打开它的工作区。需要持久化会话、远程任务或审批时，可设置 Host 服务。高级功能需要兼容工具和 Pro 权益。
 
 [Free 与 Pro](/zh/pro)
 
@@ -24,7 +24,7 @@ NimoteCode 2.5.0 在手机竖屏工作台新增浮动导航栏，可切换不同
 
 选择完整 IDE 后，可以打开设备文件、连接 SSH 主机、从 GitHub 打开项目，或在受支持的 Android 设备上使用 Local Linux。也可以打开示例项目体验界面。
 
-应用有四种模式：**快捷终端**用于 SSH、Linux 和命令；**AI 工作区**用于 AI 对话、Agent 和任务；**完整 IDE**用于文件、Git 和 AI 开发；**Host** 使用 NimoteHost 管理持续运行的远程任务与 Agent 会话。使用“切换模式”选择适合当前任务的界面。项目位置与模式是不同的选择：设备文件可以编辑，运行项目命令需要 SSH 或 Local Linux。
+应用有四种模式：**快捷终端**用于 SSH、Linux 和命令；**AI 工作区**用于 AI 对话、Agent 和任务；**完整 IDE**用于文件、Git 和 AI 开发；**Host** 使用 Host 服务 管理持续运行的远程任务与 Agent 会话。使用“切换模式”选择适合当前任务的界面。项目位置与模式是不同的选择：设备文件可以编辑，运行项目命令需要 SSH 或 Local Linux。
 
 <div class="doc-screenshots">
   <DocScreenshot file="startup-light.jpg" caption="欢迎页，浅色主题。" />

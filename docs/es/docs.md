@@ -15,7 +15,7 @@ En NimoteCode 2.5.0 puedes [conectar con un equipo vinculado mediante Tailscale 
 | --- | --- | --- |
 | Editar archivos en mi dispositivo | [Espacios de trabajo locales y SSH](/es/docs/ssh) | Una carpeta local permite acceder a archivos. Ejecutar comandos del proyecto requiere SSH o Local Linux. |
 | Usar un ordenador o servidor existente | [Espacios de trabajo locales y SSH](/es/docs/ssh) | Conecta por SSH para usar el proyecto y las herramientas instaladas allí. |
-| Retomar tareas remotas tras desconectarme | [Máquinas](/es/docs/host) | Instala NimoteHost en el ordenador y conecta por SSH. Los procesos gestionados pueden continuar mientras Host siga activo. |
+| Retomar tareas remotas tras desconectarme | [Máquinas](/es/docs/host) | Instala Host en el ordenador y conecta por SSH. Los procesos gestionados pueden continuar mientras Host siga activo. |
 | Ejecutar herramientas Linux en Android | [Instalar y ejecutar el primer comando](/es/docs/local-linux/getting-started) | Comprueba los requisitos antes de instalar. Solo está disponible en dispositivos Android compatibles. |
 
 Los cuatro modos de la aplicación eligen la interfaz; el espacio determina dónde están los archivos y se ejecutan los comandos. Host requiere además un servicio en el ordenador. Consulta [Inicio rápido](/es/docs/quick-start) para elegir modo.
@@ -60,7 +60,7 @@ Los cuatro modos de la aplicación eligen la interfaz; el espacio determina dón
 
 ### Máquinas
 
-En **Máquinas → Añadir máquina**, elige SSH, Nimote Connect, Red local o Tailscale. Selecciona la máquina para abrir su espacio en el IDE, el terminal o la IA. Configura NimoteHost para sesiones persistentes, tareas remotas y aprobaciones. Las funciones de NimoteHost requieren herramientas compatibles y acceso Pro. Seleccionar un equipo vinculado mediante la ruta gestionada de Nimote Connect requiere Pro en Android e iOS; SSH directo y Tailscale personal no lo requieren.
+En **Máquinas → Añadir máquina**, elige SSH, Nimote Connect, Red local o Tailscale. Selecciona la máquina para abrir su espacio en el IDE, el terminal o la IA. Configura Host para sesiones persistentes, tareas remotas y aprobaciones. Las funciones de Host requieren herramientas compatibles y acceso Pro. Seleccionar un equipo vinculado mediante la ruta gestionada de Nimote Connect requiere Pro en Android e iOS; SSH directo y Tailscale personal no lo requieren.
 
 [Máquinas](/es/docs/host) · [Instalar Nimote Connect](/es/docs/host/getting-started) · [Solucionar problemas](/es/docs/host/troubleshooting)
 

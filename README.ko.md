@@ -17,9 +17,8 @@
 </p>
 
 <p align="center">
-  <a href="https://nimotecode.com/ko/releases/2.5.0"><img src="https://img.shields.io/badge/NimoteCode-2.5.0-2563EB?style=flat-square" alt="NimoteCode 2.5.0"></a>
+  <a href="https://nimotecode.com/ko/releases/2.5.3"><img src="https://img.shields.io/badge/NimoteCode-2.5.3-2563EB?style=flat-square" alt="NimoteCode 2.5.3"></a>
   <a href="https://nimotecode.com/ko/docs"><img src="https://img.shields.io/badge/docs-online-2563EB?style=flat-square" alt="Documentation"></a>
-  <a href="https://github.com/mobiledevloperlab/nimotehost"><img src="https://img.shields.io/badge/NimoteHost-Apache--2.0-64748B?style=flat-square" alt="NimoteHost companion license: Apache-2.0"></a>
 </p>
 
 <p align="center">
@@ -27,8 +26,8 @@
   <a href="#workflow">개발 흐름</a> ·
   <a href="#workspace-modes">네 가지 모드</a> ·
   <a href="#quick-start">빠른 시작</a> ·
-  <a href="#latest-release">2.5.0 · 출시됨</a> ·
-  <a href="#nimotehost">NimoteHost</a> ·
+  <a href="#latest-release">2.5.3 · 출시됨</a> ·
+  <a href="#nimote-connect-desktop">Nimote Connect 데스크톱 컴패니언</a> ·
   <a href="https://nimotecode.com/ko/docs">문서</a> ·
   <a href="https://github.com/mobiledevloperlab/nimote_issues/issues">문제 보고</a>
 </p>
@@ -59,7 +58,7 @@ NimoteCode는 **로컬 및 SSH 프로젝트를 위한 모바일 IDE**입니다. 
 | **태블릿에서 개발하기** | 파일 트리, 검색, 분할 편집기, Markdown 및 웹 미리보기. |
 | **변경 사항 검증하기** | 프로젝트 명령과 작업 옆에서 Git 상태, 기록과 diff 확인. |
 | **AI와 협업하기** | Chat, 내장 Agent, MCP 도구와 호환 ACP Agent. |
-| **원격 작업으로 돌아오기** | 연결을 끊어도 내 컴퓨터에서 유지되는 NimoteHost 관리 세션. |
+| **원격 작업으로 돌아오기** | 연결을 끊어도 내 컴퓨터에서 유지되는 Host 서비스 관리 세션. |
 | **Android에서 로컬 개발하기** | root 없이 PRoot 기반 Ubuntu, Bash, Git, SSH 사용. |
 
 <a id="workspace-modes"></a>
@@ -93,11 +92,11 @@ NimoteCode는 **로컬 및 SSH 프로젝트를 위한 모바일 IDE**입니다. 
   <tr>
     <td valign="top"><strong>Host</strong></td>
     <td valign="top">컴퓨터에서 실행 중인 작업으로 복귀.</td>
-    <td valign="top">NimoteHost 관리 터미널, 호환 Agent, 작업과 검증 기록.</td>
+    <td valign="top"> 관리 터미널, 호환 Agent, 작업과 검증 기록.</td>
   </tr>
 </table>
 
-**IDE, Terminal, AI를 전환해도 프로젝트와 파일 탐색기 상태가 유지됩니다. Host는 NimoteHost 관리 세션에 연결합니다.** IDE에서 문제를 살펴보고, Terminal에서 검사하고, AI에 변경을 맡긴 뒤 Host에서 원격 작업을 이어가세요.
+**IDE, Terminal, AI를 전환해도 프로젝트와 파일 탐색기 상태가 유지됩니다. Host는 Host 서비스가 관리하는 세션에 연결합니다.** IDE에서 문제를 살펴보고, Terminal에서 검사하고, AI에 변경을 맡긴 뒤 Host에서 원격 작업을 이어가세요.
 
 SSH 접속부터 편집, Git 검토, Agent 실행과 세션 복구까지 이어지는 개발 흐름입니다. SSH의 Docker와 Compose, Dev Container, 언어 서비스, 디버깅과 맞춤 플러그인으로 확장할 수 있습니다.
 
@@ -132,7 +131,7 @@ SSH 프로젝트를 열고, 코드를 살펴보고, Agent와 협업한 뒤 호�
 
 <sub>ADB로 캡처한 NimoteCode 2.4.1 Android 실제 화면입니다. 클릭하면 원본을 볼 수 있습니다.</sub>
 
-잠시 자리를 비워야 하나요? [Host 모드](#nimotehost)에서 컴퓨터의 NimoteHost 관리 호환 세션으로 돌아올 수 있습니다.
+잠시 자리를 비워야 하나요? [Host 모드](#nimote-connect-desktop)에서 컴퓨터에서 Host 서비스가 관리하는 호환 세션으로 돌아올 수 있습니다.
 
 <a id="quick-start"></a>
 
@@ -151,34 +150,30 @@ SSH 프로젝트를 열고, 코드를 살펴보고, Agent와 협업한 뒤 호�
 | **로컬** | 기기에서 파일 탐색 및 편집. | 열 수 있는 폴더. 시스템이 허용한 외부 폴더는 도구 사용에 제한이 있습니다. |
 | **SSH** | Linux, macOS 또는 Windows 호스트. | 접근 가능한 SSH 서버, 프로젝트와 설치된 개발 도구. |
 | **Android Local Linux** | Android의 Ubuntu. 앱 로컬 프로젝트를 `/mnt/local`로 공유. | 지원되는 Android 8+ ARM64 / x86_64 기기. |
-| **Host** | NimoteHost가 관리하는 내 컴퓨터. | SSH와 실행 중인 호환 NimoteHost. |
+| **Host** | Host 서비스가 관리하는 내 컴퓨터. | SSH와 실행 중인 호환 Host 서비스. |
 
 iPhone과 iPad에서는 Local Linux를 사용할 수 없으며 SSH 호스트에서 개발 명령을 실행할 수 있습니다. Git, LSP, 디버깅, Tasks, 파일 감시와 Agent에는 네이티브 파일 경로가 필요합니다. 기능은 환경, 설치된 도구와 앱 이용 권한에 따라 달라집니다.
 
 <a id="latest-release"></a>
 
-## NimoteCode 2.5.0 · 출시됨
+## NimoteCode 2.5.3 · 출시됨
 
-- 개인 Tailscale로 페어링된 컴퓨터에 연결하거나 Pro의 Nimote Connect 경로를 사용하세요.
-- Pro에서 지속 tmux 세션과 터미널 내 AI를 사용하고 SSH로 NimoteHost와 Nimote Connect를 설치하거나 업데이트하세요.
-- SSH 재연결과 터미널 분할, 입력, 스크롤, 복사를 개선했습니다.
-- 휴대전화와 태블릿 레이아웃, 편집기 접기, 검색 강조, Git 파일 기록과 원격 파일 처리를 개선했습니다.
-- 내장 Codex의 속도와 안정성을 개선하고 Android 로컬 Linux 개발 도구 모음을 지원합니다.
-- Free에는 기본 Git(가져오기, 푸시, 풀, 브랜치 전환), 프로젝트 검색, 하루 10회의 내장 Agent 작업, 기본 LSP와 디버깅, 활성 터미널 2개, 기본 로컬 Linux가 포함됩니다. Pro에서는 무제한 Agent 작업, 터미널 내 AI, 고급 Git 및 GitHub 워크플로, Host, Docker 및 Dev Containers, 고급 언어 및 디버그 작업, SSH 일괄 전송을 사용할 수 있습니다.
+- 여러 AI 계정, 지원되는 에이전트 로그인, Pi Coding Agent, 사용자 지정 ACP 및 Pi 에이전트를 지원합니다. Host 모드 옵션은 Nimote Connect 패키지와 컴퓨터의 설정에 따라 달라집니다.
+- 로컬 또는 SSH 작업 공간을 다시 열면 탭, 활성 파일, 커서와 스크롤 위치를 복원합니다.
+- 기존 인코딩 파일을 열고 저장할 수 있으며 문자 손실을 방지합니다.
+- 머신 즐겨찾기와 저장된 명령 검색을 추가하고 에이전트 조작, Markdown, 모바일 레이아웃을 개선했습니다.
 
-[2.5.0 전체 릴리스 노트 읽기](https://nimotecode.com/ko/releases/2.5.0) · [이전 릴리스 2.4.1](https://nimotecode.com/ko/releases/2.4.1)
+[2.5.3 전체 릴리스 노트 읽기](https://nimotecode.com/ko/releases/2.5.3) · [이전 릴리스 2.5.1](https://nimotecode.com/ko/releases/2.5.1)
 
-<a id="nimotehost"></a>
+<a id="nimote-connect-desktop"></a>
 
-## NimoteHost: 앱을 떠나도 작업은 계속
+## Nimote Connect 데스크톱 컴패니언
 
-Linux, macOS, Windows용 선택형 자체 호스팅 서비스입니다. 휴대폰 연결을 끊은 뒤 SSH로 컴퓨터의 터미널이나 호환 **Codex, Claude Code, OpenCode** 대화에 돌아갈 수 있습니다.
+Nimote Connect는 컴퓨터를 페어링하고 SSH 서버에 대한 선택적 공개 접속을 켜는 컴퓨터용 컴패니언입니다. 패키지에는 `nimoteconn` CLI와 Connect 및 Host 서비스가 포함됩니다. Host 서비스는 SSH를 통해 관리형 터미널, 작업, 호환 에이전트 세션을 지원합니다.
 
-Host 기능에 따라 도구 출력, 승인, 작업과 검증 결과를 확인하세요. CLI나 데스크톱 관리자를 선택하거나 전체 **Apache-2.0 소스**를 직접 빌드하고 확장할 수 있습니다.
+`nimoteconn`으로 서비스 상태를 확인하고 원격 접속을 켜거나 끄며 진단 정보를 만들 수 있습니다. 데스크톱 GUI는 해당 릴리스에 호환 패키지가 명시된 경우에만 포함됩니다. 현재 공개된 Windows 패키지는 CLI만 제공합니다. Android와 iOS의 관리형 공개 경로 및 앱 내 Host 세션에는 Pro가 필요합니다. 직접 SSH와 개인 Tailscale은 계속 무료입니다.
 
-컴퓨터의 OS와 CPU에 맞는 호환 패키지를 실행하고 NimoteCode 2.4.1 이상의 **Host → SSH connections**로 연결하세요. Host 또는 OS를 재시작하면 프로세스가 중단됩니다. Agent 설치와 인증은 별도로 필요하며 일반 SSH 작업 공간은 Host 없이 사용할 수 있습니다.
-
-[설치 가이드](https://nimotecode.com/ko/docs/host/getting-started) · [소스](https://github.com/mobiledevloperlab/nimotehost) · [Nimote Connect Releases](https://github.com/mobiledevloperlab/nimote-connect/releases)
+[설치 안내](https://nimotecode.com/ko/docs/connect) · [Host 안내](https://nimotecode.com/ko/docs/host) · [Nimote Connect 릴리스](https://github.com/mobiledevloperlab/nimote-connect/releases)
 
 ## 원하는 도구와 제공자로 AI 사용하기
 
@@ -224,7 +219,7 @@ NimoteCode 팀이 공개 문서로 정리한 위 UTC 시각 기준의 자료이�
 
 ### 사용 조건과 비교 해석
 
-계정 권한은 Free 및 Pro 안내와 설치한 버전에서 확인하세요. Nimote Connect에 포함된 NimoteHost 서비스가 세션을 관리합니다. 복원, 승인, Task Inbox는 Host 버전, 설정 및 Agent 호환성에 따라 달라집니다. 컴퓨터, 서비스와 관리 프로세스는 계속 실행되어야 합니다. Host 세션에는 Pro가 필요합니다. Free에는 지원되는 Android 기기의 기본 로컬 Linux, 기본 Git, GitHub 복제, 원격 내용 검색, 하루 10회의 내장 Agent 작업, 기본 LSP와 기본 디버깅이 포함됩니다. Git AI, 고급 GitHub 협업 및 고급 디버깅 기능에는 Pro가 필요합니다. Android 및 iOS에서 Nimote Connect 관리 공용 경로를 사용하려면 Pro가 필요합니다. 직접 SSH와 개인 Tailscale은 무료입니다.
+계정 권한은 Free 및 Pro 안내와 설치한 버전에서 확인하세요. Nimote Connect에 포함된 Host 서비스가 세션을 관리합니다. 복원, 승인, Task Inbox는 Host 버전, 설정 및 Agent 호환성에 따라 달라집니다. 컴퓨터, 서비스와 관리 프로세스는 계속 실행되어야 합니다. Host 세션에는 Pro가 필요합니다. Free에는 지원되는 Android 기기의 기본 로컬 Linux, 기본 Git, GitHub 복제, 원격 내용 검색, 하루 10회의 내장 Agent 작업, 기본 LSP와 기본 디버깅이 포함됩니다. Git AI, 고급 GitHub 협업 및 고급 디버깅 기능에는 Pro가 필요합니다. Android 및 iOS에서 Nimote Connect 관리 공용 경로를 사용하려면 Pro가 필요합니다. 직접 SSH와 개인 Tailscale은 무료입니다.
 
 Blink Code는 VS Code 서비스를 통합합니다. 문서에 명시된 저장소 편집과 확장은 연결된 환경에 의존합니다. Blink의 LSP와 AI Agent 작업 흐름은 개별 확인되지 않아 원격 IDE를 열 수 있다는 이유만으로 지원으로 계산하지 않습니다. 로컬 Unix 명령 도구는 완전한 Linux 환경이 아닙니다. Mosh 로밍, tmux 재접속, 구조화된 Agent 세션 복원은 각각 조건이 다릅니다.
 
@@ -241,7 +236,7 @@ Replit은 모바일 프로젝트 편집, Git 패널과 Agent 작업 검토를 �
 | 휴대전화와 컴퓨터 연결 | SSH | SSH + Host 작업 공간 |
 | 프로젝트 코드 읽기 | 주로 터미널 도구나 별도 편집기 | 내장 그래픽 편집기 |
 | 편집 및 변경 검토 | Git CLI 또는 다른 도구 | 편집기 + Git Diff |
-| 앱을 떠난 뒤에도 실행 | tmux·Mosh 등의 호스트 설정 | Host가 관리하는 작업과 세션 |
+| 앱을 떠난 뒤에도 실행 | tmux·Mosh 등의 호스트 설정 | HostHost 서비스가 관리하는 작업과 세션 |
 | AI 결과 다시 확인 | CLI를 다시 열거나 세션 재접속 | 호환 Agent의 구조화된 대화 복원 |
 | Agent 승인 처리 | 사용하는 CLI에 의존 | Host에서 호환 승인 통합 표시 |
 | 처리가 필요한 작업 찾기 | 로그나 세션 수동 확인 | Task Inbox |
@@ -276,13 +271,12 @@ SSH 표는 일반적인 터미널 중심 구성이며 Blink Shell이나 Termius�
 
 [버그 및 기능 요청](https://github.com/mobiledevloperlab/nimote_issues/issues) · [Discord](https://discord.gg/tTxbpqYmhR) · [X](https://x.com/mobiledevlab) · [공식 웹사이트](https://nimotecode.com/ko/)
 
-앱 버전, 기기와 OS, 작업 공간 유형, 재현 단계, 인증 정보를 제거한 로그를 함께 알려주세요. 문서 수정, 번역과 예제는 Pull Request로 기여할 수 있습니다. Host 코드 기여는 [NimoteHost](https://github.com/mobiledevloperlab/nimotehost)로 보내주세요.
+앱 버전, 기기와 OS, 작업 공간 유형, 재현 단계, 인증 정보를 제거한 로그를 함께 알려주세요. 문서 수정, 번역과 예제는 Pull Request로 기여할 수 있습니다. Host 워크플로는 [Host 안내](https://nimotecode.com/ko/docs/host)를 참고하세요.
 
 ## 이 저장소에 대하여
 
 **NimoteCode는 상용 비공개 소스 앱입니다.** 이 저장소에는 공식 웹사이트, 문서, 가이드와 릴리스 노트가 있으며 앱 소스는 포함되지 않습니다.
 
-[NimoteHost](https://github.com/mobiledevloperlab/nimotehost)는 Apache-2.0, [Linux Presets](https://github.com/mobiledevloperlab/nimote-linux-presets/blob/master/LICENSE)는 MIT입니다. [Local Linux 소스와 라이선스 고지](https://nimotecode.com/ko/docs/local-linux-source)는 타사 구성 요소에 적용됩니다. 각 라이선스는 해당 구성 요소에 적용되며 앱이나 저장소 전체에 적용되지 않습니다.
 
 <details>
 <summary>웹사이트와 문서 유지 관리</summary>

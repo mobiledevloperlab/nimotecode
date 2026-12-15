@@ -1,47 +1,47 @@
 export const latestRelease = {
-  "version": "2.5.0",
-  "isoDate": "2026-11-29",
+  "version": "2.5.3",
+  "isoDate": "2026-12-15",
   "date": {
-    "en": "November 29, 2026",
-    "zh": "2026 年 11 月 29 日",
-    "es": "29 de noviembre de 2026",
-    "ja": "2026 年 11 月 29 日",
-    "ko": "2026년 11월 29일"
+    "en": "December 15, 2026",
+    "zh": "2026 年 12 月 15 日",
+    "es": "15 de diciembre de 2026",
+    "ja": "2026 年 12 月 15 日",
+    "ko": "2026년 12월 15일"
   },
   "homeSummary": {
-    "en": "Pro Connect routes, paired SSH, and persistent terminals",
-    "zh": "Pro 公网路径、配对 SSH 与持久终端",
-    "es": "Rutas Pro de Connect, SSH vinculado y terminales persistentes",
-    "ja": "Pro Connect 経路、ペアリング済み SSH、永続ターミナル",
-    "ko": "Pro Connect 경로, 페어링 SSH, 지속 터미널"
+    "en": "More coding agents, restored workspaces, and legacy encoding support",
+    "zh": "更多编程 Agent、工作区恢复与旧编码支持",
+    "es": "Más agentes de programación, espacios restaurados y codificaciones antiguas",
+    "ja": "コーディング Agent の拡充、ワークスペース復元、従来の文字コード対応",
+    "ko": "코딩 에이전트 확장, 작업 공간 복원, 기존 인코딩 지원"
   },
-  "build": "69",
+  "build": "73",
   "newCount": 6,
   "highlights": {
     "en": [
-      "Paired computers through Tailscale or Pro Nimote Connect routes.",
-      "Pro persistent SSH terminals and inline terminal AI.",
-      "More free access, editor, search, and workbench improvements."
+      "Use multiple AI accounts, supported agent sign-in, Pi Coding Agent, and custom ACP or Pi agents.",
+      "Reopen local or SSH workspaces with tabs, cursor, and scroll position restored.",
+      "Open and save legacy encodings; improved agent controls, terminal commands, and phone layouts."
     ],
     "zh": [
-      "通过 Tailscale 或 Pro Nimote Connect 路径连接已配对电脑。",
-      "Pro 持久 SSH 终端与终端内嵌 AI。",
-      "更多免费权益，以及编辑器、搜索和工作台改进。"
+      "支持多个 AI 账号、Agent 登录、Pi Coding Agent，以及自定义 ACP 或 Pi Agent。",
+      "重新打开本地或 SSH 工作区时恢复标签、光标和滚动位置。",
+      "支持旧编码文件；改进 Agent 操作、终端命令管理和手机布局。"
     ],
     "es": [
-      "Equipos vinculados mediante Tailscale o rutas Pro de Nimote Connect.",
-      "Terminales SSH persistentes e IA integrada en el terminal con Pro.",
-      "Más acceso gratuito y mejoras en editor, búsqueda y espacio de trabajo."
+      "Varias cuentas de IA, inicio de sesión de agentes, Pi Coding Agent y agentes ACP o Pi personalizados.",
+      "Reabre espacios locales o SSH con pestañas, cursor y desplazamiento restaurados.",
+      "Compatibilidad con codificaciones antiguas y mejoras en agentes, comandos y diseño móvil."
     ],
     "ja": [
-      "Tailscale または Pro Nimote Connect 経路でペアリング済み PC に接続。",
-      "Pro の永続 SSH ターミナルとターミナル内 AI。",
-      "無料アクセスの拡大と、エディター・検索・ワークベンチの改善。"
+      "複数 AI アカウント、Agent ログイン、Pi Coding Agent、カスタム ACP / Pi Agent に対応。",
+      "ローカルまたは SSH ワークスペースを開き直すとタブ、カーソル、スクロール位置を復元。",
+      "従来の文字コードに対応し、Agent 操作、コマンド管理、モバイル表示を改善。"
     ],
     "ko": [
-      "Tailscale 또는 Pro Nimote Connect 경로로 페어링된 컴퓨터 연결.",
-      "Pro 지속 SSH 터미널과 터미널 내 AI.",
-      "더 많은 무료 기능과 편집기, 검색, 작업 공간 개선."
+      "여러 AI 계정, 에이전트 로그인, Pi Coding Agent, 사용자 지정 ACP 또는 Pi 에이전트 지원.",
+      "로컬 또는 SSH 작업 공간을 다시 열면 탭, 커서, 스크롤 위치 복원.",
+      "기존 인코딩 지원과 에이전트 조작, 명령 검색, 모바일 레이아웃 개선."
     ]
   }
 } as const

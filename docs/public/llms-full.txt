@@ -7,14 +7,14 @@
 - IDE mode opens local files or a remote project with a code editor and Git change review. In SSH workspaces, code and commands run using the host's tools and the connected account's permissions.
 - Terminal mode provides interactive access to the selected environment. Local files alone do not provide a Linux shell, compiler, or project runtime. Android Local Linux offers rootless Ubuntu on supported Android devices. iPhone and iPad do not include Android Local Linux.
 - AI mode offers optional AI Chat and Agent workflows. The built-in AI uses your own supported provider and API key. The provider bills model usage separately. NimoteCode does not include model credits. Compatible external ACP agents need their own runtime setup and credentials. Claude Code and Codex CLI may run over SSH if installed and authenticated on the host.
-- Host mode connects to a running compatible NimoteHost service for host-side workflows such as terminal and Agent sessions and tasks. Using it from a compatible NimoteCode release requires Pro access. Standard SSH remains available without a NimoteHost service.
+- Host mode connects to the compatible Host service installed by Nimote Connect for workflows such as terminal and Agent sessions and tasks. Using it from a compatible NimoteCode release requires Pro access. Standard SSH remains available without Host.
 - Language services and debugging depend on compatible configured language servers and debug adapters. Docker, Compose and Dev Containers depend on a compatible SSH host and Pro access.
 
 ## Companion products and availability
 
-- NimoteCode is the mobile client. The current stable release is 2.5.0, published November 29, 2026. Download it through [the official stores](https://nimotecode.com/download). The [release archive](https://nimotecode.com/releases/) lists published mobile releases.
+- NimoteCode is the mobile client. The current stable release is 2.5.3, published December 15, 2026. Download it through [the official stores](https://nimotecode.com/download). The [release archive](https://nimotecode.com/releases/) lists published mobile releases.
 - The app requires Android 7.0+, iOS 15.6+ or iPadOS 15.6+. Android Local Linux has a narrower requirement: Android 8+ on a 64-bit ARM64 or x86_64 device. Local editing does not need a computer; running project commands needs supported Android Local Linux or an SSH host.
-- NimoteHost Community is an Apache-2.0 project with standalone CLI or desktop packages for Linux, macOS and Windows. See [NimoteHost documentation](https://nimotecode.com/docs/host) and [source and releases](https://github.com/mobiledevloperlab/nimotehost).
+- Nimote Connect provides the `nimoteconn` CLI and companion services. Public Windows packages are CLI-only; desktop GUI availability depends on the release. See [Nimote Connect setup](https://nimotecode.com/docs/connect).
 - Nimote Connect pairs computers and provides a managed route to a computer's SSH server. Stable CLI packages for macOS, Linux, and Windows are free to install. Managed Connect routing in NimoteCode requires Pro on Android and iOS and a paired computer with remote access enabled. Direct SSH to a reachable address, including a personal Tailscale address, works independently of Connect. See the [Nimote Connect overview](https://nimotecode.com/connect) and [Connect downloads and setup](https://nimotecode.com/docs/connect).
 
 ## Plans and trial

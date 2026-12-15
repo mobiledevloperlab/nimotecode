@@ -21,7 +21,7 @@ description: "계정 및 구독 설정, 사용 절차 및 화면 안내."
 
 Free는 가져오기, 푸시, 풀, 브랜치 생성과 전환 등 기본 Git, GitHub 복제와 기본 디버깅을 지원합니다. Free에는 원격 내용 검색, 최대 2개의 활성 터미널, 기본 로컬 Linux, 하루 10회의 내장 Agent 작업도 포함됩니다. 브랜치 이름 변경·삭제, 스태시, 수동 병합·리베이스, Git AI, 고급 GitHub 협업, Docker와 Dev Containers, 디버거 표현식 평가와 감시, 무제한 내장 Agent 작업, 터미널 내 AI, 3개 이상의 터미널, 로컬 Linux 개발 도구 관리, Host 세션에는 Pro가 필요합니다. 호환 도구와 권한에 따라 이용할 수 있습니다.
 
-NimoteHost, 지속 원격 터미널 및 기기 간 AI 세션 인계에는 체험판 또는 Early Access를 포함한 유효한 Pro 권한이 필요합니다.
+Host 서비스, 지속 원격 터미널 및 기기 간 AI 세션 인계에는 체험판 또는 Early Access를 포함한 유효한 Pro 권한이 필요합니다.
 
 Android와 iOS에서 Nimote Connect 관리형 인터넷 연결을 사용하려면 Pro와 원격 접근을 활성화한 페어링 기기가 필요합니다. 직접 SSH와 개인 Tailscale은 별도로 이용할 수 있습니다.
 

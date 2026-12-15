@@ -21,7 +21,7 @@ description: "账户与订阅的配置、操作步骤与界面说明。"
 
 免费版包含基础 Git（包括获取、推送、拉取、新建及切换分支）、GitHub 克隆和基础调试。Free 还包含远程内容搜索、最多两个活动终端、基础 Local Linux，以及每天 10 次内置 Agent 任务。重命名和删除分支、Stash、手动合并和变基、Git AI、GitHub 高级协作、Docker 与 Dev Containers、调试表达式求值和监视、不限次内置 Agent 任务、终端内嵌 AI、两个以上终端、Local Linux 开发工具管理及 Host 会话需要 Pro。实际能力取决于工具兼容性和权限。
 
-NimoteHost、持久化远程终端与 AI 会话跨设备接管需要有效的 Pro 权益，包括有效试用和 Early Access。
+Host 服务、持久化远程终端与 AI 会话跨设备接管需要有效的 Pro 权益，包括有效试用和 Early Access。
 
 在 Android 和 iOS 上使用 Nimote Connect 托管公网连接，需要 Pro，并且目标电脑已绑定并开启公网访问。普通 SSH 和个人 Tailscale 可独立使用。
 

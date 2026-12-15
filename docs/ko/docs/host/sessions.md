@@ -1,6 +1,6 @@
 ---
-title: "연결, 터미널 및 작업 | NimoteHost"
-description: "NimoteHost 연결, 터미널 및 작업 안내 및 절차."
+title: "연결, 터미널 및 작업 | Host 서비스"
+description: "Host 서비스 연결, 터미널 및 작업 안내 및 절차."
 ---
 
 # 연결, 터미널 및 작업

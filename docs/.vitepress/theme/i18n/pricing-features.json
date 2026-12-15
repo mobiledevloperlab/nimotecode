@@ -36,7 +36,7 @@
         {
           "id": "host",
           "name": "Nimote Connect & Host",
-          "description": "Connect through Nimote Connect's managed public route, then keep managed terminals, tasks, and compatible Agent sessions running with the bundled NimoteHost service. The managed route and Host sessions require Pro."
+          "description": "Connect through Nimote Connect's managed public route, then keep managed terminals, tasks, and compatible Agent sessions running with the bundled Host service. The managed route and Host sessions require Pro."
         },
         {
           "id": "agent",

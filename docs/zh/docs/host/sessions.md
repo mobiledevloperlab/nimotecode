@@ -1,6 +1,6 @@
 ---
-title: "连接、终端与任务 | NimoteHost"
-description: "NimoteHost 连接、终端与任务说明与操作步骤。"
+title: "连接、终端与任务 | Host 服务"
+description: "Host 服务 连接、终端与任务说明与操作步骤。"
 ---
 
 # 连接、终端与任务

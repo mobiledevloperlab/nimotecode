@@ -8,11 +8,11 @@ description: プロジェクトをスマートフォンで開き、開発用コ�
 <div class="product-reference">
 
 <details>
-<summary>2.5.0 の新機能</summary>
+<summary>2.5.3 の新機能</summary>
 
-NimoteCode 2.5.0 では、[個人用 Tailscale でペアリング済みの PC に接続](/ja/docs/ssh#paired-computers)するか [Pro の Nimote Connect 経路](/ja/docs/connect)を利用でき、[tmux で SSH ターミナルを再開](/ja/docs/terminal#persistent-ssh-terminal)、[SSH で NimoteHost をセットアップ](/ja/docs/host/getting-started#install-over-ssh)もできます。
+NimoteCode 2.5.3 は複数の AI アカウント、対応 Agent ログイン、Pi Coding Agent、カスタム ACP / Pi Agent に対応します。最近のローカルまたは SSH ワークスペースをエディター状態とともに再開し、従来の文字コードのファイルを安全に開いて保存できます。
 
-[2.5.0 の新機能](/ja/releases/2.5.0)
+[2.5.3 の新機能](/ja/releases/2.5.3)
 
 </details>
 

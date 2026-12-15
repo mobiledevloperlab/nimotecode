@@ -8,7 +8,7 @@ lastUpdated: "2026-12-02"
 
 ## Choose the right setup
 
-The current stable release is **NimoteCode 2.5.0**, published November 29, 2026. Install the mobile app first, then choose where the project and its command-line tools will run.
+The current stable release is **NimoteCode 2.5.3**, published December 15, 2026. Install the mobile app first, then choose where the project and its command-line tools will run.
 
 | Platform | Minimum requirement | What runs on the device |
 | --- | --- | --- |
@@ -30,12 +30,12 @@ Free includes local and SSH workspaces, basic Git, up to two active terminals, b
 
 AI is BYOK: add your own provider credentials or a reachable compatible endpoint such as Ollama. Provider usage is billed separately, no model credits are included, and NimoteCode does not bundle a phone-local AI model.
 
-Review [2.5.0 release notes](/releases/2.5.0), [all releases](/releases/), or the [official GitHub release assets and checksums](https://github.com/mobiledevloperlab/nimotecode/releases/tag/v2.5.0) before installing outside an app store.
+Review [2.5.3 release notes](/releases/2.5.3), [all releases](/releases/), or the [official GitHub release assets and checksums](https://github.com/mobiledevloperlab/nimotecode/releases/tag/v2.5.3) before installing outside an app store.
 
 <div class="download-page">
 <section style="margin-top: var(--nimote-space-10)">
   <div class="download-page__section-heading">
-    <div><h2>Desktop companion</h2><p>Install Nimote Connect on the computer you want to reach. It includes NimoteHost.</p></div>
+    <div><h2>Desktop companion</h2><p>Install Nimote Connect on the computer you want to reach. It includes .</p></div>
     <a class="download-page__releases" href="/docs/connect">Setup guide <span aria-hidden="true">↗</span></a>
   </div>
   <div class="download-page__platforms" style="grid-template-columns: 1fr">

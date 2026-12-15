@@ -32,7 +32,7 @@ NimoteCode lets developers open device files, work on a supported Android Local 
 - 发布记录：<https://nimotecode.com/releases/>
 - NimoteCode GitHub：<https://github.com/mobiledevloperlab/nimotecode>
 - Nimote Connect GitHub Releases：<https://github.com/mobiledevloperlab/nimote-connect/releases>
-- NimoteHost 源码：<https://github.com/mobiledevloperlab/nimotehost>
+- Host 安装指南：<https://nimotecode.com/docs/host>
 - 支持：<https://nimotecode.com/support>；私密联系：support@nimotecode.com
 
 ## 可复用产品截图

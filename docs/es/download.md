@@ -8,7 +8,7 @@ lastUpdated: "2026-12-02"
 
 ## Elige la configuración adecuada
 
-La versión estable actual es **NimoteCode 2.5.0**, publicada el 29 de noviembre de 2026. Instala primero la app móvil y decide dónde se ejecutarán el proyecto y sus herramientas de línea de comandos.
+La versión estable actual es **NimoteCode 2.5.3**, publicada el 15 de diciembre de 2026. Instala primero la app móvil y decide dónde se ejecutarán el proyecto y sus herramientas de línea de comandos.
 
 | Plataforma | Requisito mínimo | Qué funciona en el dispositivo |
 | --- | --- | --- |
@@ -30,12 +30,12 @@ Free incluye espacios locales y SSH, Git básico, dos terminales activos, LSP y 
 
 La IA usa BYOK: configura tus credenciales o un endpoint compatible accesible, como Ollama. El proveedor cobra el uso por separado; no se incluyen créditos de modelos ni un modelo de IA local para el teléfono.
 
-Consulta las [notas de 2.5.0](/es/releases/2.5.0), [todas las versiones](/es/releases/) y los [activos oficiales y sumas de verificación en GitHub](https://github.com/mobiledevloperlab/nimotecode/releases/tag/v2.5.0).
+Consulta las [notas de 2.5.3](/es/releases/2.5.3), [todas las versiones](/es/releases/) y los [activos oficiales y sumas de verificación en GitHub](https://github.com/mobiledevloperlab/nimotecode/releases/tag/v2.5.3).
 
 <div class="download-page">
 <section style="margin-top: var(--nimote-space-10)">
   <div class="download-page__section-heading">
-    <div><h2>Componente de escritorio</h2><p>Instala Nimote Connect en el ordenador que quieras alcanzar. Incluye NimoteHost.</p></div>
+    <div><h2>Componente de escritorio</h2><p>Instala Nimote Connect en el ordenador que quieras alcanzar. Incluye Host.</p></div>
     <a class="download-page__releases" href="/es/docs/connect">Guía de instalación <span aria-hidden="true">↗</span></a>
   </div>
   <div class="download-page__platforms" style="grid-template-columns: 1fr">

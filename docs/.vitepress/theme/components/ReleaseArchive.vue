@@ -5,7 +5,7 @@ import { latestRelease } from '../data/releases'
 
 type Release = {
   version: string
-  date: { en: string; zh: string; es?: string; ja?: string; ko?: string }
+  date?: { en: string; zh: string; es?: string; ja?: string; ko?: string }
   build?: string
   level?: { en: string; zh: string; es?: string; ja?: string; ko?: string }
   summary?: { en: string; zh: string; es?: string; ja?: string; ko?: string }
@@ -13,6 +13,8 @@ type Release = {
 
 const releases: Release[] = [
   { version: latestRelease.version, date: latestRelease.date, build: latestRelease.build, summary: latestRelease.homeSummary },
+  { version: '2.5.1', build: '70', summary: { en: 'Multi-distribution Android Local Linux and LAN SSH', zh: '多发行版 Android Local Linux 与局域网 SSH', es: 'Linux local multidistribución y SSH por LAN en Android', ja: 'Android の複数ディストリビューションと LAN SSH', ko: 'Android 다중 배포판 Local Linux 및 LAN SSH' } },
+  { version: '2.5.0', date: { en: 'November 29, 2026', zh: '2026 年 11 月 29 日', es: '29 de noviembre de 2026', ja: '2026 年 11 月 29 日', ko: '2026년 11월 29일' }, build: '69', summary: { en: 'Paired SSH, persistent terminals, and Nimote Connect setup', zh: '配对 SSH、持久终端与 Nimote Connect 安装', es: 'SSH vinculado, terminales persistentes y configuración de Nimote Connect', ja: 'ペアリング SSH、永続ターミナル、Nimote Connect の設定', ko: '페어링 SSH, 지속 터미널, Nimote Connect 설정' } },
   { version: '2.4.1', date: { "en": "November 19, 2026", "zh": "2026 年 11 月 19 日", "es": "19 de noviembre de 2026", "ja": "2026 年 11 月 19 日", "ko": "2026년 11월 19일" }, build: '66', summary: { "en": "Host sessions, file transfers, and project tasks", "zh": "Host 会话、文件传输与项目任务", "es": "Sesiones Host, transferencias y tareas de proyecto", "ja": "Host セッション、ファイル転送、プロジェクトタスク", "ko": "Host 세션, 파일 전송 및 프로젝트 작업" } },
   { version: '2.3.0', date: {"en": "November 7, 2026", "zh": "2026 年 11 月 7 日", "es": "7 de noviembre de 2026", "ja": "2026 年 11 月 7 日", "ko": "2026년 11월 7일"}, build: '62', summary: {"en": "Workspace modes, Windows SSH, Docker and Dev Containers", "zh": "工作区模式、Windows SSH、Docker 与 Dev Containers", "es": "Modos de trabajo, Windows SSH, Docker y Dev Containers", "ja": "ワークスペースモード、Windows SSH、Docker と Dev Containers", "ko": "작업 공간 모드, Windows SSH, Docker와 Dev Containers"} },
   { version: '2.2.0', date: { en: 'November 2, 2026', zh: '2026 年 11 月 2 日', es: '2 de noviembre de 2026', ja: '2026 年 11 月 2 日', ko: '2026년 11월 2일' }, build: '60', level: { en: 'Update', zh: '更新', es: 'Actualización', ja: 'アップデート', ko: '업데이트' }, summary: { en: 'Native GitHub workflows, more reliable search, and experimental Android Local Linux toolkits.', zh: '原生 GitHub 工作流、更可靠的搜索与实验性 Android Local Linux 工具包。', es: 'Flujos nativos de GitHub, búsqueda más fiable y herramientas experimentales de Android Local Linux.', ja: 'ネイティブ GitHub ワークフロー、より安定した検索、実験的な Android Local Linux ツールキット。', ko: '네이티브 GitHub 워크플로, 더 안정적인 검색, 실험적인 Android Local Linux 도구 키트.' } },
@@ -97,7 +99,7 @@ const localized = (values: Record<string, string | undefined>) => values[locale.
       <li v-for="release in archived" :key="release.version">
         <a :href="urlFor(release)">
           <strong>{{ release.version }}</strong>
-          <span>{{ localized(release.date) }}<template v-if="release.build"> · {{ copy.build }} {{ release.build }}</template><template v-if="release.level"> · <mark class="release-level">{{ localized(release.level) }}</mark></template></span>
+          <span><template v-if="release.date">{{ localized(release.date) }}</template><template v-if="release.build"><template v-if="release.date"> · </template>{{ copy.build }} {{ release.build }}</template><template v-if="release.level"> · <mark class="release-level">{{ localized(release.level) }}</mark></template></span>
           <em v-if="release.summary" class="release-list-summary">{{ localized(release.summary) }}</em>
           <b aria-hidden="true">→</b>
         </a>

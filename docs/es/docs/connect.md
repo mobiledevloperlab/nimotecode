@@ -5,7 +5,7 @@ description: "Paquetes compatibles, instalación de GUI y CLI, acceso remoto y a
 
 # Instalar Nimote Connect
 
-Nimote Connect proporciona una ruta de red gestionada al servidor SSH del ordenador. Instálalo cuando quieras seleccionar ese equipo vinculado mediante la ruta gestionada en la lista **Connect / Tailscale** de NimoteCode. Si ya tienes una dirección SSH accesible, incluida tu propia IP de Tailscale o nombre MagicDNS, puedes usar SSH directamente sin Connect. NimoteHost funciona por separado y ofrece funciones avanzadas a través de SSH autenticado.
+Nimote Connect proporciona una ruta de red gestionada al servidor SSH del ordenador. Instálalo cuando quieras seleccionar ese equipo vinculado mediante la ruta gestionada en la lista **Connect / Tailscale** de NimoteCode. Si ya tienes una dirección SSH accesible, incluida tu propia IP de Tailscale o nombre MagicDNS, puedes usar SSH directamente sin Connect. Host funciona por separado y ofrece funciones avanzadas a través de SSH autenticado.
 
 Seleccionar un equipo vinculado mediante la ruta gestionada de Connect requiere Pro en Android e iOS. La instalación del paquete de escritorio es gratuita. El SSH directo y Tailscale personal no requieren Connect ni Pro.
 
@@ -14,7 +14,7 @@ Seleccionar un equipo vinculado mediante la ruta gestionada de Connect requiere 
 | SSH desde el móvil a un ordenador ya accesible | SSH directo | Gratis |
 | Llegar al ordenador a través de mi propia tailnet | Tailscale personal | Gratis |
 | Llegar a un equipo vinculado sin IP pública, reenvío de puertos ni una VPN aparte | Ruta gestionada de Nimote Connect | Pro en Android e iOS |
-| Mantener terminales, tareas y sesiones de Agent tras desconectarme | NimoteHost | Pro |
+| Mantener terminales, tareas y sesiones de Agent tras desconectarme | Host | Pro |
 
 
 Para usar la conexión pública desde la lista de dispositivos vinculados de NimoteCode, instala Nimote Connect en el ordenador, vincúlalo a tu cuenta y activa el acceso remoto. Una dirección SSH pública que ya controlas, incluida una dirección Tailscale propia, puede usarse con SSH directo sin Connect.
@@ -40,7 +40,7 @@ En macOS y Linux compatibles, conéctate primero por SSH en NimoteCode y elige *
 
 En macOS, comprueba primero que `shasum -a 256 -c nimote-connect-*-darwin-*.tar.gz.sha256` termine en `OK`; en Linux usa `sha256sum -c nimote-connect-*-linux-*.tar.gz.sha256`. En Windows, compara `Get-FileHash .\nimote-connect-*-windows-*.zip -Algorithm SHA256` con el primer valor del archivo `.sha256`.
 
-En macOS o Linux, extrae todo el paquete y ejecuta `./install.sh` como el usuario de escritorio, sin `sudo`. En Windows PowerShell, ejecuta `.\install.ps1` como el usuario actual. Activa OpenSSH, aprueba el código de vinculación y ejecuta `~/.local/bin/nimoteconn remote-access enable`. Solo si la versión indica que incluye GUI, abre `~/Applications/NimoteConn.app` en macOS o ejecuta `~/.local/bin/nimoteconn gui --connect` en Linux.
+En macOS o Linux, extrae todo el paquete y ejecuta `./install.sh` como el usuario de escritorio, sin `sudo`. En Windows PowerShell, ejecuta `.\install.ps1` como el usuario actual. Activa OpenSSH, aprueba el código de vinculación y ejecuta `~/.local/bin/nimoteconn remote-access enable`. Solo si la versión indica que incluye la GUI de escritorio de NimoteConn, abre `~/Applications/NimoteConn.app` en macOS o ejecuta `~/.local/bin/nimoteconn gui --connect` en Linux.
 
 Comandos CLI: `nimoteconn status` (servicio Connect), `nimoteconn host status` (Host), `nimoteconn remote-access status` (acceso público), `nimoteconn remote-access disable` (desactivar), `nimoteconn doctor` (diagnóstico), `nimoteconn restart` (reiniciar) y `nimoteconn logout` (desvincular). En Windows PowerShell, sustituye `nimoteconn` por `& "$env:LOCALAPPDATA\NimoteConnect\nimoteconn.exe"`. Cuando `remote-access status` indique que está listo o registrado, selecciona el equipo en **Connect / Tailscale** de NimoteCode.
 

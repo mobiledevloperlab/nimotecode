@@ -22,13 +22,13 @@ Nimote Connect는 NimoteCode의 데스크톱 컴패니언입니다. 연결하려
 | 접근 가능한 주소로 직접 SSH | 예 | 예 |
 | 개인 Tailscale | 예 | 예 |
 | Nimote Connect 관리 경로 | 아니요 | 예(Android 및 iOS) |
-| NimoteHost 세션 | 아니요 | 예 |
+| Host 서비스 세션 | 아니요 | 예 |
 
 Nimote Connect 설치는 무료입니다. 관리 경로와 앱 내 Host 세션에는 Pro가 필요합니다. 직접 SSH와 개인 Tailscale은 무료입니다.
 
 ## 세 단계로 설정
 
-1. 컴퓨터에 macOS, Linux 또는 Windows용 Nimote Connect를 설치하세요. 패키지에는 `nimoteconn` CLI와 NimoteHost 서비스가 포함됩니다.
+1. 컴퓨터에 macOS, Linux 또는 Windows용 Nimote Connect를 설치하세요. 패키지에는 `nimoteconn` CLI와 Host 서비스가 포함됩니다.
 2. 컴퓨터를 Nimote 계정과 페어링하고 GUI 또는 CLI에서 공용 액세스를 켜세요.
 3. NimoteCode의 **개발 머신 -> Connect / Tailscale**에서 페어링된 컴퓨터를 선택하고 해당 컴퓨터의 SSH 계정으로 로그인하세요. 첫 연결에서는 호스트 지문을 확인하세요.
 
@@ -44,7 +44,7 @@ Windows 패키지는 현재 CLI만 제공됩니다. [설치 가이드](/ko/docs/
 
 ## Host로 세션 유지
 
-Nimote Connect는 NimoteHost도 설치합니다. Host를 사용하면 관리 터미널, 작업 및 호환 Agent 세션이 클라이언트 연결이 끊긴 뒤에도 컴퓨터에서 계속 실행됩니다. 다시 연결해 출력을 확인하고 승인에 응답하세요. Host 세션에는 Pro가 필요합니다.
+Nimote Connect는 Host 서비스도 설치합니다. Host를 사용하면 관리 터미널, 작업 및 호환 Agent 세션이 클라이언트 연결이 끊긴 뒤에도 컴퓨터에서 계속 실행됩니다. 다시 연결해 출력을 확인하고 승인에 응답하세요. Host 세션에는 Pro가 필요합니다.
 
 <div class="seo-cta">
   <p><strong>Nimote Connect 설정</strong></p>

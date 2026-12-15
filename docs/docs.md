@@ -60,7 +60,7 @@ The four app modes choose the interface; the workspace chooses where files and c
 
 ### Machines
 
-Open **Machines → Add Machine** and choose SSH, Nimote Connect, Local Network, or Tailscale. Select the machine to open its workspace in IDE, Terminal, or AI. Add NimoteHost for persistent sessions, remote tasks, and approvals. NimoteHost features require compatible tools and Pro access. Selecting a paired computer through the Nimote Connect managed route requires Pro on Android and iOS; direct SSH and personal Tailscale do not.
+Open **Machines → Add Machine** and choose SSH, Nimote Connect, Local Network, or Tailscale. Select the machine to open its workspace in IDE, Terminal, or AI. Install Nimote Connect to add the Host service for persistent sessions, remote tasks, and approvals. Host features require a compatible package, configured tools, and Pro access. Selecting a paired computer through the Nimote Connect managed route requires Pro on Android and iOS; direct SSH and personal Tailscale do not.
 
 [Machines](/docs/host) · [Install Nimote Connect](/docs/host/getting-started) · [Get help](/docs/host/troubleshooting)
 

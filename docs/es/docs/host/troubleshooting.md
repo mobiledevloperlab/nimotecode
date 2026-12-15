@@ -1,6 +1,6 @@
 ---
-title: "Solución de problemas | NimoteHost"
-description: "NimoteHost: guía de solución de problemas."
+title: "Solución de problemas | Host"
+description: "Host: guía de solución de problemas."
 ---
 
 # Solución de problemas
@@ -13,7 +13,7 @@ Primero comprueba SSH normal. Si Host no aparece, revisa la cuenta, instalación
 
 Una salida visible puede ser historial cargado: verifica conexión y proceso antes de escribir. Revisa que la carpeta remota exista y sea accesible. Si no sabes si una creación terminó, busca la sesión original antes de repetirla. Termina el trabajo activo antes de reiniciar, actualizar o detener Host.
 
-Para un servicio instalado, usa `nimotehost deploy status` y `nimotehost deploy start`. Si Host no detecta un agente instalado y autenticado en el equipo, ejecuta `nimotehost tools refresh` y después `nimotehost agents`.
+Para un servicio instalado, usa `nimoteconn host deploy status` y `nimoteconn host deploy start`. Si Host no detecta un agente instalado y autenticado en el equipo, ejecuta `nimoteconn host tools refresh` y después `nimoteconn host agents`.
 
 [SSH](/es/docs/ssh) · [Agent](/es/docs/ai) · [Tareas](/es/docs/tasks)
 

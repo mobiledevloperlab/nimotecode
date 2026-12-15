@@ -1,6 +1,6 @@
 ---
-title: "Agent とタスク受信箱 | NimoteHost"
-description: "NimoteHost：Agent とタスク受信箱の手順と注意点。"
+title: "Agent とタスク受信箱 | Host サービス"
+description: "Host サービス：Agent とタスク受信箱の手順と注意点。"
 ---
 
 # Agent とタスク受信箱
@@ -25,7 +25,7 @@ Task inbox が表示される Host では、承認待ち、失敗、実行中、
 
 確認後は処理済みやアーカイブにできますが、承認待ちは隠せません。修正は元の会話へ戻ります。Git を開く前にはホストとフォルダーも確認してください。
 
-GitHub Issue の依頼には Nimote Connect 付属の Host が必要です。NimoteHost Community はエージェントのセッション、承認、検証に対応します。
+GitHub Issue の依頼には Nimote Connect 付属の Host が必要です。Host サービス Community はエージェントのセッション、承認、検証に対応します。
 
 GitHub Issue の依頼には、対応する Host と、インストール・認証済みの gh が必要です。スマートフォンの GitHub ログインは Host にコピーされません。最初は手動公開を選び、差分と検証を見てから PR を作ります。自動公開は依頼時に明示的に選ぶ設定です。PR の自動マージは行いません。
 

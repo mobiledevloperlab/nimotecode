@@ -1,6 +1,6 @@
 ---
-title: "トラブルシューティング | NimoteHost"
-description: "NimoteHost：トラブルシューティングの手順と注意点。"
+title: "トラブルシューティング | Host サービス"
+description: "Host サービス：トラブルシューティングの手順と注意点。"
 ---
 
 # トラブルシューティング
@@ -13,7 +13,7 @@ description: "NimoteHost：トラブルシューティングの手順と注意�
 
 表示できる出力がキャッシュだけの場合もあります。接続状態とプロセスが動いているか、指定したリモートフォルダーへ入れるかを確認してください。作成結果が不明なら元のセッションを探してから再試行します。停止、再起動、更新は実行中の作業を終えてから行ってください。
 
-導入済みサービスは `nimotehost deploy status` で確認し、`nimotehost deploy start` で起動できます。導入してログイン済みの Agent が見つからない場合は `nimotehost tools refresh` の後に `nimotehost agents` を実行します。
+導入済みサービスは `nimoteconn host deploy status` で確認し、`nimoteconn host deploy start` で起動できます。導入してログイン済みの Agent が見つからない場合は `nimoteconn host tools refresh` の後に `nimoteconn host agents` を実行します。
 
 [SSH](/ja/docs/ssh) · [Agent](/ja/docs/ai) · [タスク](/ja/docs/tasks)
 

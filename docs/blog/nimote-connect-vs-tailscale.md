@@ -26,7 +26,7 @@ This guide compares them by setup, scope, free and Pro access, security, trouble
 | You already use Tailscale for a home lab, NAS or several machines | Tailscale, then connect with ordinary SSH from NimoteCode |
 | You need to reach web dashboards, databases, SMB or other services, not only SSH | Tailscale with the relevant subnet or service configuration |
 | You want one paired computer in NimoteCode and no separate VPN app or tailnet to administer | Nimote Connect managed route |
-| You want terminals, tasks and compatible Agent sessions to keep running after you leave the app | Nimote Connect with the bundled NimoteHost service, on either SSH path |
+| You want terminals, tasks and compatible Agent sessions to keep running after you leave the app | Nimote Connect with the bundled Host service, on either SSH path |
 | You want to pay nothing for the network path | Direct SSH or personal Tailscale; installing Nimote Connect is free, but its managed route requires Pro on Android and iOS |
 
 The rest of this guide explains why that table looks that way, and where each option can fail.
@@ -86,7 +86,7 @@ The boundary is simple:
 
 ### Setup outline
 
-1. Download the package for macOS, Linux or Windows from the [Nimote Connect overview](/connect). The package contains the `nimoteconn` CLI and the NimoteHost service. Current public Windows packages are CLI-only.
+1. Download the package for macOS, Linux or Windows from the [Nimote Connect overview](/connect). The package contains the `nimoteconn` CLI and the Host service. Current public Windows packages are CLI-only.
 2. Run the installer as the same user you use for SSH. Pair the computer with your account when prompted.
 3. Enable and check remote access:
 
@@ -125,7 +125,7 @@ On Windows, use `%LOCALAPPDATA%\NimoteConnect\nimoteconn.exe`. The [setup guide]
 | Reach non-SSH services | Yes, subject to ACLs and routing configuration | No by default; the route is for the paired computer's SSH server |
 | Access control | Tailscale ACLs and device policy | Pairing, account access and SSH credentials |
 | Public inbound port | None required | None required |
-| Persistent sessions | tmux, Mosh or another host-side tool | Bundled NimoteHost service, with Pro |
+| Persistent sessions | tmux, Mosh or another host-side tool | Bundled Host service, with Pro |
 | Free / paid | Free personal plan available; check current terms | Package free; managed route Pro on Android and iOS |
 | Best fit | Existing tailnet, multiple devices or services | One computer, mobile-first workflow, no tailnet admin |
 

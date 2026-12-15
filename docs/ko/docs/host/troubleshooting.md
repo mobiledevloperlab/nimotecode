@@ -1,6 +1,6 @@
 ---
-title: "문제 해결 | NimoteHost"
-description: "NimoteHost 문제 해결 안내 및 절차."
+title: "문제 해결 | Host 서비스"
+description: "Host 서비스 문제 해결 안내 및 절차."
 ---
 
 # 문제 해결
@@ -13,7 +13,7 @@ description: "NimoteHost 문제 해결 안내 및 절차."
 
 보이는 출력이 저장된 기록일 수도 있습니다. 입력하기 전에 연결과 프로세스 실행 여부, 원격 폴더 접근 권한을 확인하세요. 생성 결과를 모를 때는 원래 세션부터 찾습니다. Host 중지, 재시작 및 업데이트는 진행 중인 작업을 끝낸 뒤 하세요.
 
-설치된 서비스는 `nimotehost deploy status`로 확인하고 `nimotehost deploy start`로 시작합니다. 설치하고 로그인한 Agent가 보이지 않으면 `nimotehost tools refresh`와 `nimotehost agents`를 실행하세요.
+설치된 서비스는 `nimoteconn host deploy status`로 확인하고 `nimoteconn host deploy start`로 시작합니다. 설치하고 로그인한 Agent가 보이지 않으면 `nimoteconn host tools refresh`와 `nimoteconn host agents`를 실행하세요.
 
 [SSH](/ko/docs/ssh) · [Agent](/ko/docs/ai) · [작업](/ko/docs/tasks)
 

@@ -22,13 +22,13 @@ Nimote Connect は NimoteCode のデスクトップ版コンパニオンです�
 | 到達可能なアドレスへの直接 SSH | はい | はい |
 | 個人用 Tailscale | はい | はい |
 | Nimote Connect 管理経路 | いいえ | はい（Android と iOS） |
-| NimoteHost セッション | いいえ | はい |
+| Host セッション | いいえ | はい |
 
 Nimote Connect のインストールは無料です。管理経路とアプリ内 Host セッションには Pro が必要です。直接 SSH と個人用 Tailscale は無料です。
 
 ## 3 ステップで設定
 
-1. PC に macOS、Linux、Windows 版の Nimote Connect を導入します。パッケージには `nimoteconn` CLI と NimoteHost サービスが含まれます。
+1. PC に macOS、Linux、Windows 版の Nimote Connect を導入します。パッケージには `nimoteconn` CLI と Host サービスが含まれます。
 2. PC を Nimote アカウントとペアリングし、GUI または CLI で公開アクセスを有効にします。
 3. NimoteCode の **開発マシン -> Connect / Tailscale** でペアリング済み PC を選び、その PC の SSH アカウントでサインインします。初回接続ではホスト鍵を確認してください。
 
@@ -44,7 +44,7 @@ Windows 版は現在 CLI のみです。[セットアップガイド](/ja/docs/c
 
 ## Host でセッションを継続する
 
-Nimote Connect は NimoteHost も導入します。Host を使うと、管理ターミナル、タスク、対応 Agent セッションがクライアント切断後も PC 上で動作し続けます。再接続して出力を確認し、承認に応答できます。Host セッションには Pro が必要です。
+Nimote Connect は Host サービスも導入します。Host を使うと、管理ターミナル、タスク、対応 Agent セッションがクライアント切断後も PC 上で動作し続けます。再接続して出力を確認し、承認に応答できます。Host セッションには Pro が必要です。
 
 <div class="seo-cta">
   <p><strong>Nimote Connect を設定する</strong></p>

@@ -60,7 +60,7 @@ description: 了解 NimoteCode 的四种模式、SSH 和 Android 本地 Linux，
 
 ### 开发主机
 
-在**开发主机 → 添加开发主机**选择 SSH、Nimote Connect、局域网或 Tailscale。选择机器后可在 IDE、终端或 AI 中打开它的工作区。需要持久化会话、远程任务或审批时，可设置 NimoteHost。高级功能需要兼容工具和 Pro 权益。在 Android 和 iOS 上通过 Nimote Connect 托管路径选择已绑定电脑需要 Pro；直连 SSH 和个人 Tailscale 不需要。
+在**开发主机 → 添加开发主机**选择 SSH、Nimote Connect、局域网或 Tailscale。选择机器后可在 IDE、终端或 AI 中打开它的工作区。需要持久化会话、远程任务或审批时，可设置 Host 服务。高级功能需要兼容工具和 Pro 权益。在 Android 和 iOS 上通过 Nimote Connect 托管路径选择已绑定电脑需要 Pro；直连 SSH 和个人 Tailscale 不需要。
 
 [开发主机](/zh/docs/host) · [安装 Nimote Connect](/zh/docs/host/getting-started) · [故障排查](/zh/docs/host/troubleshooting)
 

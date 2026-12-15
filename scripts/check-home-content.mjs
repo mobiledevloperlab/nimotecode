@@ -50,9 +50,10 @@ for (const [locale, content] of Object.entries(copy)) {
   }
   assert.ok(!('earlyAccessDeadline' in content), `${path}: remove the hardcoded Early Access deadline`)
   for (const text of [content.eyebrow, content.caption, ...Object.values(content.host).filter(value => typeof value === 'string'), ...content.host.benefits.flat()]) {
-    assert.ok(body.includes(text), `${path}: Host value or open-source copy missing: ${text}`)
+    assert.ok(body.includes(text), `${path}: Host content missing: ${text}`)
   }
-  assert.ok(modes.includes('https://github.com/mobiledevloperlab/nimotehost/blob/master/CONTRIBUTING.md'), `${path}: Host contribution link missing`)
+  assert.ok(html.includes(`href="${locale === 'en' ? '' : `/${locale}`}/docs/host"`), `${path}: Host service guide link missing`)
+  assert.ok(!/nimotehost|nimote host/i.test(body), `${path}: retired Host product name must not appear`)
   assert.ok(!/<(?:img|picture|button)(?:\s|>)/.test(modes), `${path}: workspace modes must stay text-only without image switching`)
   assert.ok(!html.includes('/images/home/'), `${path}: unapproved homepage screenshots must not return`)
   assert.ok(/<details[^>]*class="product-demo-disclosure"[^>]*\sopen(?:\s|>)/.test(html), `${path}: demo must be expanded by default`)

@@ -14,10 +14,10 @@ Selecting a paired computer through managed Connect routing requires Pro on Andr
 | SSH from my phone to a computer I can already reach | Direct SSH | Free |
 | Reach my computer across networks with my own tailnet | Personal Tailscale | Free |
 | Reach a paired computer without a public IP, port forwarding, or a separate VPN | Nimote Connect managed route | Pro on Android and iOS |
-| Keep terminals, tasks, and Agent sessions running after I disconnect | NimoteHost | Pro |
+| Keep terminals, tasks, and Agent sessions running after I disconnect | Host service | Pro |
 
 
-The package also installs NimoteHost. Host provides persistent tasks and Agent sessions after SSH authentication, but it is not required for SSH or Terminal access.
+The package also installs a Host service for persistent tasks and compatible Agent sessions after SSH authentication. It is not required for SSH or Terminal access.
 
 | Feature | Connect | Host |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ Run the equivalent commands in Windows PowerShell:
 
 Wait until `remote-access status` reports that the computer is ready or registered. Then open **Machines → Connect / Tailscale** in NimoteCode, select the computer and authenticate with an SSH account on that computer. Verify the SSH host fingerprint on the first connection.
 
-If the selected release includes the optional desktop app, open `~/Applications/NimoteConn.app` on macOS or run `~/.local/bin/nimoteconn gui --connect` on Linux. The GUI and CLI change the same per-user remote-access setting. Current public Windows packages are CLI-only.
+If the selected release includes the optional NimoteConn desktop app, open `~/Applications/NimoteConn.app` on macOS or run `~/.local/bin/nimoteconn gui --connect` on Linux. The GUI and CLI change the same per-user remote-access setting. Current public Windows packages are CLI-only.
 
 ## Useful commands
 

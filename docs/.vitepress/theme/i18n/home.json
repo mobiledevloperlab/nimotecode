@@ -179,14 +179,14 @@
       [
         "Tasks continue after client disconnection",
         "Structured Agent conversations and approvals",
-        "Apache-2.0 source, self-hosting, and customization"
+        "Host sessions depend on the Nimote Connect package and local configuration"
       ]
     ],
     "modeNotes": [
       "Language services and debugging need configured tools; some advanced features require Pro.",
       "Commands need SSH or supported Android Local Linux; more than two terminals require Pro.",
       "Bring your own model service or external agent; usage is billed separately",
-      "Persistent sessions use NimoteHost on a reachable SSH computer. The service and computer must stay running."
+      "Persistent sessions use the Host service on a reachable SSH computer. The service and computer must stay running."
     ],
     "screenshotLink": "View screenshot",
     "capabilityDetails": "More development tools and access details",
@@ -261,19 +261,17 @@
           "Client disconnection leaves managed processes running. Reconnect to terminals, inspect results, and respond to Agent approvals."
         ],
         [
-          "Review how it works",
-          "The Host runtime, CLI, desktop manager, and SDK source are available under Apache-2.0. Inspect the code and build it yourself."
+          "Know what you need",
+          "Host is included with Nimote Connect; available features depend on the package, local tools, and account access."
         ],
         [
-          "Make it your own",
-          "Modify the source, add integrations and plugins, and contribute fixes, Agent adapters, or documentation through pull requests."
+          "Use your configured tools",
+          "Host uses the project files and tools already on your computer. Agent and task options depend on the installed version and local configuration."
         ]
       ],
       "privacy": "Self-host on Linux, macOS, or Windows through your existing SSH connection. The authenticated Host API listens only on loopback; Host credentials stay on your computer. AI tools use their configured providers.",
-      "note": "Nimote Connect installs the NimoteHost service that runs managed terminals, tasks, and compatible Agent sessions. Use an SSH account that can access the project, and keep the computer and its Host service running. In-app Host sessions require Pro.",
-      "guide": "Install Nimote Connect",
-      "source": "Explore the source",
-      "contribute": "Contribute code"
+      "note": "Nimote Connect includes a Host service for managed terminals, tasks, and compatible Agent sessions. Use an SSH account that can access the project, and keep the computer and its Host service running. In-app Host sessions require Pro.",
+      "guide": "Install Nimote Connect"
     }
   },
   "zh": {
@@ -456,14 +454,14 @@
       [
         "手机断线后任务继续运行",
         "结构化 Agent 对话与权限审批",
-        "Apache-2.0 开源、自部署与自定义"
+        "Host 会话取决于 Nimote Connect 安装包和本机配置"
       ]
     ],
     "modeNotes": [
       "语言服务和调试需配置相应工具；部分进阶能力需 Pro。",
       "运行命令需 SSH 或受支持的 Android Local Linux；超过两个终端需 Pro。",
       "需自备模型服务或外部 Agent；Pro 不包含模型用量、API 额度或第三方订阅",
-      "需在 SSH 可达的电脑上安装兼容 NimoteHost。NimoteHost 会话需要 NimoteCode 2.4.1 或更新版本；电脑和 Host 需要保持运行。"
+      "需在 SSH 可达的电脑上安装 Nimote Connect 随附的 Host 服务。Host 会话需要 NimoteCode 2.4.1 或更新版本；电脑和 Host 服务需要保持运行。"
     ],
     "screenshotLink": "查看真实界面",
     "capabilityDetails": "更多开发能力与使用条件",
@@ -538,19 +536,17 @@
           "客户端断线不会结束托管进程。回来继续操作终端、查看结果，或处理 Agent 的权限请求。"
         ],
         [
-          "实现透明可查",
-          "Host 服务端、CLI、桌面管理器和 SDK 源码均以 Apache-2.0 开放，可自行阅读、审查和编译。"
+          "了解使用条件",
+          "Host 服务由 Nimote Connect 安装包提供；可用功能取决于安装包、工具配置和账号权益。"
         ],
         [
-          "按需修改与共建",
-          "可修改源码、接入自己的工具、开发插件，并通过 Pull Request 贡献修复、Agent 适配和文档。"
+          "沿用本机工具配置",
+          "Host 使用电脑上已有的项目文件和工具；Agent 及任务选项取决于已安装版本与本机配置。"
         ]
       ],
       "privacy": "通过已有 SSH 连接，自部署到 Linux、macOS 或 Windows。Host API 仅监听本机回环地址并要求认证，Host 凭据留在自己的电脑上；AI 工具仍使用各自配置的模型服务。",
-      "note": "Nimote Connect 会安装运行托管终端、任务和兼容 Agent 会话所需的 NimoteHost 服务。请使用有权访问项目的 SSH 账号，并保持电脑和 Host 服务运行。App 内的 Host 会话需要 Pro。",
-      "guide": "安装 Nimote Connect",
-      "source": "查看开源代码",
-      "contribute": "参与代码贡献"
+      "note": "Nimote Connect 安装包包含用于托管终端、任务和兼容 Agent 会话的 Host 服务。请使用有权访问项目的 SSH 账号，并保持电脑和 Host 服务运行。App 内的 Host 会话需要 Pro。",
+      "guide": "安装 Nimote Connect"
     }
   },
   "ja": {
@@ -733,14 +729,14 @@
       [
         "切断後もタスクを継続",
         "構造化された Agent 対話と承認",
-        "Apache-2.0・自分で導入・カスタマイズ"
+        "Host セッションは Nimote Connect パッケージと PC の設定に依存"
       ]
     ],
     "modeNotes": [
       "言語サービスとデバッグはツール設定が必要です。一部の高度な機能は Pro 対象です。",
       "コマンド実行には SSH または対応 Android Local Linux が必要です。3 つ以上のターミナルは Pro 対象です。",
       "モデルサービスや外部 Agent は各自で設定。利用料は別途発生",
-      "SSH で到達できるパソコンに対応 NimoteHost が必要です。NimoteCode 2.4.1 以降が必要です。パソコンと Host は稼働を続ける必要があります。"
+      "SSH で接続できるパソコンに Nimote Connect の Host サービスが必要です。NimoteCode 2.4.1 以降が必要です。パソコンと Host サービスは稼働を続ける必要があります。"
     ],
     "screenshotLink": "画面を拡大",
     "capabilityDetails": "開発機能と利用条件",
@@ -815,19 +811,17 @@
           "クライアントが切断しても管理対象のプロセスは続きます。再接続し、結果や Agent の承認を確認できます。"
         ],
         [
-          "実装を確認",
-          "Host ランタイム、CLI、デスクトップ管理画面、SDK のソースを Apache-2.0 で提供。コードを確認し、自分でビルドできます。"
+          "利用条件を確認",
+          "Host サービスは Nimote Connect パッケージに含まれます。利用できる機能はパッケージ、ツール設定、アカウント権限に依存します。"
         ],
         [
-          "変更して貢献",
-          "ソースの変更、独自ツールやプラグインの追加に対応。修正、Agent アダプター、文書を Pull Request で提案できます。"
+          "設定済みツールを使用",
+          "Host は PC 上の既存プロジェクトとツールを使います。Agent とタスクの選択肢は導入済みバージョンと設定に依存します。"
         ]
       ],
       "privacy": "Linux、macOS、Windows に自分で導入し、既存の SSH で接続します。認証付き API はループバックのみで待ち受け、Host 認証情報はパソコンに残ります。AI ツールは設定した提供元に接続します。",
-      "note": "Nimote Connect には、ターミナル、タスク、対応 Agent セッションを管理する NimoteHost サービスが含まれます。プロジェクトにアクセスできる SSH アカウントを使い、PC と Host サービスを稼働させてください。アプリ内の Host セッションには Pro が必要です。",
-      "guide": "Nimote Connect をインストール",
-      "source": "ソースを見る",
-      "contribute": "コードを貢献"
+      "note": "Nimote Connect には、ターミナル、タスク、対応 Agent セッションを管理する Host サービスが含まれます。プロジェクトにアクセスできる SSH アカウントを使い、PC と Host サービスを稼働させてください。アプリ内の Host セッションには Pro が必要です。",
+      "guide": "Nimote Connect をインストール"
     }
   },
   "ko": {
@@ -1010,14 +1004,14 @@
       [
         "연결 해제 후 작업 지속",
         "구조화된 Agent 대화 및 승인",
-        "Apache-2.0, 직접 배포 및 사용자 정의"
+        "Host 세션은 Nimote Connect 패키지와 컴퓨터 설정에 따라 달라집니다"
       ]
     ],
     "modeNotes": [
       "언어 서비스와 디버깅은 도구 설정이 필요하며 일부 고급 기능은 Pro에 포함됩니다.",
       "명령 실행에는 SSH 또는 지원되는 Android Local Linux가 필요하며, 터미널 3개 이상은 Pro가 필요합니다.",
       "모델 서비스 또는 외부 Agent는 직접 설정하며 사용료는 별도",
-      "SSH로 접근 가능한 컴퓨터에 호환 NimoteHost가 필요합니다. NimoteCode 2.4.1 이상이 필요하며 컴퓨터와 Host는 계속 실행되어야 합니다."
+      "SSH로 접근 가능한 컴퓨터에 Nimote Connect의 Host 서비스가 필요합니다. NimoteCode 2.4.1 이상이 필요하며 컴퓨터와 Host 서비스는 계속 실행되어야 합니다."
     ],
     "screenshotLink": "실제 화면 보기",
     "capabilityDetails": "추가 개발 기능과 사용 조건",
@@ -1092,19 +1086,17 @@
           "클라이언트 연결이 끊겨도 관리 중인 프로세스는 계속됩니다. 다시 연결해 결과와 Agent 승인을 확인하세요."
         ],
         [
-          "투명한 구현",
-          "Host 런타임, CLI, 데스크톱 관리자와 SDK 소스는 Apache-2.0입니다. 코드를 검토하고 직접 빌드할 수 있습니다."
+          "필요 조건 확인",
+          "Host 서비스는 Nimote Connect 패키지에 포함됩니다. 사용 가능한 기능은 패키지, 도구 설정과 계정 권한에 따라 달라집니다."
         ],
         [
-          "수정 및 기여",
-          "소스 수정, 도구 연동과 플러그인 개발을 지원합니다. 수정, Agent 어댑터와 문서를 Pull Request로 기여하세요."
+          "기존 도구 사용",
+          "Host는 컴퓨터의 기존 프로젝트 파일과 도구를 사용합니다. Agent와 작업 옵션은 설치된 버전 및 설정에 따라 달라집니다."
         ]
       ],
       "privacy": "Linux, macOS, Windows에 직접 배포하고 기존 SSH로 연결합니다. 인증 API는 루프백에서만 수신하고 Host 인증 정보는 컴퓨터에 남습니다. AI 도구는 설정한 제공자를 사용합니다.",
-      "note": "Nimote Connect에는 터미널, 작업, 호환 Agent 세션을 관리하는 NimoteHost 서비스가 포함됩니다. 프로젝트에 접근할 수 있는 SSH 계정을 사용하고 컴퓨터와 Host 서비스를 계속 실행하세요. 앱에서 Host 세션을 사용하려면 Pro가 필요합니다.",
-      "guide": "Nimote Connect 설치",
-      "source": "소스 보기",
-      "contribute": "코드 기여"
+      "note": "Nimote Connect 패키지에는 터미널, 작업, 호환 Agent 세션을 관리하는 Host 서비스가 포함됩니다. 프로젝트에 접근할 수 있는 SSH 계정을 사용하고 컴퓨터와 Host 서비스를 계속 실행하세요. 앱에서 Host 세션을 사용하려면 Pro가 필요합니다.",
+      "guide": "Nimote Connect 설치"
     }
   },
   "es": {
@@ -1287,14 +1279,14 @@
       [
         "Tareas activas tras desconectar",
         "Conversaciones Agent y aprobaciones",
-        "Apache-2.0, alojamiento propio y personalización"
+        "Las sesiones Host dependen del paquete Nimote Connect y de la configuración local"
       ]
     ],
     "modeNotes": [
       "Los servicios de lenguaje y depuración necesitan herramientas configuradas; algunas funciones requieren Pro.",
       "Los comandos requieren SSH o Android Local Linux compatible; más de dos terminales requieren Pro.",
       "Configura tu servicio de modelos o agente externo; consumo facturado aparte",
-      "Requiere NimoteHost compatible en un equipo accesible por SSH. Requiere NimoteCode 2.4.1 o posterior; el equipo y Host deben seguir encendidos."
+      "Requiere el servicio Host de Nimote Connect en un equipo accesible por SSH. Requiere NimoteCode 2.4.1 o posterior; el equipo y el servicio Host deben seguir activos."
     ],
     "screenshotLink": "Ver captura",
     "capabilityDetails": "Más herramientas y condiciones de acceso",
@@ -1369,19 +1361,17 @@
           "Los procesos gestionados continúan al desconectar el cliente. Reconecta para revisar resultados y responder aprobaciones del Agent."
         ],
         [
-          "Implementación transparente",
-          "El código del servicio Host, la CLI, el gestor de escritorio y el SDK se ofrece bajo Apache-2.0. Revísalo y compílalo por tu cuenta."
+          "Requisitos claros",
+          "El servicio Host se incluye con Nimote Connect; las funciones dependen del paquete, las herramientas locales y los permisos de la cuenta."
         ],
         [
-          "Personaliza y contribuye",
-          "Modifica el código, integra herramientas y crea plugins. Aporta correcciones, adaptadores de Agents o documentación mediante pull requests."
+          "Usa tus herramientas instaladas",
+          "Host utiliza los archivos y herramientas que ya tienes en el ordenador. Las opciones de Agent y tareas dependen de la versión y configuración local."
         ]
       ],
       "privacy": "Despliega en Linux, macOS o Windows usando SSH. La API autenticada solo escucha en loopback y las credenciales Host permanecen en el equipo. Las herramientas de IA usan sus proveedores configurados.",
-      "note": "Nimote Connect incluye el servicio NimoteHost que gestiona terminales, tareas y sesiones de Agent compatibles. Usa una cuenta SSH con acceso al proyecto y mantén el equipo y el servicio Host en ejecución. Las sesiones Host en la app requieren Pro.",
-      "guide": "Instalar Nimote Connect",
-      "source": "Explorar el código",
-      "contribute": "Contribuir código"
+      "note": "El paquete de Nimote Connect incluye el servicio Host para gestionar terminales, tareas y sesiones de Agent compatibles. Usa una cuenta SSH con acceso al proyecto y mantén el equipo y el servicio Host en ejecución. Las sesiones Host en la app requieren Pro.",
+      "guide": "Instalar Nimote Connect"
     }
   }
 }

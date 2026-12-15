@@ -8,11 +8,11 @@ description: 在手机或平板打开项目，连接开发电脑，在同一工�
 <div class="product-reference">
 
 <details>
-<summary>2.5.0 新增功能</summary>
+<summary>2.5.3 新增功能</summary>
 
-NimoteCode 2.5.0 支持[通过个人 Tailscale 连接已配对电脑](/zh/docs/ssh#paired-computers)或使用 [Pro 的 Nimote Connect 路径](/zh/docs/connect)、[用 tmux 恢复 SSH 终端](/zh/docs/terminal#persistent-ssh-terminal)，也可[通过 SSH 安装 Nimote Connect](/zh/docs/host/getting-started#install-over-ssh)。
+NimoteCode 2.5.3 支持多个 AI 账号、受支持的 Agent 登录、Pi Coding Agent 和自定义 ACP / Pi Agent。重新打开最近的本地或 SSH 工作区时可恢复编辑状态，并能安全地打开和保存旧编码文本。
 
-[2.5.0 新增功能](/zh/releases/2.5.0)
+[2.5.3 新增功能](/zh/releases/2.5.3)
 
 </details>
 

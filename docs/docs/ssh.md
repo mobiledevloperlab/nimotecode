@@ -7,7 +7,7 @@ description: "Open local folders, configure SSH connections and proxies, and cho
 
 ## Choose a workspace
 
-Choose a local folder for device files, SSH for a remote project, or Local Linux for an Android Linux environment. Recent History lists previously opened locations. The workspace determines which files and tools are available. Separately, choose a [mode](/docs/quick-start#open-a-workspace) for your task; [Host](/docs/host) manages remote sessions using NimoteHost.
+Choose a local folder for device files, SSH for a remote project, or Local Linux for an Android Linux environment. Recent History lists previously opened locations. The workspace determines which files and tools are available. Separately, choose a [mode](/docs/quick-start#open-a-workspace) for your task; [Host](/docs/host) manages remote sessions using .
 
 <div class="doc-screenshots">
   <DocScreenshot file="workspace-start-light.png" caption="Workspace entry points before opening a project, in the dark theme." />
@@ -92,7 +92,7 @@ Windows hosts use PowerShell and SFTP for remote workspace operations. File brow
 
 ## NimoteCode 2.4.0
 
-**Host workspace.** Install and start a compatible NimoteHost on your remote machine, then connect over SSH to browse, search, pin, and resume terminal and Agent sessions. Host is optional and existing SSH workflows remain available.
+**Host workspace.** Install and start a compatible Host service on your remote machine, then connect over SSH to browse, search, pin, and resume terminal and Agent sessions. Host is optional and existing SSH workflows remain available.
 
 Strengthened SSH host key verification, concurrent known_hosts access on Windows, and Windows connections to modern macOS SSH servers.
 

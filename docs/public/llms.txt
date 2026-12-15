@@ -7,7 +7,7 @@
 - [Features](https://nimotecode.com/features): IDE, Terminal, AI and Host modes and their prerequisites.
 - [Free and Pro](https://nimotecode.com/pro): Plan comparison, trial terms and in-app pricing.
 - [Download](https://nimotecode.com/download): Official stores, system requirements, workspace choices, AI costs and companion download.
-- [Release notes](https://nimotecode.com/releases/): Published stable releases. NimoteCode 2.5.0 was released November 29, 2026.
+- [Release notes](https://nimotecode.com/releases/): Published stable releases. NimoteCode 2.5.3 is the current stable release, published December 15, 2026.
 - [Product reference](https://nimotecode.com/llms-full.txt): Platform, entitlement and companion-product details.
 
 ## Documentation
@@ -15,7 +15,7 @@
 - [Quick Start](https://nimotecode.com/docs/quick-start): Set up a local or SSH workspace.
 - [SSH Workspace](https://nimotecode.com/docs/ssh): Connect to a development machine you can access.
 - [AI Chat and Agent](https://nimotecode.com/docs/ai): Bring your own model provider and API key.
-- [NimoteHost Community](https://nimotecode.com/docs/host): Open-source service for persistent host-side workflows.
+- [Host sessions](https://nimotecode.com/docs/host): Host service for persistent remote workflows, installed with Nimote Connect.
 - [Nimote Connect overview](https://nimotecode.com/connect): Managed public SSH route and desktop companion. Installing is free; using the route from the app requires Pro on Android and iOS.
 - [Nimote Connect setup](https://nimotecode.com/docs/connect): Package selection, checksums, installation, updates and removal.
 - [Account and subscription](https://nimotecode.com/docs/account-subscription): Verify eligibility and restore purchases.

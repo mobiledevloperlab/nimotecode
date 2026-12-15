@@ -5,7 +5,7 @@ description: "Get started with NimoteCode: explore four modes, open a local or S
 
 # Quick start
 
-Open **Machines → Add Machine** and choose SSH, Nimote Connect, Local Network, or Tailscale. Select the machine to open its workspace in IDE, Terminal, or AI. Add NimoteHost for persistent sessions, remote tasks, and approvals. NimoteHost features require compatible tools and Pro access.
+Open **Machines → Add Machine** and choose SSH, Nimote Connect, Local Network, or Tailscale. Select the machine to open its workspace in IDE, Terminal, or AI. Install Nimote Connect to add the Host service for persistent sessions, remote tasks, and approvals. Host features require a compatible package, configured tools, and Pro access.
 
 [Free and Pro](/pro)
 
@@ -29,7 +29,7 @@ NimoteCode offers four modes. Choose a mode on the welcome screen. In Full IDE, 
 | **Quick Terminal** | SSH, Local Linux and commands. |
 | **AI Workspace** | AI conversations, agents and tasks. |
 | **Full IDE** | Files, Git and AI development. |
-| **Host** | Persistent remote tasks and Agent sessions using NimoteHost. See [Host setup](/docs/host). |
+| **Host** | Persistent remote tasks and Agent sessions using . See [Host setup](/docs/host). |
 
 Choose where your project lives separately: a [local folder or SSH workspace](/docs/ssh), or [Local Linux](/docs/local-linux) on supported Android devices. A local folder can be edited without a Linux runtime; project commands require SSH or Local Linux. A demo workspace is also available.
 

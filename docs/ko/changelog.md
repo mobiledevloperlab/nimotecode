@@ -14,6 +14,13 @@ description: Product updates, new capabilities, fixes and compatibility notes fo
 
 ## 2026
 
+### 버전 2.5.3 · 2026년 12월 15일
+
+여러 AI 계정과 더 많은 코딩 에이전트를 지원하고 최근 작업 공간 상태를 복원하며 기존 인코딩 파일을 다룹니다. 에이전트 조작, 명령 검색, 모바일 작업 공간도 개선했습니다.
+
+[2.5.3 전체 릴리스 노트](/ko/releases/2.5.3)
+
+
 ### 버전 2.5.0 · 2026년 11월 29일
 
 페어링된 컴퓨터에 연결하고 Pro 지속 터미널과 터미널 내 AI를 사용하며 SSH로 Nimote Connect를 설치하세요.

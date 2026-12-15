@@ -1,6 +1,6 @@
 ---
-title: "Connections, terminals and tasks | NimoteHost"
-description: "NimoteHost: connections, terminals and tasks."
+title: "Connections, terminals and tasks | "
+description: ": connections, terminals and tasks."
 ---
 
 # Connections, terminals and tasks

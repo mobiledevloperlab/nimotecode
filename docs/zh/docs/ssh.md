@@ -92,7 +92,7 @@ Windows 主机通过 PowerShell 和 SFTP 提供远程工作区操作。在主机
 
 ## NimoteCode 2.4.0
 
-**Host 工作区。** 先在远程机器安装并启动兼容的 NimoteHost，再通过 SSH 浏览、搜索、固定和恢复终端与 Agent 会话。Host 为可选功能，原有 SSH 工作流仍可使用。
+**Host 工作区。** 先在远程机器安装并启动兼容的 Host 服务，再通过 SSH 浏览、搜索、固定和恢复终端与 Agent 会话。Host 为可选功能，原有 SSH 工作流仍可使用。
 
 加强 SSH 主机密钥校验、Windows known_hosts 并发访问，以及 Windows 连接现代 macOS SSH 服务器的兼容性。
 

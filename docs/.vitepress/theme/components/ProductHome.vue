@@ -86,8 +86,6 @@ const formatReviewDate = (date: string) => new Intl.DateTimeFormat(locale.value,
         <p class="product-host-privacy">{{ copy.host.privacy }}</p>
         <div class="product-host-links">
           <a class="product-text-link" :href="local('/docs/host')">{{ copy.host.guide }} <span aria-hidden="true">→</span></a>
-          <a class="product-text-link" href="https://github.com/mobiledevloperlab/nimotehost">{{ copy.host.source }} <span aria-hidden="true">↗</span></a>
-          <a class="product-text-link" href="https://github.com/mobiledevloperlab/nimotehost/blob/master/CONTRIBUTING.md">{{ copy.host.contribute }} <span aria-hidden="true">↗</span></a>
         </div>
         <p class="product-host-note">{{ copy.host.note }}</p>
       </section>

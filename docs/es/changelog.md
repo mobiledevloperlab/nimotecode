@@ -14,6 +14,13 @@ Este es el registro público de actualizaciones notables de productos. Para obte
 
 ## 2026
 
+### Versión 2.5.3 · 15 de diciembre de 2026
+
+Gestiona varias cuentas de IA, usa más agentes de programación, recupera el estado de espacios recientes y trabaja con codificaciones antiguas. También mejora los controles de agentes, la búsqueda de comandos y el espacio móvil.
+
+[Leer las notas completas de 2.5.3](/es/releases/2.5.3)
+
+
 ### Versión 2.5.0 · 29 de noviembre de 2026
 
 Conecta equipos vinculados, reanuda terminales persistentes con Pro, usa IA integrada en el terminal e instala Nimote Connect por SSH.

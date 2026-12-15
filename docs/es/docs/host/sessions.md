@@ -1,6 +1,6 @@
 ---
-title: "Conexiones, terminales y tareas | NimoteHost"
-description: "NimoteHost: guía de conexiones, terminales y tareas."
+title: "Conexiones, terminales y tareas | Host"
+description: "Host: guía de conexiones, terminales y tareas."
 ---
 
 # Conexiones, terminales y tareas

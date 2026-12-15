@@ -91,7 +91,7 @@ function navigateViews(event: KeyboardEvent) {
 
     <section class="features-host" aria-labelledby="features-host-title">
       <div class="features-host-copy">
-        <p class="features-eyebrow">NimoteHost</p>
+        <p class="features-eyebrow">Nimote Connect · Host</p>
         <h2 id="features-host-title">{{ copy.host.title }}</h2>
         <p class="features-description">{{ copy.host.intro }}</p>
         <ol class="features-host-steps"><li v-for="(step, index) in copy.host.steps" :key="step"><span aria-hidden="true">0{{ index + 1 }}</span>{{ step }}</li></ol>
@@ -99,7 +99,7 @@ function navigateViews(event: KeyboardEvent) {
         <p class="features-note">{{ copy.host.note }}</p>
       </div>
       <figure class="features-host-image">
-        <a :href="hostOriginal" target="_blank" rel="noopener" :aria-label="`${copy.open}: NimoteHost`"><img :src="hostSource" :alt="copy.host.caption" width="720" height="1584" loading="lazy" decoding="async"></a>
+        <a :href="hostOriginal" target="_blank" rel="noopener" :aria-label="`${copy.open}: Host sessions`"><img :src="hostSource" :alt="copy.host.caption" width="720" height="1584" loading="lazy" decoding="async"></a>
         <figcaption>{{ copy.host.caption }}</figcaption>
       </figure>
     </section>

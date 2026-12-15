@@ -93,7 +93,7 @@ En hosts Windows, PowerShell y SFTP permiten trabajar con proyectos remotos. La 
 
 ## NimoteCode 2.4.0
 
-**Espacio Host.** Instala e inicia NimoteHost compatible en la máquina remota y conecta por SSH para buscar, fijar y retomar sesiones de terminal y Agent. Host es opcional.
+**Espacio Host.** Instala e inicia Host compatible en la máquina remota y conecta por SSH para buscar, fijar y retomar sesiones de terminal y Agent. Host es opcional.
 
 Verificación de claves SSH reforzada y mejor compatibilidad de Windows con known_hosts y servidores SSH modernos de macOS.
 

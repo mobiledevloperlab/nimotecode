@@ -58,7 +58,7 @@ for (const { hostFile, connectFile, hostRoute, connectRoute, setupRoute } of app
   const hostSource = readFileSync(resolve(hostFile), 'utf8')
   const connectSource = readFileSync(resolve(connectFile), 'utf8')
 
-  for (const token of [connectRoute, setupRoute, '{#download-nimotehost}', '{#host-install}', '{#host-source}']) {
+  for (const token of [connectRoute, setupRoute]) {
     if (!hostSource.includes(token)) failures.push(`${hostFile}: missing route contract or anchor ${token}`)
   }
   for (const token of [hostRoute, setupRoute]) {

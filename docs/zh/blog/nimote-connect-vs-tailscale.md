@@ -26,7 +26,7 @@ tags: ["Nimote Connect", "Tailscale", "SSH", "远程开发", "移动开发", "�
 | 已经在用 Tailscale 管理家庭实验室、NAS 或多台机器 | Tailscale，然后用普通 SSH 从 NimoteCode 连接 |
 | 需要访问 Web 面板、数据库、SMB 等服务，而不只是 SSH | Tailscale，并配置相应的子网或服务 |
 | 只想在 NimoteCode 里连接一台已绑定电脑，不想另外装 VPN 或管理 tailnet | Nimote Connect 托管路径 |
-| 离开 App 后还要让终端、任务和兼容 Agent 会话继续运行 | Nimote Connect 随附的 NimoteHost 服务，搭配任意 SSH 路径 |
+| 离开 App 后还要让终端、任务和兼容 Agent 会话继续运行 | Nimote Connect 随附的 Host 服务，搭配任意 SSH 路径 |
 | 不想为网络路径付费 | 直连 SSH 或个人 Tailscale；Nimote Connect 安装免费，但托管路径在 Android 和 iOS 上需要 Pro |
 
 后面的内容会解释这张表为什么这样排，以及两条路各自可能在哪里失败。
@@ -86,7 +86,7 @@ Nimote Connect 是 NimoteCode 的电脑端配套组件。把它安装到要连�
 
 ### 设置步骤
 
-1. 从 [Nimote Connect 产品页](/zh/connect)下载 macOS、Linux 或 Windows 安装包。安装包包含 `nimoteconn` CLI 和 NimoteHost 服务。当前公开的 Windows 包仅包含 CLI。
+1. 从 [Nimote Connect 产品页](/zh/connect)下载 macOS、Linux 或 Windows 安装包。安装包包含 `nimoteconn` CLI 和 Host 服务。当前公开的 Windows 包仅包含 CLI。
 2. 使用与 SSH 相同的用户运行安装程序，并按提示完成账号绑定。
 3. 启用并检查远程访问：
 
@@ -125,7 +125,7 @@ Windows 使用 `%LOCALAPPDATA%\NimoteConnect\nimoteconn.exe`。[安装指南](/z
 | 访问非 SSH 服务 | 可以，取决于 ACL 和路由配置 | 默认不行；路径面向已绑定电脑的 SSH 服务 |
 | 访问控制 | Tailscale ACL 与设备策略 | 绑定、账号权限与 SSH 凭据 |
 | 公网入站端口 | 不需要 | 不需要 |
-| 持久会话 | tmux、Mosh 或其他主机侧工具 | 随附 NimoteHost 服务，需 Pro |
+| 持久会话 | tmux、Mosh 或其他主机侧工具 | 随附 Host 服务，需 Pro |
 | 免费 / 付费 | 提供免费个人方案，具体以当前条款为准 | 安装免费；Android/iOS 托管路径需 Pro |
 | 适合谁 | 已有 tailnet、多设备或多服务 | 一台电脑、移动优先、不想管理 tailnet |
 

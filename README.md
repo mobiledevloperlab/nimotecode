@@ -17,9 +17,8 @@
 </p>
 
 <p align="center">
-  <a href="https://nimotecode.com/releases/2.5.0"><img src="https://img.shields.io/badge/NimoteCode-2.5.0-2563EB?style=flat-square" alt="NimoteCode 2.5.0"></a>
+  <a href="https://nimotecode.com/releases/2.5.3"><img src="https://img.shields.io/badge/NimoteCode-2.5.3-2563EB?style=flat-square" alt="NimoteCode 2.5.3"></a>
   <a href="https://nimotecode.com/docs"><img src="https://img.shields.io/badge/docs-online-2563EB?style=flat-square" alt="Documentation"></a>
-  <a href="https://github.com/mobiledevloperlab/nimotehost"><img src="https://img.shields.io/badge/NimoteHost-Apache--2.0-64748B?style=flat-square" alt="NimoteHost companion license: Apache-2.0"></a>
 </p>
 
 <p align="center">
@@ -27,8 +26,8 @@
   <a href="#workflow">See the workflow</a> ·
   <a href="#workspace-modes">Four modes</a> ·
   <a href="#quick-start">Quick start</a> ·
-  <a href="#latest-release">2.5.0 · Released</a> ·
-  <a href="#nimotehost">NimoteHost</a> ·
+  <a href="#latest-release">2.5.3 · Released</a> ·
+  <a href="#nimote-connect-desktop">Nimote Connect desktop companion</a> ·
   <a href="https://nimotecode.com/docs">Documentation</a> ·
   <a href="https://github.com/mobiledevloperlab/nimote_issues/issues">Report an issue</a>
 </p>
@@ -57,7 +56,7 @@ Watch NimoteCode in action below, or [open the demo video](https://github.com/us
 | **Work comfortably on a tablet** | Project Explorer, split editor panes, workspace search, Markdown and web previews, and landscape layouts. |
 | **Make and verify a change** | Git status, diffs and history alongside terminal commands and discovered project tasks. |
 | **Work with AI in context** | AI Chat, the built-in Agent, MCP tools and compatible external ACP agents. |
-| **Return to remote work** | Optional NimoteHost keeps managed terminal and Agent sessions on your own computer after the client disconnects. |
+| **Return to remote work** | The optional Host service keeps managed terminal and compatible Agent sessions running on your computer after the client disconnects. |
 | **Develop locally on Android** | PRoot-based Ubuntu with Bash, Git and SSH, without rooting your device. |
 
 <a id="workspace-modes"></a>
@@ -91,11 +90,11 @@ Mobile development means moving between files, commands, changes and Agent tasks
   <tr>
     <td valign="top"><strong>Host · Remote continuity</strong></td>
     <td valign="top">Return to work running on your computer.</td>
-    <td valign="top">NimoteHost-managed terminals, compatible Agent sessions, tasks and verification records.</td>
+    <td valign="top">Host managed terminals, compatible Agent sessions, tasks and verification records.</td>
   </tr>
 </table>
 
-**IDE, Terminal and AI retain your project and Explorer state when switching; Host connects to NimoteHost-managed sessions.** Inspect a problem in IDE, run a check in Terminal, ask AI to work on a change, or return to a remote task through Host.
+**IDE, Terminal and AI retain your project and Explorer state when switching; Host connects to sessions managed by the Host service.** Inspect a problem in IDE, run a check in Terminal, ask AI to work on a change, or return to a remote task through Host.
 
 NimoteCode connects SSH access with project editing, Git review, Agent execution and session recovery. Extend that workflow with Docker, Dev Containers, language services, debugging and custom workspace plugins.
 
@@ -130,7 +129,7 @@ A mobile workflow you can follow: open your SSH project, inspect the code, work 
 
 <sub>NimoteCode 2.4.1 Android screenshots captured over ADB. Click an image for the full-size view.</sub>
 
-Need to step away? [Host mode](#nimotehost) lets you return to compatible sessions managed by NimoteHost on your computer.
+Need to step away? [Host mode](#nimote-connect-desktop) lets you return to compatible sessions managed by the Host service on your computer.
 
 <a id="quick-start"></a>
 
@@ -149,36 +148,30 @@ Need to step away? [Host mode](#nimotehost) lets you return to compatible sessio
 | **Local files** | On your device; start with browsing and editing. | A folder you can open. System-granted external folders have tool limitations. |
 | **SSH workspace** | On your Linux, macOS or Windows development host. | A reachable SSH server, an accessible project and the host’s development tools. |
 | **Android Local Linux** | In bundled Ubuntu on the Android device; app-local projects are shared at `/mnt/local`. | Supported Android 8+ ARM64 / x86_64 hardware. |
-| **Host workspace** | On your own computer, managed by NimoteHost. | SSH and a compatible running NimoteHost. |
+| **Host workspace** | On your own computer, managed by the Host service. | SSH and a compatible running Host service. |
 
 Local Linux is unavailable on iPhone and iPad; use an SSH host for development commands. Git, LSP, debugging, Tasks, file watching and Agent workflows need a native filesystem path. Runtime and language support depend on the tools installed in your workspace.
 
 <a id="latest-release"></a>
 
-## NimoteCode 2.5.0 · Released
+## NimoteCode 2.5.3 · Released
 
-- Connect to paired computers through personal Tailscale, or use Pro Nimote Connect routes.
-- Resume persistent tmux sessions with Pro, use inline terminal AI, and install or update NimoteHost and Nimote Connect over SSH.
-- Improved SSH recovery, terminal split panes, input, scrolling, and copy.
-- Improved phone and tablet layouts, editor folding, search highlights, Git file history, and remote file handling.
-- Faster, more reliable built-in Codex and Android Local Linux toolkits.
-- Free includes basic Git (fetch, push, pull and branch switching), project search, 10 built-in Agent tasks per day, basic LSP and debugging, two active terminals, and basic Local Linux. Pro adds unlimited Agent tasks, terminal inline AI, advanced Git and GitHub workflows, Host, Docker and Dev Containers, advanced language and debugger actions, and batch SSH transfers.
+- Use multiple AI accounts, sign in through supported agents, and run Pi Coding Agent or custom ACP and Pi agents. Host-mode options depend on the installed Nimote Connect package and local configuration.
+- Reopen local and SSH workspaces with tabs, active file, cursor, and scroll positions restored.
+- Open and save legacy text encodings, with safeguards against losing characters.
+- Favorite machines and search saved terminal commands; Agent controls, Markdown previews, and phone layouts are improved.
 
-[Read the complete 2.5.0 release notes](https://nimotecode.com/releases/2.5.0) · [Previous release 2.4.1](https://nimotecode.com/releases/2.4.1)
+[Read the complete 2.5.3 release notes](https://nimotecode.com/releases/2.5.3) · [Previous release 2.5.1](https://nimotecode.com/releases/2.5.1)
 
-<a id="nimotehost"></a>
+<a id="nimote-connect-desktop"></a>
 
-## NimoteHost: leave the app, return to your work
+## Nimote Connect desktop companion
 
-**NimoteHost** is the optional, self-hosted companion for Linux, macOS and Windows. Start a terminal or compatible coding Agent from your phone, disconnect, and return to the work running on your computer through SSH.
+Nimote Connect is the computer-side companion for pairing devices and enabling optional public access to the computer’s SSH server. Its packages include the `nimoteconn` CLI and the Connect and Host services. The Host service supports managed terminal, task, and compatible Agent sessions over SSH.
 
-- Resume managed terminal sessions and compatible **Codex, Claude Code and OpenCode** conversations.
-- Review structured tool output, permission requests, task verification and diffs, depending on Host capabilities.
-- Use a standalone CLI or desktop manager, or build and extend the complete **Apache-2.0** source yourself.
+Use `nimoteconn` to check service status, enable or disable remote access, and collect diagnostics. The desktop GUI is included only when a release lists a matching package; current public Windows packages are CLI-only. Managed public routing and in-app Host sessions require Pro on Android and iOS. Direct SSH and personal Tailscale remain free.
 
-Install a compatible Host bundle on your development computer, keep it running, and connect through **Host → SSH connections** in NimoteCode 2.4.1 or later. Choose the bundle for the computer’s OS and CPU. Host and OS restarts interrupt running processes; Agent runtimes and authentication are configured separately. Ordinary SSH workspaces work without Host.
-
-[Setup guide](https://nimotecode.com/docs/host/getting-started) · [Host source](https://github.com/mobiledevloperlab/nimotehost) · [Nimote Connect Releases](https://github.com/mobiledevloperlab/nimote-connect/releases)
+[Setup guide](https://nimotecode.com/docs/connect) · [Host workflows](https://nimotecode.com/docs/host) · [Nimote Connect releases](https://github.com/mobiledevloperlab/nimote-connect/releases)
 
 ## AI with your own tools and providers
 
@@ -224,7 +217,7 @@ This is a vendor-authored, documentation-based snapshot, reviewed on the date ab
 
 ### Requirements and interpretation
 
-Check Free and Pro and your installed version for account-specific access. The NimoteHost service bundled with Nimote Connect powers managed sessions. Recovery, approvals and Task Inbox depend on the Host version, configuration and compatible Agent. The computer, service and managed process must stay running. Host sessions require Pro. Basic Local Linux runs on supported Android devices. Free includes basic Git, GitHub cloning, remote content search, 10 built-in Agent tasks per day, basic LSP and basic debugging. Git AI, advanced GitHub collaboration and advanced debugger controls require Pro. Nimote Connect managed public routing requires Pro on Android and iOS; direct SSH and personal Tailscale are free.
+Check Free and Pro and your installed version for account-specific access. The bundled Host service supports managed sessions. Recovery, approvals and Task Inbox depend on the Host version, configuration and compatible Agent. The computer, service and managed process must stay running. Host sessions require Pro. Basic Local Linux runs on supported Android devices. Free includes basic Git, GitHub cloning, remote content search, 10 built-in Agent tasks per day, basic LSP and basic debugging. Git AI, advanced GitHub collaboration and advanced debugger controls require Pro. Nimote Connect managed public routing requires Pro on Android and iOS; direct SSH and personal Tailscale are free.
 
 Blink Code integrates VS Code services; documented repository editing and extension access depend on the connected environment. LSP and AI Agent workflows were not independently confirmed for Blink and are not credited merely because it can open a remote IDE. Its local Unix commands do not constitute a full Linux environment. Mosh roaming and tmux reattachment have different requirements from structured Agent recovery.
 
@@ -278,13 +271,13 @@ These priorities are product judgments by the NimoteCode team, not measured mark
 
 [Report a bug or request a feature](https://github.com/mobiledevloperlab/nimote_issues/issues) · [Discord](https://discord.gg/tTxbpqYmhR) · [X](https://x.com/mobiledevlab) · [Website](https://nimotecode.com)
 
-For bug reports, include your app version, device and OS, workspace type, reproduction steps and relevant logs with credentials removed. Documentation fixes, translations and workflow examples are welcome as pull requests here. For Host code contributions, visit the [NimoteHost repository](https://github.com/mobiledevloperlab/nimotehost).
+For bug reports, include your app version, device and OS, workspace type, reproduction steps and relevant logs with credentials removed. Documentation fixes, translations and workflow examples are welcome as pull requests here. For Host workflow contributions, use the [Host guide](https://nimotecode.com/docs/host).
 
 ## About this repository
 
 **NimoteCode is a commercial, closed-source app.** This repository contains its official website, documentation, guides and release notes; it does not contain application source code.
 
-The separate [NimoteHost](https://github.com/mobiledevloperlab/nimotehost) source is licensed under Apache-2.0. [Linux Presets](https://github.com/mobiledevloperlab/nimote-linux-presets/blob/master/LICENSE) uses MIT. Published [Local Linux source bundles and license notices](https://nimotecode.com/docs/local-linux-source) cover third-party components. Those licenses apply to their respective components, not to the NimoteCode application or all content in this repository.
+Published [Local Linux source bundles and license notices](https://nimotecode.com/docs/local-linux-source) cover third-party components. Their licenses apply to those components, not to the NimoteCode application or all content in this repository.
 
 <details>
 <summary>Maintain the website and docs</summary>

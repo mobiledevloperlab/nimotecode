@@ -5,7 +5,7 @@ description: "Nimote Connect の対応パッケージ、セットアップ、CLI
 
 # Nimote Connect のセットアップ
 
-Nimote Connect は、パソコンの SSH サーバーへの管理されたネットワーク経路を提供します。NimoteCode の **Connect / Tailscale** 一覧で、この管理経路からペアリング済みのパソコンを選ぶときにインストールします。既存の SSH アドレス（個人用 Tailscale IP や MagicDNS 名を含む）に接続できる場合は、Connect なしで直接 SSH を利用できます。NimoteHost は独立して動作し、認証済みの SSH 接続を通じて高度な機能を提供します。
+Nimote Connect は、パソコンの SSH サーバーへの管理されたネットワーク経路を提供します。NimoteCode の **Connect / Tailscale** 一覧で、この管理経路からペアリング済みのパソコンを選ぶときにインストールします。既存の SSH アドレス（個人用 Tailscale IP や MagicDNS 名を含む）に接続できる場合は、Connect なしで直接 SSH を利用できます。Host サービスは独立して動作し、認証済みの SSH 接続を通じて高度な機能を提供します。
 
 Android と iOS で管理された Connect 経路からペアリング済み PC を選ぶには Pro が必要です。デスクトップ版のインストールは無料です。直接 SSH と個人用 Tailscale には Connect も Pro も不要です。
 
@@ -14,12 +14,12 @@ Android と iOS で管理された Connect 経路からペアリング済み PC 
 | すでに到達できる PC へスマートフォンから SSH する | 直接 SSH | 無料 |
 | 自分の tailnet でネットワークを越えて PC に接続する | 個人用 Tailscale | 無料 |
 | パブリック IP、ポート転送、別途 VPN なしでペアリング済み PC に接続する | Nimote Connect 管理経路 | Android と iOS で Pro |
-| 切断後もターミナル、タスク、Agent セッションを継続する | NimoteHost | Pro |
+| 切断後もターミナル、タスク、Agent セッションを継続する | Host サービス | Pro |
 
 
 NimoteCode の公開ネットワーク経由のデバイス接続には、接続先 PC への Nimote Connect のインストール、アカウントとのペアリング、公開接続の有効化が必要です。既存の SSH アドレスや個人用 Tailscale アドレスへの直接 SSH 接続には不要です。
 
-Connect は PC の SSH サーバーまでの通信経路です。接続後はリモートワークスペース、ファイル、SSH ターミナルを利用できます。NimoteHost セッションは永続タスクや Agent セッションのための別の任意機能で、公開 SSH やターミナルの前提ではありません。現在の商用パッケージには Host も同梱されています。
+Connect は PC の SSH サーバーまでの通信経路です。接続後はリモートワークスペース、ファイル、SSH ターミナルを利用できます。Host セッションは永続タスクや Agent セッションのための別の任意機能で、公開 SSH やターミナルの前提ではありません。現在の商用パッケージには Host も同梱されています。
 
 | 機能 | Connect | Host |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ Nimote Connect は OpenSSH 経由でパソコンに接続します。開始前�
 
 macOS は `shasum -a 256 -c nimote-connect-*-darwin-*.tar.gz.sha256`、Linux は `sha256sum -c nimote-connect-*-linux-*.tar.gz.sha256` で `OK` を確認してから展開します。Windows は PowerShell の `Get-FileHash .\nimote-connect-*-windows-*.zip -Algorithm SHA256` の値を `.sha256` の先頭の値と比較してください。
 
-macOS / Linux では展開先で通常のデスクトップユーザーとして `./install.sh` を実行します。Windows PowerShell では `.\install.ps1` を実行します。PC で OpenSSH を起動し、ペアリングを承認してから `~/.local/bin/nimoteconn remote-access enable` を実行します。GUI が明記されたパッケージの場合のみ、macOS では `~/Applications/NimoteConn.app`、Linux では `~/.local/bin/nimoteconn gui --connect` を利用できます。
+macOS / Linux では展開先で通常のデスクトップユーザーとして `./install.sh` を実行します。Windows PowerShell では `.\install.ps1` を実行します。PC で OpenSSH を起動し、ペアリングを承認してから `~/.local/bin/nimoteconn remote-access enable` を実行します。NimoteConn デスクトップ GUI が明記されたパッケージの場合のみ、macOS では `~/Applications/NimoteConn.app`、Linux では `~/.local/bin/nimoteconn gui --connect` を利用できます。
 
 CLI の主な操作は `nimoteconn status`（Connect）、`nimoteconn host status`（Host）、`nimoteconn remote-access status`（公開接続）、`nimoteconn remote-access disable`（無効化）、`nimoteconn doctor`（診断）、`nimoteconn restart`（再起動）、`nimoteconn logout`（ペアリング解除）です。Windows PowerShell では `nimoteconn` を `& "$env:LOCALAPPDATA\NimoteConnect\nimoteconn.exe"` に置き換えてください。`remote-access status` が準備完了または登録済みを示したら NimoteCode の **Connect / Tailscale** から選択します。
 

@@ -21,7 +21,7 @@ Los límites indicados corresponden a la versión 2.5.0. Consulta tu versión in
 
 Free incluye Git básico con fetch, push, pull, creación y cambio de ramas, además de clonación de GitHub y depuración básica. Free también incluye búsqueda de contenido remoto, hasta dos terminales activos, Linux local básico y 10 tareas del Agent integrado al día. Renombrar o borrar ramas, gestionar stashes, hacer merge o rebase manual, usar Git AI, la colaboración avanzada en GitHub, Docker y Dev Containers, evaluar o vigilar expresiones, tareas del Agent ilimitadas, IA integrada en el terminal, más de dos terminales, gestión de herramientas de Linux local y sesiones Host requieren Pro. Se aplican los permisos y los requisitos de compatibilidad.
 
-NimoteHost, los terminales remotos persistentes y la continuación de sesiones de IA desde otro dispositivo requieren Pro, incluido un acceso de prueba o Early Access válido.
+Host, los terminales remotos persistentes y la continuación de sesiones de IA desde otro dispositivo requieren Pro, incluido un acceso de prueba o Early Access válido.
 
 En Android e iOS, el acceso gestionado de Nimote Connect por internet requiere Pro y un equipo vinculado con acceso remoto activado. El SSH directo y Tailscale personal están disponibles por separado.
 

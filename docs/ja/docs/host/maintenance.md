@@ -1,35 +1,28 @@
 ---
-title: "サービス管理と更新 | NimoteHost"
-description: "NimoteHost：サービス管理と更新の手順と注意点。"
+title: "サービス状態と更新 | Host サービス"
+description: "Nimote Connect のサービス確認と同梱 Host サービスの更新方法。"
 ---
 
-# サービス管理と更新
+# サービス状態と更新
 
-Host を実行する PC で、SSH に使うアカウントから操作します。コマンドが PATH にない場合は下記の絶対パスを使用します。
-
-まず次のコマンドでサービスを確認します。以降のコマンドでも `nimotehost` の代わりに絶対パスを使用できます。
+Nimote Connect をインストールした PC で、同じユーザーアカウントから実行します。CLI の場所は macOS / Linux では `~/.local/bin/nimoteconn`、Windows では `%LOCALAPPDATA%\NimoteConnect\nimoteconn.exe` です。
 
 ```sh
-"$HOME/.local/share/nimotehost/nimotehost" deploy status
+~/.local/bin/nimoteconn status
+~/.local/bin/nimoteconn host status
 ```
+
+Windows PowerShell の場合：
 
 ```powershell
-& "$env:LOCALAPPDATA\NimoteHost\nimotehost.exe" deploy status
+& "$env:LOCALAPPDATA\NimoteConnect\nimoteconn.exe" status
+& "$env:LOCALAPPDATA\NimoteConnect\nimoteconn.exe" host status
 ```
 
-## 状態の確認と起動
-
-| コマンド | 動作 |
-| --- | --- |
-| `nimotehost --version` | 導入済み CLI のバージョンを表示します。 |
-| `nimotehost deploy status` | サービスの状態を表示します。`"running": false` は停止中です。 |
-| `nimotehost deploy start` | 導入済みのバックグラウンドサービスを起動し、応答を待ちます。 |
-| `nimotehost deploy stop` | 実行中の作業がないときにサービスを停止します。 |
-| `nimotehost agents` | 稼働中の Host が見つけた Agent ツールを確認します。 |
-| `nimotehost tools refresh` | セッションを再起動せずツール検出を更新します。 |
+1 つ目は Connect サービス、2 つ目は同梱の Host サービスを確認します。CLI が `PATH` にあれば、絶対パスの代わりに `nimoteconn` を使えます。
 
 ## Nimote Connect を更新する
 
-Host の作業を終えてから、対象の macOS・Linux で NimoteCode の更新案内を使います。手動更新や削除は上流の手順を参照し、導入時と同じユーザーで実施してください。
+更新前に実行中の Host 作業を終了してください。対応する macOS / Linux PC では NimoteCode の Nimote Connect 更新機能を使います。手動での導入や削除は [Nimote Connect ガイド](/ja/docs/connect)に従い、導入時と同じアカウントで行ってください。
 
-[Nimote Connect Releases](https://github.com/mobiledevloperlab/nimote-connect/releases) · [概要](/ja/docs/host)
+[Nimote Connect Releases](https://github.com/mobiledevloperlab/nimote-connect/releases) · [Host サービスの概要](/ja/docs/host)

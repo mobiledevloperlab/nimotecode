@@ -11,6 +11,12 @@ This is the public record of notable product updates. For setup help, use the [d
 
 ## 2026
 
+### Version 2.5.3 · December 15, 2026
+
+Manage multiple AI accounts, run more coding agents, reopen recent workspaces with their editor state restored, and work with legacy text encodings. This release also improves agent controls, terminal command search, and the mobile workbench.
+
+[Read the complete 2.5.3 release notes](/releases/2.5.3)
+
 ### Version 2.5.0 · November 29, 2026
 
 Connect to paired computers, resume persistent terminals with Pro, use inline terminal AI, and install Nimote Connect over SSH.

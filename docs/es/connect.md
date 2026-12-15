@@ -22,13 +22,13 @@ Móvil (NimoteCode)
 | SSH directo a una dirección accesible | Sí | Sí |
 | Tailscale personal | Sí | Sí |
 | Ruta gestionada de Nimote Connect | No | Sí, en Android e iOS |
-| Sesiones NimoteHost | No | Sí |
+| Sesiones Host | No | Sí |
 
 Instalar Nimote Connect es gratis. La ruta gestionada y las sesiones Host de la app requieren Pro. SSH directo y Tailscale personal siguen siendo gratuitos.
 
 ## Configuración en tres pasos
 
-1. Instala Nimote Connect para macOS, Linux o Windows en el ordenador. El paquete incluye la CLI `nimoteconn` y el servicio NimoteHost.
+1. Instala Nimote Connect para macOS, Linux o Windows en el ordenador. El paquete incluye la CLI `nimoteconn` y el servicio Host.
 2. Vincula el ordenador a tu cuenta Nimote y activa el acceso público en la GUI o la CLI.
 3. En NimoteCode, abre **Máquinas -> Connect / Tailscale**, selecciona el equipo vinculado e inicia sesión con una cuenta SSH de ese ordenador. Verifica la huella del host en la primera conexión.
 
@@ -44,7 +44,7 @@ El paquete de Windows es solo CLI. La [guía de instalación](/es/docs/connect) 
 
 ## Mantén las sesiones con Host
 
-Nimote Connect también instala NimoteHost. Con Host, los terminales gestionados, las tareas y las sesiones de Agent compatibles siguen ejecutándose en el ordenador después de desconectar el cliente. Reconecta para revisar la salida y responder a las aprobaciones. Las sesiones Host requieren Pro.
+Nimote Connect también instala Host. Con Host, los terminales gestionados, las tareas y las sesiones de Agent compatibles siguen ejecutándose en el ordenador después de desconectar el cliente. Reconecta para revisar la salida y responder a las aprobaciones. Las sesiones Host requieren Pro.
 
 <div class="seo-cta">
   <p><strong>Configura Nimote Connect</strong></p>

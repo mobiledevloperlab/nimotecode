@@ -8,11 +8,11 @@ description: Abre tu proyecto desde el móvil y conéctate a tu ordenador para e
 <div class="product-reference">
 
 <details>
-<summary>Novedades en 2.5.0</summary>
+<summary>Novedades en 2.5.3</summary>
 
-NimoteCode 2.5.0 permite [conectar con un equipo vinculado mediante Tailscale personal](/es/docs/ssh#paired-computers) o una [ruta Pro de Nimote Connect](/es/docs/connect), [reanudar un terminal SSH con tmux](/es/docs/terminal#persistent-ssh-terminal) o [instalar Nimote Connect por SSH](/es/docs/host/getting-started#install-over-ssh).
+NimoteCode 2.5.3 admite varias cuentas de IA, inicio de sesión con agentes compatibles, Pi Coding Agent y agentes ACP o Pi personalizados. Reabre espacios locales y SSH recientes con el estado del editor restaurado y abre o guarda archivos con codificaciones antiguas de forma segura.
 
-[Novedades en 2.5.0](/es/releases/2.5.0)
+[Novedades en 2.5.3](/es/releases/2.5.3)
 
 </details>
 

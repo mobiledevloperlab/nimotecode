@@ -5,7 +5,7 @@ description: "Configuración, procedimientos y referencia de la interfaz: Inicio
 
 # Inicio rápido
 
-En **Máquinas → Añadir máquina**, elige SSH, Nimote Connect, Red local o Tailscale. Selecciona la máquina para abrir su espacio en el IDE, el terminal o la IA. Configura NimoteHost para sesiones persistentes, tareas remotas y aprobaciones. Las funciones de NimoteHost requieren herramientas compatibles y acceso Pro.
+En **Máquinas → Añadir máquina**, elige SSH, Nimote Connect, Red local o Tailscale. Selecciona la máquina para abrir su espacio en el IDE, el terminal o la IA. Configura Host para sesiones persistentes, tareas remotas y aprobaciones. Las funciones de Host requieren herramientas compatibles y acceso Pro.
 
 [Free y Pro](/es/pro)
 
@@ -24,7 +24,7 @@ En NimoteCode 2.5.0 puedes [conectar con un equipo vinculado mediante Tailscale 
 
 En el IDE completo puedes abrir archivos del dispositivo, conectar por SSH, abrir un proyecto de GitHub o usar Local Linux en Android compatible. También puedes explorar el proyecto de ejemplo.
 
-La aplicación ofrece cuatro modos: **Terminal rápido** para SSH, Linux y comandos; **Espacio de trabajo de IA** para conversaciones, agentes y tareas; **IDE completo** para archivos, Git y desarrollo con IA; y **Host** para tareas remotas y sesiones de Agent persistentes con NimoteHost. Usa el selector de modo para cambiar de vista. La ubicación del proyecto se elige por separado: puedes editar archivos del dispositivo, pero ejecutar comandos requiere SSH o Local Linux.
+La aplicación ofrece cuatro modos: **Terminal rápido** para SSH, Linux y comandos; **Espacio de trabajo de IA** para conversaciones, agentes y tareas; **IDE completo** para archivos, Git y desarrollo con IA; y **Host** para tareas remotas y sesiones de Agent persistentes con Host. Usa el selector de modo para cambiar de vista. La ubicación del proyecto se elige por separado: puedes editar archivos del dispositivo, pero ejecutar comandos requiere SSH o Local Linux.
 
 <div class="doc-screenshots">
   <DocScreenshot file="startup-light.jpg" caption="Pantalla de bienvenida con tema claro." />

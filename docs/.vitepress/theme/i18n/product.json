@@ -104,8 +104,8 @@
         "Leave it running",
         "Reconnect and review"
       ],
-      "note": "Nimote Connect installs the NimoteHost service that runs managed terminals, tasks, and compatible Agent sessions. Use an SSH account that can access the project, and keep the computer and its Host service running. In-app Host sessions require Pro.",
-      "link": "Explore NimoteHost",
+      "note": "Nimote Connect includes a Host service for managed terminals, tasks, and compatible Agent sessions. Use an SSH account that can access the project, and keep the computer and its Host service running. In-app Host sessions require Pro.",
+      "link": "Explore Host sessions",
       "caption": "Managed sessions on your computer"
     }
   },
@@ -214,8 +214,8 @@
         "保持运行",
         "重连并检查结果"
       ],
-      "note": "Nimote Connect 会安装运行托管终端、任务和兼容 Agent 会话所需的 NimoteHost 服务。请使用有权访问项目的 SSH 账号，并保持电脑和 Host 服务运行。App 内的 Host 会话需要 Pro。",
-      "link": "了解 NimoteHost",
+      "note": "Nimote Connect 安装包包含用于托管终端、任务和兼容 Agent 会话的 Host 服务。请使用有权访问项目的 SSH 账号，并保持电脑和 Host 服务运行。App 内的 Host 会话需要 Pro。",
+      "link": "了解 Host 会话",
       "caption": "管理电脑上的会话"
     }
   },
@@ -324,8 +324,8 @@
         "実行を継続",
         "再接続して確認"
       ],
-      "note": "Nimote Connect には、ターミナル、タスク、対応 Agent セッションを管理する NimoteHost サービスが含まれます。プロジェクトにアクセスできる SSH アカウントを使い、PC と Host サービスを稼働させてください。アプリ内の Host セッションには Pro が必要です。",
-      "link": "NimoteHost を詳しく見る",
+      "note": "Nimote Connect には、ターミナル、タスク、対応 Agent セッションを管理する Host サービスが含まれます。プロジェクトにアクセスできる SSH アカウントを使い、PC と Host サービスを稼働させてください。アプリ内の Host セッションには Pro が必要です。",
+      "link": "Host セッションを見る",
       "caption": "PC 上のセッションを管理"
     }
   },
@@ -434,8 +434,8 @@
         "실행 유지",
         "다시 연결해 확인"
       ],
-      "note": "Nimote Connect에는 터미널, 작업, 호환 Agent 세션을 관리하는 NimoteHost 서비스가 포함됩니다. 프로젝트에 접근할 수 있는 SSH 계정을 사용하고 컴퓨터와 Host 서비스를 계속 실행하세요. 앱에서 Host 세션을 사용하려면 Pro가 필요합니다.",
-      "link": "NimoteHost 알아보기",
+      "note": "Nimote Connect 패키지에는 터미널, 작업, 호환 Agent 세션을 관리하는 Host 서비스가 포함됩니다. 프로젝트에 접근할 수 있는 SSH 계정을 사용하고 컴퓨터와 Host 서비스를 계속 실행하세요. 앱에서 Host 세션을 사용하려면 Pro가 필요합니다.",
+      "link": "Host 세션 알아보기",
       "caption": "컴퓨터의 세션 관리"
     }
   },
@@ -544,8 +544,8 @@
         "Déjala en ejecución",
         "Reconecta y revisa"
       ],
-      "note": "Nimote Connect incluye el servicio NimoteHost que gestiona terminales, tareas y sesiones de Agent compatibles. Usa una cuenta SSH con acceso al proyecto y mantén el equipo y el servicio Host en ejecución. Las sesiones Host en la app requieren Pro.",
-      "link": "Explorar NimoteHost",
+      "note": "El paquete de Nimote Connect incluye el servicio Host para gestionar terminales, tareas y sesiones de Agent compatibles. Usa una cuenta SSH con acceso al proyecto y mantén el equipo y el servicio Host en ejecución. Las sesiones Host en la app requieren Pro.",
+      "link": "Explorar las sesiones Host",
       "caption": "Sesiones gestionadas en tu ordenador"
     }
   }

@@ -14,6 +14,13 @@ description: Product updates, new capabilities, fixes and compatibility notes fo
 
 ## 2026
 
+### バージョン 2.5.3 · 2026 年 12 月 15 日
+
+複数の AI アカウントとより多くのコーディング Agent に対応。最近のワークスペース状態を復元し、従来の文字コードを扱えます。Agent 操作、コマンド検索、モバイルワークベンチも改善しました。
+
+[2.5.3 のリリースノートを読む](/ja/releases/2.5.3)
+
+
 ### バージョン 2.5.0 · 2026 年 11 月 29 日
 
 ペアリング済み PC に接続し、Pro の永続ターミナルとターミナル内 AI を利用して、SSH 経由で Nimote Connect をインストールできます。
