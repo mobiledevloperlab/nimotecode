@@ -18,7 +18,10 @@ function gitDate(file) {
   const path = relative(root, file)
   const dirty = execFileSync('git', ['status', '--porcelain', '--', path], { cwd: root, encoding: 'utf8' }).trim()
   if (dirty) return today
-  return execFileSync('git', ['log', '-1', '--format=%cs', '--', path], { cwd: root, encoding: 'utf8' }).trim()
+  // %cs uses the committer's local timezone. Normalize the commit instant to
+  // UTC so a commit near midnight cannot produce a future date in CI.
+  const committedAt = execFileSync('git', ['log', '-1', '--format=%cI', '--', path], { cwd: root, encoding: 'utf8' }).trim()
+  return committedAt ? new Date(committedAt).toISOString().slice(0, 10) : ''
 }
 
 function declaredDate(file) {
@@ -30,7 +33,7 @@ function declaredDate(file) {
 function latestDate(files) {
   const dates = files.flatMap((file) => [gitDate(file), declaredDate(file)]).filter(Boolean).sort()
   if (!dates.length) throw new Error(`No source date for ${files.join(', ')}`)
-  return dates.at(-1)
+  return dates.at(-1) > today ? today : dates.at(-1)
 }
 
 function markdownSource(pathname) {
