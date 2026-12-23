@@ -11,6 +11,12 @@ This is the public record of notable product updates. For setup help, use the [d
 
 ## 2026
 
+### Version 2.5.4 · December 16, 2026
+
+Choose OpenAI Responses in AI settings to connect to OpenAI or a compatible gateway. Configure the model ID, authentication, streaming, and reasoning effort; attach media in standalone chat when the model supports it. Android Local Linux lists Ubuntu, Debian, Alpine Linux, and Kali Linux, and removes the experimental label after all four passed acceptance testing.
+
+[Read the complete 2.5.4 release notes](/releases/2.5.4)
+
 ### Version 2.5.3 · December 15, 2026
 
 Manage multiple AI accounts, run more coding agents, reopen recent workspaces with their editor state restored, and work with legacy text encodings. This release also improves agent controls, terminal command search, and the mobile workbench.

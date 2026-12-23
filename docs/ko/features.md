@@ -8,11 +8,11 @@ description: 휴대폰에서 프로젝트를 열고 개발 컴퓨터에 연결�
 <div class="product-reference">
 
 <details>
-<summary>2.5.3 새로운 기능</summary>
+<summary>2.5.4 새로운 기능</summary>
 
-NimoteCode 2.5.3은 여러 AI 계정, 지원되는 에이전트 로그인, Pi Coding Agent, 사용자 지정 ACP 또는 Pi 에이전트를 지원합니다. 최근 로컬 또는 SSH 작업 공간을 편집기 상태와 함께 복원하고 기존 인코딩 파일을 안전하게 열고 저장할 수 있습니다.
+AI 설정에서 OpenAI Responses를 선택해 OpenAI 또는 호환 게이트웨이에 연결할 수 있습니다. 모델 ID, 인증, 스트리밍, 추론 강도를 설정하고 모델이 지원하면 독립 채팅에 미디어를 첨부할 수 있습니다. Android Local Linux에는 Ubuntu, Debian, Alpine Linux, Kali Linux가 표시됩니다. 네 배포판 모두 승인 테스트를 통과해 실험 기능 표시가 제거되었습니다.
 
-[2.5.3 새로운 기능](/ko/releases/2.5.3)
+[2.5.4 새로운 기능](/ko/releases/2.5.4)
 
 </details>
 

@@ -7,7 +7,7 @@ description: "Configuración, procedimientos y referencia de la interfaz: Config
 
 ## Añadir una configuración de modelo
 
-Abra **AI Configuration**, seleccione **Add Model** y elija un proveedor. Introduzca un nombre visible, la clave API, la Base URL y el nombre del modelo, y guarde los cambios. Su cuenta del proveedor debe tener acceso al modelo. NimoteCode no incluye tokens del proveedor.
+Abra **AI Configuration**, seleccione **Add Model** y elija un proveedor. OpenAI Responses permite conectarse a OpenAI o a una pasarela compatible y configurar el ID del modelo, la autenticación, la transmisión y el nivel de razonamiento. Introduzca un nombre visible, la clave API, la Base URL y el nombre del modelo, y guarde los cambios. Su cuenta del proveedor debe tener acceso al modelo. NimoteCode no incluye tokens del proveedor.
 
 <div class="doc-screenshots">
   <DocScreenshot file="ai-provider-overview.png" caption="AI Configuration con un modelo guardado y ajustes generales." />

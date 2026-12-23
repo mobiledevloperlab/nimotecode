@@ -7,7 +7,7 @@ description: "AI と接続の設定の設定、操作手順、画面の説明。
 
 ## モデル設定を追加する
 
-**AI Configuration** を開き、**Add Model** を選択してプロバイダーを選びます。表示名、API キー、Base URL、モデル名を入力して保存します。モデルはプロバイダーのアカウントで利用できる必要があります。NimoteCode にプロバイダーのトークン利用枠は含まれません。
+**AI Configuration** を開き、**Add Model** を選択してプロバイダーを選びます。OpenAI Responses では OpenAI または互換ゲートウェイに接続し、モデル ID、認証、ストリーミング、推論強度を設定できます。表示名、API キー、Base URL、モデル名を入力して保存します。モデルはプロバイダーのアカウントで利用できる必要があります。NimoteCode にプロバイダーのトークン利用枠は含まれません。
 
 <div class="doc-screenshots">
   <DocScreenshot file="ai-provider-overview.png" caption="保存済みモデルと共通設定を表示する AI Configuration。" />

@@ -7,7 +7,7 @@ description: "AI 与连接配置的配置、操作步骤与界面说明。"
 
 ## 添加模型配置
 
-打开 **AI Configuration**，点击 **Add Model** 并选择 Provider。可使用 OpenAI、Anthropic、Google Gemini、xAI Grok、DeepSeek、阿里云 Qwen、OpenRouter、Groq、SiliconFlow、StepFun、智谱 AI/GLM、Moonshot AI、Ollama 或兼容 OpenAI 接口的模板。填写显示名称、需要时的 API Key、Base URL 和模型名称后保存。模型须对你的 Provider 账户开放；NimoteCode 不包含模型 Token 额度。
+打开 **AI Configuration**，点击 **Add Model** 并选择 Provider。可使用 OpenAI Responses、Anthropic、Google Gemini、xAI Grok、DeepSeek、阿里云 Qwen、OpenRouter、Groq、SiliconFlow、StepFun、智谱 AI/GLM、Moonshot AI、Ollama 或兼容 OpenAI 接口的模板。OpenAI Responses 可连接 OpenAI 或兼容网关，并配置模型 ID、身份验证、流式输出和推理强度。填写显示名称、需要时的 API Key、Base URL 和模型名称后保存。模型须对你的 Provider 账户开放；NimoteCode 不包含模型 Token 额度。
 
 <div class="doc-screenshots">
   <DocScreenshot file="ai-provider-overview.png" caption="AI Configuration 中已保存的模型与通用设置。" />

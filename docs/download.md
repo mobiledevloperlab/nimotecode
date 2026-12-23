@@ -1,14 +1,14 @@
 ---
 title: Download NimoteCode | Mobile IDE for Android and iOS
 description: Download NimoteCode, the mobile AI development workspace for local and SSH projects. Edit, run, review and verify real projects from Android, iPhone or iPad.
-lastUpdated: "2026-12-02"
+lastUpdated: "2026-12-16"
 ---
 
 <DownloadPage />
 
 ## Choose the right setup
 
-The current stable release is **NimoteCode 2.5.3**, published December 15, 2026. Install the mobile app first, then choose where the project and its command-line tools will run.
+The current stable release is **NimoteCode 2.5.4**, published December 16, 2026. Install the mobile app first, then choose where the project and its command-line tools will run.
 
 | Platform | Minimum requirement | What runs on the device |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ Free includes local and SSH workspaces, basic Git, up to two active terminals, b
 
 AI is BYOK: add your own provider credentials or a reachable compatible endpoint such as Ollama. Provider usage is billed separately, no model credits are included, and NimoteCode does not bundle a phone-local AI model.
 
-Review [2.5.3 release notes](/releases/2.5.3), [all releases](/releases/), or the [official GitHub release assets and checksums](https://github.com/mobiledevloperlab/nimotecode/releases/tag/v2.5.3) before installing outside an app store.
+Review [2.5.4 release notes](/releases/2.5.4), [all releases](/releases/), or the [official GitHub release assets and checksums](https://github.com/mobiledevloperlab/nimotecode/releases/tag/v2.5.4) before installing outside an app store.
 
 <div class="download-page">
 <section style="margin-top: var(--nimote-space-10)">

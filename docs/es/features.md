@@ -8,11 +8,11 @@ description: Abre tu proyecto desde el móvil y conéctate a tu ordenador para e
 <div class="product-reference">
 
 <details>
-<summary>Novedades en 2.5.3</summary>
+<summary>Novedades en 2.5.4</summary>
 
-NimoteCode 2.5.3 admite varias cuentas de IA, inicio de sesión con agentes compatibles, Pi Coding Agent y agentes ACP o Pi personalizados. Reabre espacios locales y SSH recientes con el estado del editor restaurado y abre o guarda archivos con codificaciones antiguas de forma segura.
+Elige OpenAI Responses en los ajustes de IA para conectarte a OpenAI o a una pasarela compatible. Configura el ID del modelo, la autenticación, la transmisión y el nivel de razonamiento; adjunta medios en el chat independiente si el modelo los admite. Android Local Linux muestra Ubuntu, Debian, Alpine Linux y Kali Linux. Las cuatro distribuciones superaron las pruebas de aceptación y dejaron de marcarse como experimentales.
 
-[Novedades en 2.5.3](/es/releases/2.5.3)
+[Novedades en 2.5.4](/es/releases/2.5.4)
 
 </details>
 

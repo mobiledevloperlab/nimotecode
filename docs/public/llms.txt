@@ -7,7 +7,7 @@
 - [Features](https://nimotecode.com/features): IDE, Terminal, AI and Host modes and their prerequisites.
 - [Free and Pro](https://nimotecode.com/pro): Plan comparison, trial terms and in-app pricing.
 - [Download](https://nimotecode.com/download): Official stores, system requirements, workspace choices, AI costs and companion download.
-- [Release notes](https://nimotecode.com/releases/): Published stable releases. NimoteCode 2.5.3 is the current stable release, published December 15, 2026.
+- [Release notes](https://nimotecode.com/releases/): Published stable releases. NimoteCode 2.5.4 is the current stable release, published December 16, 2026.
 - [Product reference](https://nimotecode.com/llms-full.txt): Platform, entitlement and companion-product details.
 
 ## Documentation

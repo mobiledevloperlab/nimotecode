@@ -7,7 +7,7 @@ description: "AI 및 연결 설정 설정, 사용 절차 및 화면 안내."
 
 ## 모델 설정 추가
 
-**AI Configuration**을 열고 **Add Model**을 선택한 다음 제공업체를 선택합니다. 표시 이름, API 키, Base URL, 모델 이름을 입력하고 저장합니다. 해당 모델을 제공업체 계정에서 사용할 수 있어야 합니다. NimoteCode에는 제공업체의 토큰 사용량이 포함되지 않습니다.
+**AI Configuration**을 열고 **Add Model**을 선택한 다음 제공업체를 선택합니다. OpenAI Responses는 OpenAI 또는 호환 게이트웨이에 연결하며 모델 ID, 인증, 스트리밍, 추론 강도를 설정할 수 있습니다. 표시 이름, API 키, Base URL, 모델 이름을 입력하고 저장합니다. 해당 모델을 제공업체 계정에서 사용할 수 있어야 합니다. NimoteCode에는 제공업체의 토큰 사용량이 포함되지 않습니다.
 
 <div class="doc-screenshots">
   <DocScreenshot file="ai-provider-overview.png" caption="저장된 모델과 일반 설정을 표시하는 AI Configuration." />

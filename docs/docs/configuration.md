@@ -9,7 +9,7 @@ AI provider configuration is separate from your NimoteCode account and subscript
 
 ## Add a model configuration
 
-Open **AI Configuration**, select **Add Model**, and choose a provider. Templates are available for OpenAI, Anthropic, Google Gemini, xAI Grok, DeepSeek, Alibaba Qwen, OpenRouter, Groq, SiliconFlow, StepFun, Zhipu AI/GLM, Moonshot AI, and Ollama, as well as a custom OpenAI-compatible endpoint. Enter a display name, API key where required, Base URL, and model name, then save. The model must be accessible through your provider account. NimoteCode does not include provider tokens.
+Open **AI Configuration**, select **Add Model**, and choose a provider. Templates include OpenAI Responses, which connects to OpenAI or a compatible gateway and lets you configure the model ID, authentication, streaming, and reasoning effort. Other templates include Anthropic, Google Gemini, xAI Grok, DeepSeek, Alibaba Qwen, OpenRouter, Groq, SiliconFlow, StepFun, Zhipu AI/GLM, Moonshot AI, and Ollama, as well as a custom OpenAI-compatible endpoint. Enter a display name, API key where required, Base URL, and model name, then save. The model must be accessible through your provider account. NimoteCode does not include provider tokens.
 
 <div class="doc-screenshots">
   <DocScreenshot file="ai-provider-overview.png" caption="AI Configuration with a saved model and general settings." />

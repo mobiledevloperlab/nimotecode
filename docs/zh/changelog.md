@@ -11,6 +11,12 @@ description: NimoteCode 的产品更新、新能力、修复与兼容性说明�
 
 ## 2026
 
+### 版本 2.5.4 · 2026 年 12 月 16 日
+
+在 AI 设置中选择 OpenAI Responses，连接 OpenAI 或兼容网关，并配置模型 ID、身份验证、流式输出和推理强度。模型支持时，可在独立聊天中添加媒体附件。Android Local Linux 列出 Ubuntu、Debian、Alpine Linux 和 Kali Linux；四种发行版均已通过验收，不再标记为实验性功能。
+
+[阅读完整 2.5.4 发布说明](/zh/releases/2.5.4)
+
 ### 版本 2.5.3 · 2026 年 12 月 15 日
 
 支持管理多个 AI 账号、运行更多编程 Agent、恢复最近工作区的编辑状态，并读写旧编码文本。本次还改进了 Agent 操作、终端命令搜索和手机工作台。

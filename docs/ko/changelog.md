@@ -14,6 +14,12 @@ description: Product updates, new capabilities, fixes and compatibility notes fo
 
 ## 2026
 
+### 버전 2.5.4 · 2026년 12월 16일
+
+AI 설정에서 OpenAI Responses를 선택해 OpenAI 또는 호환 게이트웨이에 연결할 수 있습니다. 모델 ID, 인증, 스트리밍, 추론 강도를 설정하고 모델이 지원하면 독립 채팅에 미디어를 첨부할 수 있습니다. Android Local Linux에는 Ubuntu, Debian, Alpine Linux, Kali Linux가 표시됩니다. 네 배포판 모두 승인 테스트를 통과해 실험 기능 표시가 제거되었습니다.
+
+[2.5.4 전체 릴리스 노트](/ko/releases/2.5.4)
+
 ### 버전 2.5.3 · 2026년 12월 15일
 
 여러 AI 계정과 더 많은 코딩 에이전트를 지원하고 최근 작업 공간 상태를 복원하며 기존 인코딩 파일을 다룹니다. 에이전트 조작, 명령 검색, 모바일 작업 공간도 개선했습니다.

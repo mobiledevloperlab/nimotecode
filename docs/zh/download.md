@@ -1,14 +1,14 @@
 ---
 title: 下载 NimoteCode | Android 与 iOS 移动 IDE
 description: 下载 NimoteCode 移动 AI 开发工作台，在 Android、iPhone 或 iPad 上编辑、运行、审查并验证本地或 SSH 项目。
-lastUpdated: "2026-12-02"
+lastUpdated: "2026-12-16"
 ---
 
 <DownloadPage />
 
 ## 选择适合你的安装方式
 
-当前稳定版是 **NimoteCode 2.5.3**，发布于 2026 年 12 月 15 日。先安装移动 App，再决定项目和命令行工具运行在哪里。
+当前稳定版是 **NimoteCode 2.5.4**，发布于 2026 年 12 月 16 日。先安装移动 App，再决定项目和命令行工具运行在哪里。
 
 | 平台 | 最低要求 | 设备端能力 |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ Free 包含本地与 SSH 工作区、基础 Git、最多两个活动终端、基
 
 AI 采用 BYOK：使用你自己的模型服务凭据，也可配置能够访问的 Ollama 等兼容端点。模型费用由提供商另行收取，订阅不含模型额度，NimoteCode 也不内置在手机本地运行的 AI 模型。
 
-安装非商店版本前，请查看 [2.5.3 发布说明](/zh/releases/2.5.3)、[全部版本](/zh/releases/)以及[官方 GitHub 资产与校验文件](https://github.com/mobiledevloperlab/nimotecode/releases/tag/v2.5.3)。
+安装非商店版本前，请查看 [2.5.4 发布说明](/zh/releases/2.5.4)、[全部版本](/zh/releases/)以及[官方 GitHub 资产与校验文件](https://github.com/mobiledevloperlab/nimotecode/releases/tag/v2.5.4)。
 
 <div class="download-page">
 <section style="margin-top: var(--nimote-space-10)">
