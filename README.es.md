@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nimotecode.com/es/releases/2.5.3"><img src="https://img.shields.io/badge/NimoteCode-2.5.3-2563EB?style=flat-square" alt="NimoteCode 2.5.3"></a>
+  <a href="https://nimotecode.com/es/releases/2.5.4"><img src="https://img.shields.io/badge/NimoteCode-2.5.4-2563EB?style=flat-square" alt="NimoteCode 2.5.4"></a>
   <a href="https://nimotecode.com/es/docs"><img src="https://img.shields.io/badge/docs-online-2563EB?style=flat-square" alt="Documentation"></a>
 </p>
 
@@ -26,7 +26,7 @@
   <a href="#workflow">Flujo de trabajo</a> ·
   <a href="#workspace-modes">Cuatro modos</a> ·
   <a href="#quick-start">Inicio rápido</a> ·
-  <a href="#latest-release">2.5.3 · Publicada</a> ·
+  <a href="#latest-release">2.5.4 · Publicada</a> ·
   <a href="#nimote-connect-desktop">Nimote Connect para el ordenador</a> ·
   <a href="https://nimotecode.com/es/docs">Documentación</a> ·
   <a href="https://github.com/mobiledevloperlab/nimote_issues/issues">Informar de un problema</a>
@@ -59,7 +59,7 @@ Explora el espacio de trabajo en el vídeo, o [ábrelo directamente](https://git
 | **Verificar cada cambio** | Comandos y tareas del proyecto junto al estado, historial y diferencias Git. |
 | **Colaborar con IA** | Chat, Agent integrado, herramientas MCP y agentes ACP compatibles. |
 | **Retomar trabajo remoto** | Sesiones gestionadas por el servicio Host que continúan en tu ordenador tras desconectar. |
-| **Trabajar localmente en Android** | Ubuntu mediante PRoot, Bash, Git y SSH sin root. |
+| **Trabajar localmente en Android** | Ubuntu, Debian, Alpine Linux o Kali Linux con Bash, Git y SSH, sin root. |
 
 <a id="workspace-modes"></a>
 
@@ -149,21 +149,19 @@ Sigue un flujo móvil completo: abre el proyecto SSH, inspecciona el código, co
 | --- | --- | --- |
 | **Local** | En tu dispositivo, para explorar y editar. | Una carpeta accesible; las carpetas externas autorizadas tienen limitaciones de herramientas. |
 | **SSH** | En un host Linux, macOS o Windows. | Servidor SSH accesible, proyecto y herramientas instaladas. |
-| **Android Local Linux** | Ubuntu en Android; proyectos locales compartidos en `/mnt/local`. | Android 8+ ARM64 / x86_64 compatible. |
+| **Android Local Linux** | Ubuntu, Debian, Alpine Linux o Kali Linux en Android; proyectos locales compartidos en `/mnt/local`. | Android 8+ ARM64 / x86_64 compatible. |
 | **Host** | En tu ordenador, gestionado por el servicio Host. | SSH y un servicio Host compatible en ejecución. |
 
 Local Linux no está disponible en iPhone o iPad; utiliza un host SSH para ejecutar comandos de desarrollo. Git, LSP, depuración, Tasks, vigilancia de archivos y Agent necesitan una ruta nativa. Las funciones dependen del entorno, las herramientas instaladas y los permisos de acceso de la aplicación.
 
 <a id="latest-release"></a>
 
-## NimoteCode 2.5.3 · Publicada
+## NimoteCode 2.5.4 · Publicada
 
-- Gestiona varias cuentas de IA, inicia sesión con agentes compatibles y usa Pi Coding Agent o agentes ACP y Pi personalizados. Las opciones del modo Host dependen del paquete Nimote Connect y la configuración local.
-- Reabre espacios locales o SSH y recupera pestañas, archivo activo, cursor y desplazamiento.
-- Abre y guarda archivos con codificaciones antiguas, con protección frente a la pérdida de caracteres.
-- Añade equipos a favoritos y busca comandos guardados; mejora los controles de agentes, Markdown y diseño móvil.
+- Conéctate a OpenAI o a una pasarela compatible con el proveedor OpenAI Responses; configura el ID del modelo, la autenticación, la transmisión y el nivel de razonamiento. Adjunta medios en el chat independiente si el modelo los admite.
+- Android Local Linux muestra Ubuntu, Debian, Alpine Linux y Kali Linux. Las cuatro distribuciones superaron las pruebas de aceptación y ya no se marcan como experimentales.
 
-[Leer las notas completas de 2.5.3](https://nimotecode.com/es/releases/2.5.3) · [Versión anterior 2.5.1](https://nimotecode.com/es/releases/2.5.1)
+[Leer las notas completas de 2.5.4](https://nimotecode.com/es/releases/2.5.4) · [Versión anterior 2.5.3](https://nimotecode.com/es/releases/2.5.3)
 
 <a id="nimote-connect-desktop"></a>
 

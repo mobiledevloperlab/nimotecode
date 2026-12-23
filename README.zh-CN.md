@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nimotecode.com/zh/releases/2.5.3"><img src="https://img.shields.io/badge/NimoteCode-2.5.3-2563EB?style=flat-square" alt="NimoteCode 2.5.3"></a>
+  <a href="https://nimotecode.com/zh/releases/2.5.4"><img src="https://img.shields.io/badge/NimoteCode-2.5.4-2563EB?style=flat-square" alt="NimoteCode 2.5.4"></a>
   <a href="https://nimotecode.com/zh/docs"><img src="https://img.shields.io/badge/docs-中文-2563EB?style=flat-square" alt="Documentation"></a>
 </p>
 
@@ -26,7 +26,7 @@
   <a href="#workflow">实景工作流</a> ·
   <a href="#workspace-modes">四种模式</a> ·
   <a href="#quick-start">快速开始</a> ·
-  <a href="#latest-release">2.5.3 · 已发布</a> ·
+  <a href="#latest-release">2.5.4 · 已发布</a> ·
   <a href="#nimote-connect-desktop">Nimote Connect 电脑端配套服务</a> ·
   <a href="https://nimotecode.com/zh/docs">文档</a> ·
   <a href="https://github.com/mobiledevloperlab/nimote_issues/issues">反馈问题</a>
@@ -57,7 +57,7 @@ NimoteCode 是面向**本地与 SSH 项目的移动 IDE**。从浏览源码、�
 | **修改、验证并审查代码** | 在终端与项目任务旁查看 Git 状态、Diff 和历史，让每次修改都有据可查。 |
 | **结合项目上下文使用 AI** | AI Chat、内置 Agent、MCP 工具，以及兼容的外部 ACP Agent。 |
 | **断线后接续远程工作** | 可选的 Host 服务在自己的电脑上托管终端与 Agent 会话，客户端断线后仍可返回。 |
-| **在 Android 本机运行开发工具** | 通过 PRoot 使用 Ubuntu、Bash、Git 和 SSH，无需 root。 |
+| **在 Android 本机运行开发工具** | 免 root 使用 Ubuntu、Debian、Alpine Linux 或 Kali Linux，以及 Bash、Git 和 SSH。 |
 
 <a id="workspace-modes"></a>
 
@@ -147,21 +147,19 @@ NimoteCode 是面向**本地与 SSH 项目的移动 IDE**。从浏览源码、�
 | --- | --- | --- |
 | **本地文件** | 设备本机，可先浏览和编辑。 | 可以打开的目录；系统授权的外部目录存在工具使用限制。 |
 | **SSH 工作区** | Linux、macOS 或 Windows 开发主机。 | 可访问的 SSH 服务、项目目录及主机上的开发工具。 |
-| **Android Local Linux** | Android 设备内置的 Ubuntu；通过 `/mnt/local` 共享应用本地项目。 | 受支持的 Android 8+ ARM64 / x86_64 设备。 |
+| **Android Local Linux** | Android 设备上的 Ubuntu、Debian、Alpine Linux 或 Kali Linux；通过 `/mnt/local` 共享应用本地项目。 | 受支持的 Android 8+ ARM64 / x86_64 设备。 |
 | **Host 工作区** | 由 Host 服务管理的自己的电脑。 | SSH 连接及持续运行的兼容的 Host 服务。 |
 
 iPhone 和 iPad 不支持 Local Linux，可通过 SSH 主机运行开发命令。Git、LSP、调试、Tasks、文件监听和 Agent 工作流需要原生文件路径；语言与运行能力取决于工作区已安装的工具。
 
 <a id="latest-release"></a>
 
-## NimoteCode 2.5.3 · 已发布
+## NimoteCode 2.5.4 · 已发布
 
-- 支持多个 AI 账号、通过受支持的 Agent 登录，并使用 Pi Coding Agent 或自定义 ACP / Pi Agent。Host 模式可用选项取决于 Nimote Connect 安装包和电脑上的配置。
-- 重新打开本地或 SSH 工作区时恢复标签、活动文件、光标和滚动位置。
-- 支持打开和保存旧编码文本，并在保存可能丢失字符时提供保护。
-- 新增机器收藏和已保存终端命令搜索，改善 Agent 操作、Markdown 预览与手机布局。
+- 新增 OpenAI Responses 提供商，可连接 OpenAI 或兼容网关，并配置模型 ID、身份验证、流式输出和推理强度。模型支持时，可在独立聊天中添加媒体附件。
+- Android Local Linux 现列出 Ubuntu、Debian、Alpine Linux 和 Kali Linux；四种发行版均通过验收，不再标记为实验性功能。
 
-[阅读完整 2.5.3 发布说明](https://nimotecode.com/zh/releases/2.5.3) · [上一版本 2.5.1](https://nimotecode.com/zh/releases/2.5.1)
+[阅读完整 2.5.4 发布说明](https://nimotecode.com/zh/releases/2.5.4) · [上一版本 2.5.3](https://nimotecode.com/zh/releases/2.5.3)
 
 <a id="nimote-connect-desktop"></a>
 

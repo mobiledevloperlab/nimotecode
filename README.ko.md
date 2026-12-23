@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nimotecode.com/ko/releases/2.5.3"><img src="https://img.shields.io/badge/NimoteCode-2.5.3-2563EB?style=flat-square" alt="NimoteCode 2.5.3"></a>
+  <a href="https://nimotecode.com/ko/releases/2.5.4"><img src="https://img.shields.io/badge/NimoteCode-2.5.4-2563EB?style=flat-square" alt="NimoteCode 2.5.4"></a>
   <a href="https://nimotecode.com/ko/docs"><img src="https://img.shields.io/badge/docs-online-2563EB?style=flat-square" alt="Documentation"></a>
 </p>
 
@@ -26,7 +26,7 @@
   <a href="#workflow">개발 흐름</a> ·
   <a href="#workspace-modes">네 가지 모드</a> ·
   <a href="#quick-start">빠른 시작</a> ·
-  <a href="#latest-release">2.5.3 · 출시됨</a> ·
+  <a href="#latest-release">2.5.4 · 출시됨</a> ·
   <a href="#nimote-connect-desktop">Nimote Connect 데스크톱 컴패니언</a> ·
   <a href="https://nimotecode.com/ko/docs">문서</a> ·
   <a href="https://github.com/mobiledevloperlab/nimote_issues/issues">문제 보고</a>
@@ -59,7 +59,7 @@ NimoteCode는 **로컬 및 SSH 프로젝트를 위한 모바일 IDE**입니다. 
 | **변경 사항 검증하기** | 프로젝트 명령과 작업 옆에서 Git 상태, 기록과 diff 확인. |
 | **AI와 협업하기** | Chat, 내장 Agent, MCP 도구와 호환 ACP Agent. |
 | **원격 작업으로 돌아오기** | 연결을 끊어도 내 컴퓨터에서 유지되는 Host 서비스 관리 세션. |
-| **Android에서 로컬 개발하기** | root 없이 PRoot 기반 Ubuntu, Bash, Git, SSH 사용. |
+| **Android에서 로컬 개발하기** | 루팅 없이 Ubuntu, Debian, Alpine Linux, Kali Linux와 Bash, Git, SSH 사용. |
 
 <a id="workspace-modes"></a>
 
@@ -149,21 +149,19 @@ SSH 프로젝트를 열고, 코드를 살펴보고, Agent와 협업한 뒤 호�
 | --- | --- | --- |
 | **로컬** | 기기에서 파일 탐색 및 편집. | 열 수 있는 폴더. 시스템이 허용한 외부 폴더는 도구 사용에 제한이 있습니다. |
 | **SSH** | Linux, macOS 또는 Windows 호스트. | 접근 가능한 SSH 서버, 프로젝트와 설치된 개발 도구. |
-| **Android Local Linux** | Android의 Ubuntu. 앱 로컬 프로젝트를 `/mnt/local`로 공유. | 지원되는 Android 8+ ARM64 / x86_64 기기. |
+| **Android Local Linux** | Android의 Ubuntu, Debian, Alpine Linux 또는 Kali Linux. 앱 로컬 프로젝트를 `/mnt/local`로 공유. | 지원되는 Android 8+ ARM64 / x86_64 기기. |
 | **Host** | Host 서비스가 관리하는 내 컴퓨터. | SSH와 실행 중인 호환 Host 서비스. |
 
 iPhone과 iPad에서는 Local Linux를 사용할 수 없으며 SSH 호스트에서 개발 명령을 실행할 수 있습니다. Git, LSP, 디버깅, Tasks, 파일 감시와 Agent에는 네이티브 파일 경로가 필요합니다. 기능은 환경, 설치된 도구와 앱 이용 권한에 따라 달라집니다.
 
 <a id="latest-release"></a>
 
-## NimoteCode 2.5.3 · 출시됨
+## NimoteCode 2.5.4 · 출시됨
 
-- 여러 AI 계정, 지원되는 에이전트 로그인, Pi Coding Agent, 사용자 지정 ACP 및 Pi 에이전트를 지원합니다. Host 모드 옵션은 Nimote Connect 패키지와 컴퓨터의 설정에 따라 달라집니다.
-- 로컬 또는 SSH 작업 공간을 다시 열면 탭, 활성 파일, 커서와 스크롤 위치를 복원합니다.
-- 기존 인코딩 파일을 열고 저장할 수 있으며 문자 손실을 방지합니다.
-- 머신 즐겨찾기와 저장된 명령 검색을 추가하고 에이전트 조작, Markdown, 모바일 레이아웃을 개선했습니다.
+- OpenAI Responses 제공자로 OpenAI 또는 호환 게이트웨이에 연결하고 모델 ID, 인증, 스트리밍, 추론 강도를 설정할 수 있습니다. 모델이 지원하면 독립 채팅에 미디어를 첨부할 수 있습니다.
+- Android Local Linux에 Ubuntu, Debian, Alpine Linux, Kali Linux가 표시됩니다. 네 배포판 모두 승인 테스트를 통과해 실험 기능 표시가 제거되었습니다.
 
-[2.5.3 전체 릴리스 노트 읽기](https://nimotecode.com/ko/releases/2.5.3) · [이전 릴리스 2.5.1](https://nimotecode.com/ko/releases/2.5.1)
+[2.5.4 전체 릴리스 노트](https://nimotecode.com/ko/releases/2.5.4) · [이전 릴리스 2.5.3](https://nimotecode.com/ko/releases/2.5.3)
 
 <a id="nimote-connect-desktop"></a>
 
