@@ -31,7 +31,7 @@ for (const [locale, copy] of Object.entries(translations)) {
       assert.ok(hub.includes(item.title), `${locale}: guide title missing`)
     }
   }
-  const footer = hub.match(/<footer class="nimote-site-footer">([\s\S]*?)<\/footer>/)?.[1]
+  const footer = hub.match(/<footer class="nimote-site-footer"[^>]*>([\s\S]*?)<\/footer>/)?.[1]
   assert.ok(footer, `${locale}: shared footer missing`)
   const footerLinks = links(footer).filter(href => href.startsWith('/'))
   assert.equal(new Set(footerLinks).size, footerLinks.length, `${locale}: duplicate footer destinations`)
