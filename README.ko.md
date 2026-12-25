@@ -32,6 +32,10 @@
   <a href="https://github.com/mobiledevloperlab/nimote_issues/issues">문제 보고</a>
 </p>
 
+> **Holiday Geek Rewards: Build Together · 크리스마스와 새해 캠페인** 🎄
+>
+> NimoteCode를 사용하고 솔직한 피드백을 공유하면 확인 후 **Pro 6개월 무료** 혜택을 수동으로 받을 수 있습니다. 공개 게시나 긍정적인 리뷰는 필요하지 않습니다. 신청 기간은 2026년 12월 26일 00:00부터 2027년 1월 26일 00:00까지입니다 (UTC, 종료 시각 제외). [자세히 보기 및 보상 신청](https://nimotecode.com/ko/geek-rewards).
+
 <p align="center">
   <img src="docs/public/screenshots/nimote-pro-framed.svg?v=6d554a40db88" alt="NimoteCode 2.4.1 원격 프로젝트 파일 및 Python 편집기" width="1000">
 </p>

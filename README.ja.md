@@ -32,6 +32,10 @@
   <a href="https://github.com/mobiledevloperlab/nimote_issues/issues">不具合報告</a>
 </p>
 
+> **Holiday Geek Rewards: Build Together · クリスマス＆新年キャンペーン** 🎄
+>
+> NimoteCode を試して率直な感想を共有すると、確認後に **Pro を6か月無料**で手動付与する特典を受けられます。公開投稿や好意的なレビューは不要です。応募期間は2026年12月26日 00:00 から2027年1月26日 00:00（UTC、終了時刻を除く）までです。[詳細と申請方法](https://nimotecode.com/ja/geek-rewards)。
+
 <p align="center">
   <img src="docs/public/screenshots/nimote-pro-framed.svg?v=6d554a40db88" alt="NimoteCode 2.4.1 のリモートファイルと Python エディター" width="1000">
 </p>

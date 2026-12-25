@@ -32,6 +32,10 @@
   <a href="https://github.com/mobiledevloperlab/nimote_issues/issues">反馈问题</a>
 </p>
 
+> **Holiday Geek Rewards: Build Together · 圣诞新年活动** 🎄
+>
+> 体验 NimoteCode 并分享真实反馈，符合条件的申请核实后可免费获得 **6 个月 Pro**，由团队人工发放。无需公开分享，也无需发表正面评价。申请时间：2026 年 12 月 26 日 00:00 至 2027 年 1 月 26 日 00:00（UTC，截止时间不含）。[查看详情并申请奖励](https://nimotecode.com/zh/geek-rewards)。
+
 <p align="center">
   <img src="docs/public/screenshots/nimote-pro-framed.svg?v=6d554a40db88" alt="NimoteCode 2.4.1 远程项目文件树与 Python 编辑器" width="1000">
 </p>

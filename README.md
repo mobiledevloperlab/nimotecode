@@ -32,6 +32,10 @@
   <a href="https://github.com/mobiledevloperlab/nimote_issues/issues">Report an issue</a>
 </p>
 
+> **Holiday Geek Rewards: Build Together** 🎄
+>
+> Try NimoteCode and share honest feedback to receive **6 months of Pro free** if your submission is eligible, granted manually after verification. Public sharing and positive reviews are not required. Apply from December 26, 2026, 00:00 until January 26, 2027, 00:00 UTC (exclusive). [See details and claim your reward](https://nimotecode.com/geek-rewards).
+
 <p align="center">
   <img src="docs/public/screenshots/nimote-pro-framed.svg?v=6d554a40db88" alt="NimoteCode 2.4.1 remote project files and Python editor" width="1000">
 </p>
