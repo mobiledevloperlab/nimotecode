@@ -558,6 +558,8 @@ export default defineConfig({
     const title = asContent(context.pageData.title, 'NimoteCode')
     const description = pageDescription(context, title)
     const image = asContent(context.pageData.frontmatter.image, socialImage)
+    const socialTitle = asContent(context.pageData.frontmatter.socialTitle, title)
+    const socialDescription = asContent(context.pageData.frontmatter.socialDescription, description)
     const isPageNotFound = normalizePath(context.pageData.relativePath) === '/404'
     const noIndex = isPageNotFound || context.pageData.frontmatter.noindex === true
     const robotsContent = noIndex
@@ -568,14 +570,14 @@ export default defineConfig({
       ['link', { rel: 'canonical', href: url }],
       ...fontLinks(context.pageData.relativePath),
       ['meta', { property: 'og:site_name', content: 'NimoteCode' }],
-      ['meta', { property: 'og:title', content: title }],
-      ['meta', { property: 'og:description', content: description }],
+      ['meta', { property: 'og:title', content: socialTitle }],
+      ['meta', { property: 'og:description', content: socialDescription }],
       ['meta', { property: 'og:url', content: url }],
       ['meta', { property: 'og:image', content: image }],
       ['meta', { property: 'og:image:alt', content: `${title} — NimoteCode` }],
       ['meta', { property: 'og:locale', content: openGraphLocale(context.pageData.relativePath) }],
-      ['meta', { name: 'twitter:title', content: title }],
-      ['meta', { name: 'twitter:description', content: description }],
+      ['meta', { name: 'twitter:title', content: socialTitle }],
+      ['meta', { name: 'twitter:description', content: socialDescription }],
       ['meta', { name: 'twitter:image', content: image }],
       ['meta', { name: 'twitter:site', content: '@nimotecode' }],
       ['meta', { name: 'robots', content: robotsContent }],

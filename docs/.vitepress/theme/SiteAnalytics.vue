@@ -111,6 +111,8 @@ function trackClick(event: MouseEvent) {
   if (!link || link.hasAttribute('data-no-track')) return
 
   const sourcePath = window.location.pathname
+  if (/^\/(?:zh\/|ja\/|ko\/|es\/)?geek-rewards\/?$/.test(new URL(link.href).pathname)) sendEvent('geek_rewards_cta_click')
+  if (/^\/(?:zh\/|ja\/|ko\/|es\/)?geek-rewards\/?$/.test(sourcePath) && /\/download\/?$/.test(new URL(link.href).pathname)) sendEvent('geek_rewards_download_click')
   const eventName = eventFor(link, sourcePath)
   if (!eventName) return
 
@@ -127,7 +129,8 @@ function trackPageView(path: string) {
   const pathname = new URL(path, window.location.origin).pathname
   if (trackedPagePath === pathname) return
   const normalized = pathname.replace(/^\/(?:zh|ja|ko|es)(?=\/)/, '')
-  const eventName = normalized === '/download' ? 'download_page_view'
+  const eventName = normalized === '/geek-rewards' ? 'geek_rewards_page_view'
+    : normalized === '/download' ? 'download_page_view'
     : normalized === '/pro' ? 'pro_page_view'
       : normalized === '/connect' ? 'connect_page_view'
         : normalized === '/docs/quick-start' ? 'quick_start_view'

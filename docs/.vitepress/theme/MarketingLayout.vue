@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, nextTick, onBeforeUnmount, onMounted, watch } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useData, useRoute } from 'vitepress'
 import NotFound from 'vitepress/dist/client/theme-default/NotFound.vue'
 import VPHome from 'vitepress/dist/client/theme-default/components/VPHome.vue'
@@ -9,7 +9,26 @@ import SiteAnalytics from './SiteAnalytics.vue'
 import SiteFooter from './SiteFooter.vue'
 import NavDownload from './components/NavDownload.vue'
 
-const { frontmatter, page } = useData()
+const { frontmatter, page, lang } = useData()
+const rewardLocale = computed(() => {
+  const key = lang.value.split('-')[0]
+  return ['zh', 'ja', 'ko', 'es'].includes(key) ? key : 'en'
+})
+const rewardCopy = computed(() => ({
+  en: ['Share honest feedback. Get 6 months of Pro free.', 'Explore Geek Rewards'],
+  zh: ['分享真实反馈，免费获得 6 个月 Pro。', '了解 Geek Rewards'],
+  ja: ['率直なフィードバックで Pro を6か月無料に。', 'Geek Rewards を見る'],
+  ko: ['솔직한 피드백을 공유하고 Pro 6개월을 무료로 받으세요.', 'Geek Rewards 살펴보기'],
+  es: ['Comparte tu opinión sincera y consigue 6 meses de Pro gratis.', 'Descubrir Geek Rewards']
+}[rewardLocale.value]))
+const rewardDismissed = ref(false)
+const rewardCloseLabel = computed(() => ({ en: 'Dismiss Geek Rewards announcement', zh: '关闭 Geek Rewards 公告', ja: 'Geek Rewards のお知らせを閉じる', ko: 'Geek Rewards 공지 닫기', es: 'Cerrar el anuncio de Geek Rewards' }[rewardLocale.value]))
+function dismissReward() {
+  rewardDismissed.value = true
+  try { localStorage.setItem('nimote.geek-rewards.dismissed', '1') } catch { /* Dismiss for this visit when storage is unavailable. */ }
+}
+const rewardHref = computed(() => `${rewardLocale.value === 'en' ? '' : `/${rewardLocale.value}`}/geek-rewards`)
+const isHomepage = computed(() => /^\/(?:zh\/|ja\/|ko\/|es\/)?(?:index(?:\.html)?)?$/.test(route.path))
 
 /* Scroll reveal ---------------------------------------------------------
    Elements carrying `data-reveal` fade/slide in as they enter the viewport.
@@ -83,6 +102,7 @@ const isReleaseRoute = computed(() => /^\/(?:(?:zh|ja|ko|es)\/)?(?:releases|chan
 const isChangelogRoute = computed(() => /^\/(?:(?:zh|ja|ko|es)\/)?changelog\/?$/.test(route.path))
 const isReleaseIndex = computed(() => /^\/(?:(?:zh|ja|ko|es)\/)?releases\/?$/.test(route.path))
 onMounted(() => {
+  try { rewardDismissed.value = localStorage.getItem('nimote.geek-rewards.dismissed') === '1' } catch { /* Keep the announcement visible. */ }
   motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)')
   motionPreference.addEventListener('change', setupReveal)
   setupReveal()
@@ -102,8 +122,15 @@ onBeforeUnmount(() => {
 
 <template>
   <SiteAnalytics />
-  <div v-if="frontmatter.layout !== false" class="Layout nimote-marketing-layout" :class="[frontmatter.pageClass, { 'release-page': isReleaseRoute, 'release-index': isReleaseIndex, 'release-detail': isReleaseRoute && !isReleaseIndex && !isChangelogRoute, 'release-changelog': isChangelogRoute }]" @pointermove="moveSpotlight">
+  <div v-if="frontmatter.layout !== false" class="Layout nimote-marketing-layout" :class="[frontmatter.pageClass, { 'geek-home': isHomepage, 'release-page': isReleaseRoute, 'release-index': isReleaseIndex, 'release-detail': isReleaseRoute && !isReleaseIndex && !isChangelogRoute, 'release-changelog': isChangelogRoute }]" @pointermove="moveSpotlight">
     <VPSkipLink />
+    <div v-if="isHomepage && !rewardDismissed" class="geek-rewards-banner">
+      <div class="geek-rewards-banner-content">
+        <span>{{ rewardCopy[0] }}</span>
+        <a :href="rewardHref">{{ rewardCopy[1] }} <span aria-hidden="true">→</span></a>
+      </div>
+      <button type="button" class="geek-rewards-close" :aria-label="rewardCloseLabel" @click="dismissReward"><span aria-hidden="true">×</span></button>
+    </div>
     <VPNav><template #nav-bar-content-before><NavDownload /></template></VPNav>
     <main id="VPContent" class="nimote-marketing-main">
       <NotFound v-if="page.isNotFound" />
@@ -116,3 +143,16 @@ onBeforeUnmount(() => {
   </div>
   <Content v-else />
 </template>
+
+<style scoped>
+.geek-rewards-banner { position: relative; display: flex; justify-content: center; align-items: center; min-height: 44px; padding: 9px 56px; background: var(--nimote-bg-subtle); border-bottom: 1px solid var(--nimote-border-accent); color: var(--nimote-text-primary); text-align: center; font-size: 14px; line-height: 1.5; }
+.geek-rewards-banner-content { display: flex; justify-content: center; flex-wrap: wrap; gap: 2px 12px; }
+.geek-rewards-banner a { color: var(--nimote-link); font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
+.geek-rewards-close { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: 40px; height: 40px; border-radius: var(--nimote-radius-sm); color: var(--nimote-text-secondary); font-size: 23px; line-height: 1; cursor: pointer; }
+.geek-rewards-close:hover { color: var(--nimote-text-primary); background: var(--nimote-bg-elevated); }
+.geek-rewards-banner :is(a, button):focus-visible { outline: 2px solid var(--nimote-link); outline-offset: 3px; }
+@media (min-width: 960px) {
+  .geek-home :deep(.VPNav) { position: sticky; top: 0; }
+  .geek-home .nimote-marketing-main { padding-top: 0; }
+}
+</style>
