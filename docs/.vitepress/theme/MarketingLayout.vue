@@ -15,17 +15,27 @@ const rewardLocale = computed(() => {
   return ['zh', 'ja', 'ko', 'es'].includes(key) ? key : 'en'
 })
 const rewardCopy = computed(() => ({
-  en: ['Share honest feedback. Get 6 months of Pro free.', 'Explore Geek Rewards'],
-  zh: ['分享真实反馈，免费获得 6 个月 Pro。', '了解 Geek Rewards'],
-  ja: ['率直なフィードバックで Pro を6か月無料に。', 'Geek Rewards を見る'],
-  ko: ['솔직한 피드백을 공유하고 Pro 6개월을 무료로 받으세요.', 'Geek Rewards 살펴보기'],
-  es: ['Comparte tu opinión sincera y consigue 6 meses de Pro gratis.', 'Descubrir Geek Rewards']
+  en: ['Holiday Geek Rewards · Share honest feedback for 6 months of Pro free. Ends Jan 26, 2027 at 00:00 UTC.', 'Explore Geek Rewards'],
+  zh: ['圣诞新年 Geek Rewards · 分享真实反馈，免费获得 6 个月 Pro。2027 年 1 月 26 日 00:00 UTC 截止。', '了解 Geek Rewards'],
+  ja: ['年末年始の Geek Rewards · 率直な意見で Pro を6か月無料に。2027年1月26日 00:00 UTCまで。', 'Geek Rewards を見る'],
+  ko: ['연말연시 Geek Rewards · 솔직한 피드백을 공유하고 Pro 6개월 무료. 2027년 1월 26일 00:00 UTC 마감.', 'Geek Rewards 살펴보기'],
+  es: ['Holiday Geek Rewards · Comparte tu opinión y consigue 6 meses de Pro gratis. Hasta el 26 de enero de 2027 a las 00:00 UTC.', 'Descubrir Geek Rewards']
 }[rewardLocale.value]))
 const rewardDismissed = ref(false)
+const rewardActive = ref(false)
+let rewardTimer: ReturnType<typeof setTimeout> | undefined
+const rewardStart = Date.parse('2026-12-26T00:00:00Z')
+const rewardEnd = Date.parse('2027-01-26T00:00:00Z')
+function updateRewardWindow() {
+  const now = Date.now()
+  rewardActive.value = now >= rewardStart && now < rewardEnd
+  const next = now < rewardStart ? rewardStart : now < rewardEnd ? rewardEnd : 0
+  if (next) rewardTimer = setTimeout(updateRewardWindow, Math.min(next - now, 2_147_483_647))
+}
 const rewardCloseLabel = computed(() => ({ en: 'Dismiss Geek Rewards announcement', zh: '关闭 Geek Rewards 公告', ja: 'Geek Rewards のお知らせを閉じる', ko: 'Geek Rewards 공지 닫기', es: 'Cerrar el anuncio de Geek Rewards' }[rewardLocale.value]))
 function dismissReward() {
   rewardDismissed.value = true
-  try { localStorage.setItem('nimote.geek-rewards.dismissed', '1') } catch { /* Dismiss for this visit when storage is unavailable. */ }
+  try { localStorage.setItem('nimote.geek-rewards.holiday-2026.dismissed', '1') } catch { /* Dismiss for this visit when storage is unavailable. */ }
 }
 const rewardHref = computed(() => `${rewardLocale.value === 'en' ? '' : `/${rewardLocale.value}`}/geek-rewards`)
 const isHomepage = computed(() => /^\/(?:zh\/|ja\/|ko\/|es\/)?(?:index(?:\.html)?)?$/.test(route.path))
@@ -102,7 +112,8 @@ const isReleaseRoute = computed(() => /^\/(?:(?:zh|ja|ko|es)\/)?(?:releases|chan
 const isChangelogRoute = computed(() => /^\/(?:(?:zh|ja|ko|es)\/)?changelog\/?$/.test(route.path))
 const isReleaseIndex = computed(() => /^\/(?:(?:zh|ja|ko|es)\/)?releases\/?$/.test(route.path))
 onMounted(() => {
-  try { rewardDismissed.value = localStorage.getItem('nimote.geek-rewards.dismissed') === '1' } catch { /* Keep the announcement visible. */ }
+  updateRewardWindow()
+  try { rewardDismissed.value = localStorage.getItem('nimote.geek-rewards.holiday-2026.dismissed') === '1' } catch { /* Keep the announcement visible. */ }
   motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)')
   motionPreference.addEventListener('change', setupReveal)
   setupReveal()
@@ -113,6 +124,7 @@ onMounted(() => {
 })
 onBeforeUnmount(() => {
   disposed = true
+  clearTimeout(rewardTimer)
   cancelAnimationFrame(spotlightFrame)
   spotlightPoint = null
   revealObserver?.disconnect()
@@ -124,7 +136,8 @@ onBeforeUnmount(() => {
   <SiteAnalytics />
   <div v-if="frontmatter.layout !== false" class="Layout nimote-marketing-layout" :class="[frontmatter.pageClass, { 'geek-home': isHomepage, 'release-page': isReleaseRoute, 'release-index': isReleaseIndex, 'release-detail': isReleaseRoute && !isReleaseIndex && !isChangelogRoute, 'release-changelog': isChangelogRoute }]" @pointermove="moveSpotlight">
     <VPSkipLink />
-    <div v-if="isHomepage && !rewardDismissed" class="geek-rewards-banner">
+    <div v-if="isHomepage && rewardActive && !rewardDismissed" class="geek-rewards-banner">
+      <svg class="geek-rewards-gift" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 10h16v10H4zM3 7h18v3H3zM12 7v13M12 7C5 7 7 1 10 3c1.3.8 2 4 2 4Zm0 0c7 0 5-6 2-4-1.3.8-2 4-2 4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
       <div class="geek-rewards-banner-content">
         <span>{{ rewardCopy[0] }}</span>
         <a :href="rewardHref">{{ rewardCopy[1] }} <span aria-hidden="true">→</span></a>
@@ -146,6 +159,7 @@ onBeforeUnmount(() => {
 
 <style scoped>
 .geek-rewards-banner { position: relative; display: flex; justify-content: center; align-items: center; min-height: 44px; padding: 9px 56px; background: var(--nimote-bg-subtle); border-bottom: 1px solid var(--nimote-border-accent); color: var(--nimote-text-primary); text-align: center; font-size: 14px; line-height: 1.5; }
+.geek-rewards-gift { flex: none; width: 20px; height: 20px; margin-right: 10px; color: var(--nimote-link); }
 .geek-rewards-banner-content { display: flex; justify-content: center; flex-wrap: wrap; gap: 2px 12px; }
 .geek-rewards-banner a { color: var(--nimote-link); font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
 .geek-rewards-close { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: 40px; height: 40px; border-radius: var(--nimote-radius-sm); color: var(--nimote-text-secondary); font-size: 23px; line-height: 1; cursor: pointer; }

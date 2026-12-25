@@ -7,8 +7,15 @@ description: Love Linux, SSH, AI coding, and mobile development? Try NimoteCode,
 ---
 
 <script setup>
+import HolidayDecoration from './.vitepress/theme/components/HolidayDecoration.vue'
 import GeekRewardClaim from './.vitepress/theme/components/GeekRewardClaim.vue'
 </script>
+
+<HolidayDecoration />
+
+**Holiday Geek Rewards: Build Together**
+
+**Holiday campaign:** December 26, 2026, 00:00 UTC to January 26, 2027, 00:00 UTC (exclusive). Submit your email before the deadline.
 
 # Love tinkering with tech?
 

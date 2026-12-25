@@ -7,8 +7,15 @@ socialDescription: 실제 개발 과정에서 NimoteCode를 사용하고 솔직�
 ---
 
 <script setup>
+import HolidayDecoration from '../.vitepress/theme/components/HolidayDecoration.vue'
 import GeekRewardClaim from '../.vitepress/theme/components/GeekRewardClaim.vue'
 </script>
+
+<HolidayDecoration />
+
+**Holiday Geek Rewards: Build Together · 크리스마스와 새해 캠페인**
+
+**활동 기간:** 2026년 12월 26일 00:00부터 2027년 1월 26일 00:00까지 (UTC, 종료 시각 제외). 마감 전에 신청 이메일을 보내 주세요.
 
 # 기술을 만져보는 것을 좋아하시나요?
 

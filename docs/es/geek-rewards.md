@@ -7,8 +7,15 @@ socialDescription: Prueba NimoteCode en tu trabajo de desarrollo real. Comparte 
 ---
 
 <script setup>
+import HolidayDecoration from '../.vitepress/theme/components/HolidayDecoration.vue'
 import GeekRewardClaim from '../.vitepress/theme/components/GeekRewardClaim.vue'
 </script>
+
+<HolidayDecoration />
+
+**Holiday Geek Rewards: Build Together · campaña de Navidad y Año Nuevo**
+
+**Periodo de la campaña:** del 26 de diciembre de 2026 a las 00:00 al 26 de enero de 2027 a las 00:00 UTC (fin exclusivo). Envía tu correo antes de la fecha límite.
 
 # ¿Te gusta experimentar con la tecnología?
 
