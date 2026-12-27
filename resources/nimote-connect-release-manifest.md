@@ -45,7 +45,16 @@ App 按系统、架构和包类型筛选，并按语义版本选择受支持的�
 
 ## 刷新
 
-官网 `main` 分支的推送会触发 [Pages 发布工作流](../.github/workflows/deploy.yml)。上游发版后，也可在官网仓库的 **Actions → Deploy NimoteCode-OFFICAL SITE to Pages → Run workflow** 选择 `main` 手动刷新。CI 优先读取 GitHub 附件的 SHA-256 元数据，缺失或无效时读取对应的 `.sha256` 附件。CI 默认使用 Actions 自带的只读令牌访问公开 API，避免匿名请求限流。如需专用认证，在官网仓库的 Actions secrets 中设置 `NIMOTE_CONNECT_RELEASES_TOKEN`，授予上游仓库 Contents 只读权限。
+用户已安装的 NimoteCode 客户端和官网下载页都读取这个静态清单。上游 `nimote-connect` 发布新的稳定版本后，官网必须刷新清单，否则用户会继续看到上一版本。
+
+[Pages 发布工作流](../.github/workflows/deploy.yml) 会在以下情况刷新并重新发布清单：
+
+- `main` 分支推送；
+- 每 15 分钟的定时任务；
+- 手动运行 **Actions → Deploy NimoteCode-OFFICAL SITE to Pages → Run workflow**；
+- 接收类型为 `nimote-connect-release` 的 `repository_dispatch` 事件（上游发布工作流配置了触发令牌时可立即触发）。
+
+发版后必须在 `https://nimotecode.com/downloads/nimote-connect/releases.json` 确认新版本号和六个 CLI 目标均已出现。CI 优先读取 GitHub 附件的 SHA-256 元数据，缺失或无效时读取对应的 `.sha256` 附件。CI 默认使用 Actions 自带的只读令牌访问公开 API，避免匿名请求限流。如需专用认证，在官网仓库的 Actions secrets 中设置 `NIMOTE_CONNECT_RELEASES_TOKEN`，授予上游仓库 Contents 只读权限。
 
 CI 在构建前生成清单，并在上传 Pages 产物前校验 JSON 与文件内容。API 或下载请求失败、附件地址校验失败、清单为空或产物校验失败时，工作流停止发布，线上继续提供上次成功部署的清单。仓库内的快照用于本地和 PR 的离线构建。
 

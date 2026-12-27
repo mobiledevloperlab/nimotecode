@@ -4,6 +4,12 @@ on:
   push:
     branches: ["main"]
   workflow_dispatch:
+  repository_dispatch:
+    types: ["nimote-connect-release"]
+  # NimoteCode clients read the static Nimote Connect manifest. Periodically
+  # refresh and redeploy so upstream releases appear without a manual step.
+  schedule:
+    - cron: "*/15 * * * *"
 
 permissions:
   contents: read
