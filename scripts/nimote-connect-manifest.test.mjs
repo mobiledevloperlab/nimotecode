@@ -8,7 +8,7 @@ import { refreshManifest, validateManifest } from './nimote-connect-manifest.mjs
 const tag = 'v1.2.0'
 const digest = 'a'.repeat(64)
 const linuxFile = 'nimote-connect-1.2.0-linux-arm64.tar.gz'
-const windowsFile = 'nimote-connect-commercial-1.2.0-windows-amd64.zip'
+const windowsFile = 'nimote-connect-gui-1.2.0-windows-amd64.zip'
 const apiPage = 'https://api.github.com/repos/mobiledevloperlab/nimote-connect/releases?per_page=100&page=1'
 
 function asset(name = linuxFile, overrides = {}, releaseTag = tag) {
