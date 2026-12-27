@@ -7,16 +7,16 @@ const releasesApi = `https://api.github.com/repos/${repository}/releases`
 const manifestPath = fileURLToPath(new URL('../docs/public/downloads/nimote-connect/releases.json', import.meta.url))
 const themeManifestPath = fileURLToPath(new URL('../docs/.vitepress/theme/data/nimote-connect-releases.json', import.meta.url))
 const stableTag = /^v((?:0|[1-9]\d*)(?:\.(?:0|[1-9]\d*)){2})$/
-const archiveName = /^nimote-connect-(gui-)?(\d+\.\d+\.\d+)-(darwin|linux|windows)-(amd64|arm64)\.(tar\.gz|zip)$/
+const archiveName = /^nimote-connect-(?:(gui|commercial)-)?(\d+\.\d+\.\d+)-(darwin|linux|windows)-(amd64|arm64)\.(tar\.gz|zip)$/
 const sha256 = /^[a-f0-9]{64}$/
 const requestTimeout = 15_000
 
 function packageInfo(tag, fileName) {
   const match = archiveName.exec(fileName)
   if (!match) return
-  const [, gui, version, os, arch, extension] = match
+  const [, editionPrefix, version, os, arch, extension] = match
   if (`v${version}` !== tag || (os === 'windows' ? extension !== 'zip' : extension !== 'tar.gz')) return
-  return { version, os, arch, packageType: gui ? 'gui' : 'cli' }
+  return { version, os, arch, packageType: editionPrefix ? 'gui' : 'cli' }
 }
 
 function downloadUrl(tag, fileName) {
