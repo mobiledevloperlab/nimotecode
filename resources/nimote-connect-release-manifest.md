@@ -12,7 +12,7 @@
 | `packages[].prerelease` | 布尔值。当前清单仅发布稳定包，此字段为 `false`。 |
 | `packages[].os` | `darwin`（macOS）、`linux` 或 `windows`。 |
 | `packages[].arch` | `amd64`（x86-64）或 `arm64`。 |
-| `packages[].packageType` | `cli` 或 `gui`。上游使用 `nimote-connect-commercial-` 前缀标识 GUI。 |
+| `packages[].packageType` | `cli` 或 `gui`。上游使用 `nimote-connect-gui-` 前缀标识 GUI，`nimote-connect-` 标识 CLI。 |
 | `packages[].fileName` | GitHub 附件文件名。 |
 | `packages[].downloadUrl` | 对应 GitHub 发行附件的 HTTPS 下载地址。 |
 | `packages[].sizeBytes` | 以字节计的文件大小，正整数。 |
