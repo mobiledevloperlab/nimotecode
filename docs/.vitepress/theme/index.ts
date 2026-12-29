@@ -3,6 +3,7 @@
 import DefaultTheme from 'vitepress/theme'
 import Layout from './Layout.vue'
 import MarketingLayout from './MarketingLayout.vue'
+import AppMockup from './components/AppMockup.vue'
 import ProductHome from './components/ProductHome.vue'
 import ProductFeatures from './components/ProductFeatures.vue'
 import ResourceHub from './components/ResourceHub.vue'
@@ -37,6 +38,7 @@ const theme: Theme = {
         }
       }
     }
+    app.component('AppMockup', AppMockup)
     app.component('ProductHome', ProductHome)
     app.component('ProductFeatures', ProductFeatures)
     app.component('ResourceHub', ResourceHub)

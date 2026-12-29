@@ -75,7 +75,7 @@
     "ctaTitle": "Open your next project.",
     "ctaCopy": "Start with a local folder or connect to your development machine over SSH.",
     "allDownloads": "All download options",
-    "illustration": "NimoteCode Android editor with quick_sort.py open",
+    "illustration": "Illustrative product interface",
     "blogHeading": "From the blog",
     "blogAll": "All articles",
     "blogArticles": [
@@ -350,7 +350,7 @@
     "ctaTitle": "打开项目，继续创造。",
     "ctaCopy": "从本地文件夹开始，或通过 SSH 连接你的开发电脑。",
     "allDownloads": "查看全部下载方式",
-    "illustration": "NimoteCode Android 编辑器，已打开 quick_sort.py",
+    "illustration": "产品界面示意",
     "blogHeading": "博客与开发指南",
     "blogAll": "查看全部文章",
     "blogArticles": [
@@ -625,7 +625,7 @@
     "ctaTitle": "次のプロジェクトを開こう。",
     "ctaCopy": "ローカルフォルダーを開くか、SSH で開発マシンに接続。",
     "allDownloads": "すべてのダウンロード方法",
-    "illustration": "NimoteCode の Android エディターで quick_sort.py を開いた画面",
+    "illustration": "製品インターフェースのイメージ",
     "blogHeading": "ブログと開発ガイド",
     "blogAll": "すべての記事（英語）",
     "blogArticles": [
@@ -900,7 +900,7 @@
     "ctaTitle": "프로젝트를 열고 계속 만드세요.",
     "ctaCopy": "로컬 폴더를 열거나 SSH로 개발 컴퓨터에 연결하세요.",
     "allDownloads": "모든 다운로드 방법",
-    "illustration": "quick_sort.py를 연 NimoteCode Android 편집기",
+    "illustration": "제품 인터페이스 예시",
     "blogHeading": "블로그와 개발 가이드",
     "blogAll": "전체 글 보기 (영어)",
     "blogArticles": [
@@ -1175,7 +1175,7 @@
     "ctaTitle": "Abre tu próximo proyecto.",
     "ctaCopy": "Abre una carpeta local o conecta por SSH con tu equipo de desarrollo.",
     "allDownloads": "Todas las opciones de descarga",
-    "illustration": "Editor de NimoteCode para Android con quick_sort.py abierto",
+    "illustration": "Interfaz ilustrativa del producto",
     "blogHeading": "Blog y guías de desarrollo",
     "blogAll": "Todos los artículos (inglés)",
     "blogArticles": [

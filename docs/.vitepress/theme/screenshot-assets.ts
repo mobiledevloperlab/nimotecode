@@ -3,7 +3,6 @@ import ios from '../../public/images/ios/sources.json'
 
 const androidImages = new Map(android.images.map(item => [item.file, item]))
 export const androidCaptureVersion = android.targetVersion
-export const workspaceCapture = android.hero
 export const androidScreenshot = (file: string) => androidImages.get(file)
 
 const revisions = new Map<string, string>()
