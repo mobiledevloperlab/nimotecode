@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nimotecode.com/zh/releases/2.5.4"><img src="https://img.shields.io/badge/NimoteCode-2.5.4-2563EB?style=flat-square" alt="NimoteCode 2.5.4"></a>
+  <a href="https://nimotecode.com/zh/releases/2.6.0"><img src="https://img.shields.io/badge/NimoteCode-2.6.0-2563EB?style=flat-square" alt="NimoteCode 2.6.0"></a>
   <a href="https://nimotecode.com/zh/docs"><img src="https://img.shields.io/badge/docs-中文-2563EB?style=flat-square" alt="Documentation"></a>
 </p>
 
@@ -26,7 +26,7 @@
   <a href="#workflow">实景工作流</a> ·
   <a href="#workspace-modes">四种模式</a> ·
   <a href="#quick-start">快速开始</a> ·
-  <a href="#latest-release">2.5.4 · 已发布</a> ·
+  <a href="#latest-release">2.6.0 · 已发布</a> ·
   <a href="#nimote-connect-desktop">Nimote Connect 电脑端配套服务</a> ·
   <a href="https://nimotecode.com/zh/docs">文档</a> ·
   <a href="https://github.com/mobiledevloperlab/nimote_issues/issues">反馈问题</a>
@@ -37,7 +37,7 @@
 > 体验 NimoteCode 并分享真实反馈，符合条件的申请核实后可免费获得 **6 个月 Pro**，由团队人工发放。无需公开分享，也无需发表正面评价。申请时间：2026 年 12 月 26 日 00:00 至 2027 年 1 月 26 日 00:00（UTC，截止时间不含）。[查看详情并申请奖励](https://nimotecode.com/zh/geek-rewards)。
 
 <p align="center">
-  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=6d554a40db88" alt="NimoteCode 2.4.1 远程项目文件树与 Python 编辑器" width="1000">
+  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=b71680f3fa98" alt="NimoteCode 2.6.0 远程项目文件树与 Python 编辑器" width="1000">
 </p>
 
 NimoteCode 是面向**本地与 SSH 项目的移动 IDE**。从浏览源码、编辑文件到执行项目命令、审查 Git Diff，在同一工作区完成。你可以连接自己的 AI 服务商使用编程助手，也可以接入开发电脑上运行的 Agent。
@@ -71,7 +71,7 @@ NimoteCode 是面向**本地与 SSH 项目的移动 IDE**。从浏览源码、�
 
 <table>
   <tr>
-    <td rowspan="5" width="180" align="center" valign="middle"><a href="docs/public/images/placeholders/host-mode.png?v=8ed6f40a441c"><img src="docs/public/screenshots/host-mode-framed.svg?v=0b26255ed795" alt="NimoteCode 四种模式入口：Full IDE、Quick Terminal、AI Workspace 和 Host" width="160"></a></td>
+    <td rowspan="5" width="180" align="center" valign="middle"><a href="docs/public/images/placeholders/host-mode.png?v=0981b05b9d14"><img src="docs/public/screenshots/host-mode-framed.svg?v=03c44ad17e53" alt="NimoteCode 四种模式入口：Full IDE、Quick Terminal、AI Workspace 和 Machines" width="160"></a></td>
     <th>模式</th>
     <th>面向什么工作</th>
     <th>核心体验</th>
@@ -113,25 +113,25 @@ NimoteCode 是面向**本地与 SSH 项目的移动 IDE**。从浏览源码、�
 <table>
   <tr>
     <th width="25%" align="center">1 · 查看与编辑代码</th>
-    <th width="25%" align="center">2 · 与 Agent 协作</th>
+    <th width="25%" align="center">2 · 打开 AI 工作区</th>
     <th width="25%" align="center">3 · 运行项目命令</th>
     <th width="25%" align="center">4 · 审查代码改动</th>
   </tr>
   <tr>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/editor-code-selection.png?v=3bc86359abb3"><img src="docs/public/screenshots/editor-code-selection-framed.svg?v=5419f1211a45" alt="1 · 查看与编辑代码" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/ai-plan-running.jpg?v=7cdbc72fe334"><img src="docs/public/screenshots/ai-plan-running-framed.svg?v=50b2a9e2632d" alt="2 · 与 Agent 协作" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/terminal-command-output.png?v=8a8c20322c4e"><img src="docs/public/screenshots/terminal-command-output-framed.svg?v=62963867fed1" alt="3 · 运行项目命令" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/source-control-changes.png?v=f08e4471badb"><img src="docs/public/screenshots/source-control-changes-framed.svg?v=15712f667c09" alt="4 · 审查代码改动" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/editor-code-selection.png?v=ed4f89b158f8"><img src="docs/public/screenshots/editor-code-selection-framed.svg?v=f3c19f5b9511" alt="1 · 查看与编辑代码" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/ai-chat-welcome.png?v=e38b01dc9314"><img src="docs/public/screenshots/ai-chat-welcome-framed.svg?v=d4dc9fb59201" alt="2 · 打开 AI 工作区" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/terminal-command-output.png?v=49596bb6994c"><img src="docs/public/screenshots/terminal-command-output-framed.svg?v=2f05c812c101" alt="3 · 运行项目命令" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/source-control-changes.png?v=c24a8d99b100"><img src="docs/public/screenshots/source-control-changes-framed.svg?v=c371e9169725" alt="4 · 审查代码改动" width="220"></a></td>
   </tr>
   <tr>
     <td valign="top">使用语法高亮与行号阅读、编辑项目文件。</td>
-    <td valign="top">在执行时间线中跟进 Agent 的计划、文件读取与工具活动。</td>
+    <td valign="top">打开 AI 工作区，连接模型服务，在项目中发起任务。</td>
     <td valign="top">使用主机终端与已安装的工具，运行项目所需的检查。</td>
     <td valign="top">在 Source Control 查看变更文件，提交前打开 Diff 审查。</td>
   </tr>
 </table>
 
-<sub>NimoteCode 2.4.1 Android 实机截图，通过 ADB 采集；点击图片查看原图。</sub>
+<sub>NimoteCode 2.6.0 Android 实机截图，通过 ADB 采集；点击图片查看原图。</sub>
 
 需要暂时离开？通过 [Host 模式](#nimote-connect-desktop)，可以返回电脑上由 Host 服务托管的兼容会话。
 
@@ -158,12 +158,13 @@ iPhone 和 iPad 不支持 Local Linux，可通过 SSH 主机运行开发命令�
 
 <a id="latest-release"></a>
 
-## NimoteCode 2.5.4 · 已发布
+## NimoteCode 2.6.0 · 已发布
 
-- 新增 OpenAI Responses 提供商，可连接 OpenAI 或兼容网关，并配置模型 ID、身份验证、流式输出和推理强度。模型支持时，可在独立聊天中添加媒体附件。
-- Android Local Linux 现列出 Ubuntu、Debian、Alpine Linux 和 Kali Linux；四种发行版均通过验收，不再标记为实验性功能。
+- 新增终身 Pro，支持一次性买断。
+- 支持在 Host 面板直接管理 Nimote Connect 服务与远程访问。
+- 优化终端 AI 面板，支持高度调整、主题联动及更流畅的输入体验。
 
-[阅读完整 2.5.4 发布说明](https://nimotecode.com/zh/releases/2.5.4) · [上一版本 2.5.3](https://nimotecode.com/zh/releases/2.5.3)
+[阅读完整 2.6.0 发布说明](https://nimotecode.com/zh/releases/2.6.0) · [上一版本 2.5.4](https://nimotecode.com/zh/releases/2.5.4)
 
 <a id="nimote-connect-desktop"></a>
 

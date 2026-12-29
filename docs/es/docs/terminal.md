@@ -17,7 +17,7 @@ Abra Terminal en el espacio SSH o Local Linux activo. Ejecute `pwd` para confirm
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-command-output.png" caption="Terminal con la salida de ls." />
+  <DocScreenshot file="terminal-command-output.png" caption="Terminal del espacio de trabajo con tres pruebas de Python superadas y el resultado de la prueba de rendimiento." />
 </div>
 
 </div>
@@ -32,7 +32,8 @@ El menú de sesión incluye búsqueda, portapapeles, **Analyze with AI** (Pro), 
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-actions-menu.jpg" caption="Acciones de sesión, incluidas Analyze with AI y Refresh Remote Environment." />
+  <DocScreenshot file="terminal-actions-menu.jpg" caption="Acciones del terminal para crear pestañas, consultar comandos y abrir los ajustes." />
+  <DocScreenshot file="terminal-inline-ai.png" caption="Panel de IA del terminal con un control para ajustar su altura sobre el campo de texto." />
 </div>
 
 </div>
@@ -58,7 +59,7 @@ Tras cambiar la configuración del shell de la cuenta remota, seleccione **Refre
 Abra el menú de personalización para cambiar el nombre o color de una pestaña, o restablecer sus ajustes. **Customize Terminal Tab** permite definir título, color e icono juntos. Estos ajustes identifican sesiones; no cambian el host ni el entorno de los comandos.
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-customize-menu.jpg" caption="Menú de personalización de pestañas." />
+  <DocScreenshot file="terminal-customize-menu.jpg" caption="Ajustes del terminal con opciones de visualización y personalización de pestañas." />
   <DocScreenshot file="terminal-tab-style-form.jpg" caption="Ajustes de título, color e icono de la pestaña." />
 </div>
 

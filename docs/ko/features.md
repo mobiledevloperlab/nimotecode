@@ -8,11 +8,11 @@ description: 휴대폰에서 프로젝트를 열고 개발 컴퓨터에 연결�
 <div class="product-reference">
 
 <details>
-<summary>2.5.4 새로운 기능</summary>
+<summary>2.6.0 새로운 기능</summary>
 
-AI 설정에서 OpenAI Responses를 선택해 OpenAI 또는 호환 게이트웨이에 연결할 수 있습니다. 모델 ID, 인증, 스트리밍, 추론 강도를 설정하고 모델이 지원하면 독립 채팅에 미디어를 첨부할 수 있습니다. Android Local Linux에는 Ubuntu, Debian, Alpine Linux, Kali Linux가 표시됩니다. 네 배포판 모두 승인 테스트를 통과해 실험 기능 표시가 제거되었습니다.
+일회성 구매 방식의 Lifetime Pro를 추가했습니다. Host 패널에서 Nimote Connect와 원격 액세스를 관리할 수 있습니다. 터미널 AI 패널의 높이 조절, 테마 연동 및 입력 처리를 개선했습니다.
 
-[2.5.4 새로운 기능](/ko/releases/2.5.4)
+[2.6.0 새로운 기능](/ko/releases/2.6.0)
 
 </details>
 

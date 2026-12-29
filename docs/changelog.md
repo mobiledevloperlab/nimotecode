@@ -11,6 +11,12 @@ This is the public record of notable product updates. For setup help, use the [d
 
 ## 2026
 
+### Version 2.6.0 · December 28, 2026
+
+Introducing Lifetime Pro with a one-time purchase. Manage Nimote Connect services and remote access directly from the Host panel. Improved terminal AI panel with adjustable height, theme integration, and better input handling.
+
+[Read the complete 2.6.0 release notes](/releases/2.6.0)
+
 ### Version 2.5.4 · December 16, 2026
 
 Choose OpenAI Responses in AI settings to connect to OpenAI or a compatible gateway. Configure the model ID, authentication, streaming, and reasoning effort; attach media in standalone chat when the model supports it. Android Local Linux lists Ubuntu, Debian, Alpine Linux, and Kali Linux, and removes the experimental label after all four passed acceptance testing.

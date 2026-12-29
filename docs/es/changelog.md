@@ -14,6 +14,12 @@ Este es el registro público de actualizaciones notables de productos. Para obte
 
 ## 2026
 
+### Versión 2.6.0 · 28 de diciembre de 2026
+
+Presentamos Lifetime Pro con una compra única. Gestiona Nimote Connect y el acceso remoto desde el panel Host. Panel de IA del terminal mejorado, con altura ajustable, integración del tema y mejor entrada de texto.
+
+[Leer las notas completas de 2.6.0](/es/releases/2.6.0)
+
 ### Versión 2.5.4 · 16 de diciembre de 2026
 
 Elige OpenAI Responses en los ajustes de IA para conectarte a OpenAI o a una pasarela compatible. Configura el ID del modelo, la autenticación, la transmisión y el nivel de razonamiento; adjunta medios en el chat independiente si el modelo los admite. Android Local Linux muestra Ubuntu, Debian, Alpine Linux y Kali Linux. Las cuatro distribuciones superaron las pruebas de aceptación y dejaron de marcarse como experimentales.

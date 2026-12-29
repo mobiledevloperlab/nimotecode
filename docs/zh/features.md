@@ -8,11 +8,11 @@ description: 在手机或平板打开项目，连接开发电脑，在同一工�
 <div class="product-reference">
 
 <details>
-<summary>2.5.4 新增功能</summary>
+<summary>2.6.0 新增功能</summary>
 
-在 AI 设置中选择 OpenAI Responses，连接 OpenAI 或兼容网关，并配置模型 ID、身份验证、流式输出和推理强度。模型支持时，可在独立聊天中添加媒体附件。Android Local Linux 列出 Ubuntu、Debian、Alpine Linux 和 Kali Linux；四种发行版均已通过验收，不再标记为实验性功能。
+新增终身 Pro，支持一次性买断。支持在 Host 面板直接管理 Nimote Connect 服务与远程访问。优化终端 AI 面板，支持高度调整、主题联动及更流畅的输入体验。
 
-[2.5.4 新增功能](/zh/releases/2.5.4)
+[2.6.0 新增功能](/zh/releases/2.6.0)
 
 </details>
 

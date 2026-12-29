@@ -8,7 +8,7 @@ lastUpdated: "2026-12-16"
 
 ## Choose the right setup
 
-The current stable release is **NimoteCode 2.5.4**, published December 16, 2026. Install the mobile app first, then choose where the project and its command-line tools will run.
+The current stable release is **NimoteCode 2.6.0**, published December 28, 2026. Install the mobile app first, then choose where the project and its command-line tools will run.
 
 | Platform | Minimum requirement | What runs on the device |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ Free includes local and SSH workspaces, basic Git, up to two active terminals, b
 
 AI is BYOK: add your own provider credentials or a reachable compatible endpoint such as Ollama. Provider usage is billed separately, no model credits are included, and NimoteCode does not bundle a phone-local AI model.
 
-Review [2.5.4 release notes](/releases/2.5.4), [all releases](/releases/), or the [official GitHub release assets and checksums](https://github.com/mobiledevloperlab/nimotecode/releases/tag/v2.5.4) before installing outside an app store.
+Read the [2.6.0 release notes](/releases/2.6.0) or browse [all releases](/releases/).
 
 <div class="download-page">
 <section style="margin-top: var(--nimote-space-10)">

@@ -30,7 +30,9 @@ for (const [locale, content] of Object.entries(copy)) {
   for (const text of [content.title, content.accent, content.intro, content.capabilityNote, content.byokLabel, content.heroTasks, content.gettingStartedTitle, ...content.gettingStartedSteps.flat(), ...content.modeTitles, content.reviewsTitle, content.reviewsNote, ...content.features.map(feature => feature[0]), ...content.modeSummaries]) {
     assert.ok(body.includes(text), `${path}: content missing from static HTML: ${text}`)
   }
-  assert.ok(html.includes('app-showcase') && html.includes('mock-phone') && html.includes('mock-tablet'), `${path}: original product mock must remain`)
+  const showcase = html.match(/<picture class="product-workspace-screenshot">[\s\S]*?<\/picture>/)?.[0] ?? ''
+  assert.match(showcase, /\/screenshots\/nimote-pro\.webp\?v=[a-f0-9]+/, `${path}: workspace screenshot missing`)
+  assert.match(showcase, /\/images\/placeholders\/thumbs\/editor-code-selection\.webp\?v=[a-f0-9]+/, `${path}: mobile screenshot missing`)
   assert.ok(html.includes('workspace-mode-descriptions') && !html.includes('workspace-mode-picker'), `${path}: modes must be static descriptions`)
   const modes = html.slice(html.indexOf('class="workspace-modes"'), html.indexOf('id="product-demo"'))
   assert.equal((modes.match(/class="workspace-mode-description"/g) || []).length, 4, `${path}: all four modes must be rendered`)

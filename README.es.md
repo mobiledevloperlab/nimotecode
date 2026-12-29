@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nimotecode.com/es/releases/2.5.4"><img src="https://img.shields.io/badge/NimoteCode-2.5.4-2563EB?style=flat-square" alt="NimoteCode 2.5.4"></a>
+  <a href="https://nimotecode.com/es/releases/2.6.0"><img src="https://img.shields.io/badge/NimoteCode-2.6.0-2563EB?style=flat-square" alt="NimoteCode 2.6.0"></a>
   <a href="https://nimotecode.com/es/docs"><img src="https://img.shields.io/badge/docs-online-2563EB?style=flat-square" alt="Documentation"></a>
 </p>
 
@@ -26,7 +26,7 @@
   <a href="#workflow">Flujo de trabajo</a> ·
   <a href="#workspace-modes">Cuatro modos</a> ·
   <a href="#quick-start">Inicio rápido</a> ·
-  <a href="#latest-release">2.5.4 · Publicada</a> ·
+  <a href="#latest-release">2.6.0 · Publicada</a> ·
   <a href="#nimote-connect-desktop">Nimote Connect para el ordenador</a> ·
   <a href="https://nimotecode.com/es/docs">Documentación</a> ·
   <a href="https://github.com/mobiledevloperlab/nimote_issues/issues">Informar de un problema</a>
@@ -37,7 +37,7 @@
 > Prueba NimoteCode y comparte tu opinión sincera para optar a **6 meses de Pro gratis**, concedidos manualmente tras la verificación. No es necesario publicar ni dejar una reseña positiva. Solicítalo desde el 26 de diciembre de 2026 a las 00:00 hasta el 26 de enero de 2027 a las 00:00 UTC (fin exclusivo). [Consulta los detalles y solicita tu recompensa](https://nimotecode.com/es/geek-rewards).
 
 <p align="center">
-  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=6d554a40db88" alt="Archivos remotos y editor Python de NimoteCode 2.4.1" width="1000">
+  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=b71680f3fa98" alt="Archivos remotos y editor Python de NimoteCode 2.6.0" width="1000">
 </p>
 
 NimoteCode es un **IDE móvil para proyectos locales y remotos por SSH**. Explora archivos, edita código, ejecuta comandos y revisa diferencias Git en un mismo espacio. Conecta tu proveedor de IA o utiliza agentes instalados en tu equipo de desarrollo.
@@ -73,7 +73,7 @@ Cada tarea dispone de una vista dedicada. El proyecto sigue a mano al pasar de a
 
 <table>
   <tr>
-    <td rowspan="5" width="180" align="center" valign="middle"><a href="docs/public/images/placeholders/host-mode.png?v=8ed6f40a441c"><img src="docs/public/screenshots/host-mode-framed.svg?v=0b26255ed795" alt="Selección de modos NimoteCode: Full IDE, Quick Terminal, AI Workspace y Host" width="160"></a></td>
+    <td rowspan="5" width="180" align="center" valign="middle"><a href="docs/public/images/placeholders/host-mode.png?v=0981b05b9d14"><img src="docs/public/screenshots/host-mode-framed.svg?v=03c44ad17e53" alt="Selección de modos NimoteCode: Full IDE, Quick Terminal, AI Workspace y Máquinas" width="160"></a></td>
     <th>Modo</th>
     <th>Cuándo utilizarlo</th>
     <th>Experiencia</th>
@@ -115,25 +115,25 @@ Sigue un flujo móvil completo: abre el proyecto SSH, inspecciona el código, co
 <table>
   <tr>
     <th width="25%" align="center">1 · Explora el código</th>
-    <th width="25%" align="center">2 · Colabora con un Agent</th>
+    <th width="25%" align="center">2 · Abre el espacio de IA</th>
     <th width="25%" align="center">3 · Ejecuta comandos</th>
     <th width="25%" align="center">4 · Revisa los cambios</th>
   </tr>
   <tr>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/editor-code-selection.png?v=3bc86359abb3"><img src="docs/public/screenshots/editor-code-selection-framed.svg?v=5419f1211a45" alt="1 · Explora el código" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/ai-plan-running.jpg?v=7cdbc72fe334"><img src="docs/public/screenshots/ai-plan-running-framed.svg?v=50b2a9e2632d" alt="2 · Colabora con un Agent" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/terminal-command-output.png?v=8a8c20322c4e"><img src="docs/public/screenshots/terminal-command-output-framed.svg?v=62963867fed1" alt="3 · Ejecuta comandos" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/source-control-changes.png?v=f08e4471badb"><img src="docs/public/screenshots/source-control-changes-framed.svg?v=15712f667c09" alt="4 · Revisa los cambios" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/editor-code-selection.png?v=ed4f89b158f8"><img src="docs/public/screenshots/editor-code-selection-framed.svg?v=f3c19f5b9511" alt="1 · Explora el código" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/ai-chat-welcome.png?v=e38b01dc9314"><img src="docs/public/screenshots/ai-chat-welcome-framed.svg?v=d4dc9fb59201" alt="2 · Abre el espacio de IA" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/terminal-command-output.png?v=49596bb6994c"><img src="docs/public/screenshots/terminal-command-output-framed.svg?v=2f05c812c101" alt="3 · Ejecuta comandos" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/source-control-changes.png?v=c24a8d99b100"><img src="docs/public/screenshots/source-control-changes-framed.svg?v=c371e9169725" alt="4 · Revisa los cambios" width="220"></a></td>
   </tr>
   <tr>
     <td valign="top">Lee y edita archivos con resaltado de sintaxis y números de línea.</td>
-    <td valign="top">Sigue el plan, las lecturas de archivos y las herramientas del Agent.</td>
+    <td valign="top">Abre el espacio de IA, conecta un proveedor e inicia una tarea en el proyecto.</td>
     <td valign="top">Utiliza el shell y las herramientas del host para ejecutar las comprobaciones del proyecto.</td>
     <td valign="top">Consulta los archivos modificados y abre los diffs antes de confirmar cambios.</td>
   </tr>
 </table>
 
-<sub>Capturas reales de NimoteCode 2.4.1 para Android mediante ADB. Haz clic para ver el tamaño original.</sub>
+<sub>Capturas reales de NimoteCode 2.6.0 para Android mediante ADB. Haz clic para ver el tamaño original.</sub>
 
 ¿Necesitas salir? El [modo Host](#nimote-connect-desktop) permite volver a sesiones compatibles gestionadas por el servicio Host en tu ordenador.
 
@@ -160,12 +160,13 @@ Local Linux no está disponible en iPhone o iPad; utiliza un host SSH para ejecu
 
 <a id="latest-release"></a>
 
-## NimoteCode 2.5.4 · Publicada
+## NimoteCode 2.6.0 · Publicada
 
-- Conéctate a OpenAI o a una pasarela compatible con el proveedor OpenAI Responses; configura el ID del modelo, la autenticación, la transmisión y el nivel de razonamiento. Adjunta medios en el chat independiente si el modelo los admite.
-- Android Local Linux muestra Ubuntu, Debian, Alpine Linux y Kali Linux. Las cuatro distribuciones superaron las pruebas de aceptación y ya no se marcan como experimentales.
+- Presentamos Lifetime Pro con una compra única.
+- Gestiona Nimote Connect y el acceso remoto desde el panel Host.
+- Panel de IA del terminal mejorado, con altura ajustable, integración del tema y mejor entrada de texto.
 
-[Leer las notas completas de 2.5.4](https://nimotecode.com/es/releases/2.5.4) · [Versión anterior 2.5.3](https://nimotecode.com/es/releases/2.5.3)
+[Leer las notas completas de 2.6.0](https://nimotecode.com/es/releases/2.6.0) · [Versión anterior 2.5.4](https://nimotecode.com/es/releases/2.5.4)
 
 <a id="nimote-connect-desktop"></a>
 

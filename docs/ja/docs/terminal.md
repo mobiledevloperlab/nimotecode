@@ -17,7 +17,7 @@ Free のターミナルは同時に 2 つまでです。Pro にアプリ側の�
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-command-output.png" caption="ls の出力を表示するターミナル。" />
+  <DocScreenshot file="terminal-command-output.png" caption="3 件の Python テストが成功し、ベンチマーク結果が表示されたターミナル。" />
 </div>
 
 </div>
@@ -32,7 +32,8 @@ Free のターミナルは同時に 2 つまでです。Pro にアプリ側の�
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-actions-menu.jpg" caption="Analyze with AI と Refresh Remote Environment を含むセッションメニュー。" />
+  <DocScreenshot file="terminal-actions-menu.jpg" caption="タブ作成、コマンド履歴、ターミナル設定を開くメニュー。" />
+  <DocScreenshot file="terminal-inline-ai.png" caption="入力欄の上に高さ調整ハンドルがあるターミナル内 AI パネル。" />
 </div>
 
 </div>
@@ -58,7 +59,7 @@ Android のローカル Linux に tmux がある場合は、稼働中の環境�
 タブのカスタマイズメニューでは名前と色の変更、設定のリセットができます。**Customize Terminal Tab** ではタイトル、色、アイコンをまとめて設定できます。これらはセッションを識別するための設定で、ホストやコマンドの実行環境は変わりません。
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-customize-menu.jpg" caption="タブのカスタマイズメニュー。" />
+  <DocScreenshot file="terminal-customize-menu.jpg" caption="表示とタブのカスタマイズを行うターミナル設定。" />
   <DocScreenshot file="terminal-tab-style-form.jpg" caption="タブのタイトル、色、アイコンの設定。" />
 </div>
 

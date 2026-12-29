@@ -1,12 +1,12 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import { useData } from 'vitepress'
-import AppMockup from './AppMockup.vue'
 import WorkspaceModes from './WorkspaceModes.vue'
 import MockIcon from './MockIcon.vue'
 import productLinks from '../data/product-links.json'
 import reviewSnapshot from '../data/google-play-reviews.json'
 import { latestRelease } from '../data/releases'
+import { androidScreenshot, screenshotUrl, workspaceCapture as hero } from '../screenshot-assets'
 import translations from '../i18n/home.json'
 import '../styles/product-home.css'
 
@@ -19,6 +19,9 @@ const copy = computed(() => translations[locale.value])
 const local = (path: string) => `${locale.value === 'en' ? '' : `/${locale.value}`}${path}`
 const android = `${productLinks.android}&utm_source=nimotecode&utm_medium=website&utm_campaign=homepage`
 const ios = productLinks.ios
+const phone = androidScreenshot('editor-code-selection.png')!
+const workspaceScreenshot = `${hero.file}?v=${hero.sha256.slice(0, 12)}`
+const phoneScreenshot = screenshotUrl('/images/placeholders/thumbs/editor-code-selection.webp')
 const activeDemo = ref(0)
 const demoOpen = ref(true)
 const expandedReviews = ref<string[]>([])
@@ -60,8 +63,11 @@ const formatReviewDate = (date: string) => new Intl.DateTimeFormat(locale.value,
             <a class="product-text-link product-hero-connect" :href="local('/docs/connect')">{{ copy.connect.guide }} <span aria-hidden="true">→</span></a>
           </div>
         </div>
-        <figure class="product-showcase" :aria-label="copy.illustration">
-          <AppMockup />
+        <figure class="product-showcase">
+          <picture class="product-workspace-screenshot">
+            <source media="(max-width: 600px)" :srcset="phoneScreenshot" :width="phone.width" :height="phone.height">
+            <img :src="workspaceScreenshot" :width="hero.width" :height="hero.height" :alt="copy.illustration" fetchpriority="high">
+          </picture>
           <figcaption><span>{{ copy.caption }}</span><span>{{ copy.available }}</span></figcaption>
         </figure>
       </div>

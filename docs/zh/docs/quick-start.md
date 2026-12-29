@@ -56,7 +56,7 @@ NimoteCode 2.5.0 在手机竖屏工作台新增浮动导航栏，可切换不同
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-command-output.png" caption="终端显示 ls 命令列出的项目文件。" />
+  <DocScreenshot file="terminal-command-output.png" caption="工作区终端中通过的三项 Python 测试与基准测试结果。" />
 </div>
 
 </div>

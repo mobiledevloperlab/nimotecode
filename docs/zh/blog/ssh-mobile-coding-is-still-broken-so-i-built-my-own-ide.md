@@ -35,7 +35,7 @@ image: /blog/ssh-mobile-coding-is-still-broken-so-i-built-my-own-ide/image-1.png
 </figure>
 
 <figure>
-  <img src="/blog/ssh-mobile-coding-is-still-broken-so-i-built-my-own-ide/image-3.png?v=ee17e2a1045d" width="1598" height="893" alt="调试与工作区同步的产品展示拼图" loading="lazy" decoding="async">
+  <img src="/blog/ssh-mobile-coding-is-still-broken-so-i-built-my-own-ide/image-3.png?v=a32ee501eee8" width="1598" height="893" alt="调试与工作区同步的产品展示拼图" loading="lazy" decoding="async">
   <figcaption>调试与工作区同步的产品展示拼图。 来源：NimoteCode 团队。</figcaption>
 </figure>
 

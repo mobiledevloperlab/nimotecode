@@ -43,7 +43,7 @@ Back in Local Explorer, verify the root directory. The example folder is empty; 
 **Ping / test SSH port** checks a direct TCP connection to the host and port. It does not test the proxy or authenticate your credentials. A successful port test does not establish an SSH workspace.
 
 <div class="doc-screenshots">
-  <DocScreenshot file="remote-connection-form.jpg" caption="New SSH connection form with host, username, port and proxy settings." />
+  <DocScreenshot file="remote-connection-form.jpg" caption="New SSH connection form with host, username, and authentication options." />
   <DocScreenshot file="remote-connection-history.png" caption="Saved SSH connection in the Connection environments sheet." />
 </div>
 

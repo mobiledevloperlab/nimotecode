@@ -56,7 +56,7 @@ En un espacio SSH o Local Linux, abra Terminal y ejecute `pwd` para comprobar el
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-command-output.png" caption="Terminal con los archivos del proyecto enumerados por el comando ls." />
+  <DocScreenshot file="terminal-command-output.png" caption="Terminal del espacio de trabajo con tres pruebas de Python superadas y el resultado de la prueba de rendimiento." />
 </div>
 
 </div>

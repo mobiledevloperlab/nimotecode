@@ -39,13 +39,13 @@ NimoteCode lets developers open device files, work on a supported Android Local 
 
 - 主工作区：`docs/public/screenshots/nimote-pro.webp`
 - 编辑器：`docs/public/screenshots/editor-code-selection-framed.svg`
-- AI Agent：`docs/public/screenshots/ai-plan-running-framed.svg`
+- AI 工作区：`docs/public/screenshots/ai-chat-welcome-framed.svg`
 - 终端：`docs/public/screenshots/terminal-command-output-framed.svg`
 - Git 变更：`docs/public/screenshots/source-control-changes-framed.svg`
 - Host 模式：`docs/public/screenshots/host-mode-framed.svg`
 - App 图标：`docs/public/app_icon.png`、`docs/public/app_icon_rounded.png`
 
-上述编辑截图的当前来源记录为 2.4.1，见 `docs/public/screenshots/editorial-sources.json`。在声称展示 2.5.0 UI 前必须重新截取并更新来源记录。截图可用于介绍真实产品界面，不得伪造成第三方评测或用户背书。
+上述 Android 产品图来自 NimoteCode 2.6.0 真机截图。各原图版本见 `docs/public/images/placeholders/sources.json`，博客配图及视频封面的来源见 `docs/public/screenshots/editorial-sources.json`。
 
 ## 功能事实清单
 

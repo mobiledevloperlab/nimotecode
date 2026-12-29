@@ -56,7 +56,7 @@ SSH または Local Linux ワークスペースで Terminal を開き、`pwd` �
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-command-output.png" caption="ls コマンドで列挙したプロジェクトファイルを表示するターミナル。" />
+  <DocScreenshot file="terminal-command-output.png" caption="3 件の Python テストが成功し、ベンチマーク結果が表示されたターミナル。" />
 </div>
 
 </div>

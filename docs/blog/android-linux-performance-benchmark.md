@@ -54,7 +54,7 @@ An indirect estimate of about 2.34 GHz was obtained using a dependent addition c
 
 For instructions on installing and setting up Local Linux in NimoteCode, see <https://nimotecode.com/docs/local-linux>.
 
-![NimoteCode 2.4.1 Local Linux status](/images/placeholders/local-linux-deploy-snapshot.png?v=f4270b66bc9e)
+![NimoteCode 2.4.1 Local Linux status](/images/placeholders/local-linux-deploy-snapshot.png?v=564024b1ed41)
 
 > Screenshot update: the figures below remain the original historical results and were not rerun when the illustrations changed. The images show a separate NimoteCode 2.4.1 (build 66) Android installation and cannot verify the historical scores.
 

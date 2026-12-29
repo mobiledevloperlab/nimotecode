@@ -43,7 +43,7 @@ Local Explorer に戻ったら、ルートディレクトリを確認します�
 **Ping / test SSH port** はホストとポートへの直接 TCP 接続を確認します。プロキシや認証情報は検証しません。ポートテストに成功しても SSH ワークスペースへの接続は確立されません。
 
 <div class="doc-screenshots">
-  <DocScreenshot file="remote-connection-form.jpg" caption="ホスト、ユーザー名、ポート、プロキシを設定する新規 SSH 接続フォーム。" />
+  <DocScreenshot file="remote-connection-form.jpg" caption="ホスト、ユーザー名、認証方法を指定する新規 SSH 接続フォーム。" />
   <DocScreenshot file="remote-connection-history.png" caption="Connection environments に保存された SSH 接続。" />
 </div>
 

@@ -12,7 +12,7 @@ description: "Host サービス：接続・ターミナル・タスクの手順�
 NimoteCode の **マシン** で PC の SSH 接続を選び、**Host** を開きます。Host が見つからない場合は **Nimote Connect をインストール** を選びます。ウィザードで SSH ホストの選択、パッケージのダウンロード、導入の確認を行います。求められたらデバイスを承認してください。対応する 64 ビット版 macOS・Linux ではアプリ内で導入と更新ができます。
 
 <div class="doc-screenshots">
-  <DocScreenshot file="host-mode.png" caption="起動画面では IDE、Terminal、AI と並んで Host を選べます。" />
+  <DocScreenshot file="host-mode.png" caption="起動画面の開発マシンから Host にアクセスできます。" />
   <DocScreenshot file="host-setup.png" caption="接続前の画面では、サービスの導入と SSH 接続の選択を案内します。" />
 </div>
 
@@ -33,7 +33,7 @@ Host が未導入、停止中、非互換の場合は、先にパソコン側で
 Sessions で名前やフォルダーを検索し、All、Running、History で絞り込みます。メニューから固定や名前変更もできます。
 
 <div class="doc-screenshots">
-  <DocScreenshot file="host-sessions.png" caption="Host のセッション履歴：実行中、完了、停止したプロセス。" />
+  <DocScreenshot file="host-sessions.png" caption="セッションの絞り込みと Nimote Connect のインストール入口がある Host パネル。" />
 </div>
 
 SSH が切れても、同じ Host に接続し直せます。サービスとプロセスが動いていれば、元のコマンドを再実行せずに戻れます。ただし Host や OS の再起動後にプロセスは復活しません。未完了のセッションは中断扱いになります。ユーザーのログアウト後に続くかどうかも OS のサービス設定に依存します。

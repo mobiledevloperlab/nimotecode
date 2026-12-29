@@ -17,7 +17,7 @@ Open Terminal in the active SSH or Local Linux workspace. Run `pwd` to confirm t
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-command-output.png" caption="Terminal displaying the output of ls." />
+  <DocScreenshot file="terminal-command-output.png" caption="Workspace terminal showing three passing Python tests and the benchmark result." />
 </div>
 
 </div>
@@ -32,7 +32,8 @@ The session menu includes output search, clipboard actions, **Analyze with AI** 
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-actions-menu.jpg" caption="Terminal session actions, including Analyze with AI and Refresh Remote Environment." />
+  <DocScreenshot file="terminal-actions-menu.jpg" caption="Terminal actions for creating a tab, viewing command history, and opening terminal settings." />
+  <DocScreenshot file="terminal-inline-ai.png" caption="Terminal AI panel with its resize handle above the composer." />
 </div>
 
 </div>
@@ -58,7 +59,7 @@ After updating the remote account’s shell configuration, select **Refresh Remo
 Open the tab customization menu to rename a tab, change its color, or reset its customization. **Customize Terminal Tab** lets you set the title, color, and icon together. These settings identify sessions; they do not change the host or command environment.
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-customize-menu.jpg" caption="Tab customization menu." />
+  <DocScreenshot file="terminal-customize-menu.jpg" caption="Terminal settings with display and tab customization controls." />
   <DocScreenshot file="terminal-tab-style-form.jpg" caption="Tab title, color, and icon settings." />
 </div>
 

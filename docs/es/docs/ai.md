@@ -36,7 +36,7 @@ El selector ofrece Nimote Agent y agentes externos. Los externos se ejecutan en 
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="ai-agent-selector.jpg" caption="Selector de modelos con deepseek-flash seleccionado y deepseek-v4-pro disponible." />
+  <DocScreenshot file="ai-agent-selector.jpg" caption="Modos de ejecución del Agent, con modo automático para solo lectura y modo de confirmación." />
 </div>
 
 </div>

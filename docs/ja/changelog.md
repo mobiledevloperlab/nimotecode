@@ -14,6 +14,12 @@ description: Product updates, new capabilities, fixes and compatibility notes fo
 
 ## 2026
 
+### バージョン 2.6.0 · 2026 年 12 月 28 日
+
+買い切り型の Lifetime Pro を追加しました。Host パネルから Nimote Connect とリモートアクセスを管理できます。ターミナル内 AI パネルの高さ調整、テーマ連携、入力操作を改善しました。
+
+[2.6.0 のリリースノート全文](/ja/releases/2.6.0)
+
 ### バージョン 2.5.4 · 2026 年 12 月 16 日
 
 AI 設定で OpenAI Responses を選び、OpenAI または互換ゲートウェイに接続できます。モデル ID、認証、ストリーミング、推論強度を設定し、モデルが対応する場合は独立チャットにメディアを添付できます。Android Local Linux には Ubuntu、Debian、Alpine Linux、Kali Linux が表示されます。4 種すべての受け入れテストが完了し、実験的機能の表示を廃止しました。

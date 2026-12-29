@@ -20,7 +20,7 @@ const controls = ref<HTMLDivElement>()
 const views = [
   { image: 'editor-multiple-files', extension: 'jpg', guide: 'editor', icon: 'code' },
   { image: 'terminal-command-output', extension: 'png', guide: 'terminal', icon: 'terminal' },
-  { image: 'ai-plan-approval', extension: 'jpg', guide: 'ai', icon: 'spark' },
+  { image: 'ai-chat-welcome', extension: 'png', guide: 'ai', icon: 'spark' },
   { image: 'git-diff-view', extension: 'jpg', guide: 'source-control', icon: 'branch' }
 ]
 const environments = [

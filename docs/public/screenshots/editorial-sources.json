@@ -1,5 +1,5 @@
 {
-  "captureVersion": "2.4.1",
+  "captureVersion": "2.6.0",
   "images": [
     {
       "file": "blog/best-mobile-ides/image-1.png",
@@ -47,7 +47,7 @@
     },
     {
       "file": "blog/best-mobile-ides/image-3.png",
-      "captureVersion": "2.4.1",
+      "captureVersion": "2.6.0",
       "width": 1598,
       "height": 893,
       "sources": [
@@ -57,7 +57,7 @@
     },
     {
       "file": "blog/ssh-mobile-coding-is-still-broken-so-i-built-my-own-ide/image-3.png",
-      "captureVersion": "2.4.1",
+      "captureVersion": "2.6.0",
       "width": 1598,
       "height": 893,
       "sources": [
@@ -91,7 +91,7 @@
     },
     {
       "file": "blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/cover.png",
-      "captureVersion": "2.4.1",
+      "captureVersion": "2.6.0",
       "width": 1101,
       "height": 796,
       "sources": [
@@ -100,7 +100,7 @@
     },
     {
       "file": "blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/nimotecode-win11.png",
-      "captureVersion": "2.4.1",
+      "captureVersion": "2.6.0",
       "width": 2020,
       "height": 1041,
       "sources": [
@@ -111,7 +111,7 @@
     },
     {
       "file": "blog/i-built-a-mobile-ide-with-90-ai-generated-code-but-it-still-took-me-6-months/image-1.png",
-      "captureVersion": "2.4.1",
+      "captureVersion": "2.6.0",
       "width": 968,
       "height": 605,
       "sources": [
@@ -121,7 +121,7 @@
     },
     {
       "file": "blog/i-built-a-mobile-ide-with-90-ai-generated-code-but-it-still-took-me-6-months/image-2.png",
-      "captureVersion": "2.4.1",
+      "captureVersion": "2.6.0",
       "width": 1824,
       "height": 879,
       "sources": [
@@ -131,7 +131,7 @@
     },
     {
       "file": "blog/why-existing-flutter-code-editors-broke-down-when-i-built-a-mobile-ide/image-1.png",
-      "captureVersion": "2.4.1",
+      "captureVersion": "2.6.0",
       "width": 1344,
       "height": 2992,
       "sources": [
@@ -140,7 +140,7 @@
     },
     {
       "file": "blog/why-existing-flutter-code-editors-broke-down-when-i-built-a-mobile-ide/image-2.png",
-      "captureVersion": "2.4.1",
+      "captureVersion": "2.6.0",
       "width": 1414,
       "height": 878,
       "sources": [
@@ -150,7 +150,7 @@
     },
     {
       "file": "videos/nimotecode-workspace-demo-poster.jpg",
-      "captureVersion": "2.4.1",
+      "captureVersion": "2.6.0",
       "width": 1920,
       "height": 1080,
       "sources": [
@@ -160,7 +160,7 @@
     },
     {
       "file": "videos/mobile-promot-poster.jpg",
-      "captureVersion": "2.4.1",
+      "captureVersion": "2.6.0",
       "width": 1080,
       "height": 1920,
       "sources": [
@@ -170,7 +170,7 @@
     },
     {
       "file": "videos/workspace-demo-poster.jpg",
-      "captureVersion": "2.4.1",
+      "captureVersion": "2.6.0",
       "width": 1280,
       "height": 720,
       "sources": [
@@ -180,7 +180,7 @@
     },
     {
       "file": "videos/nimotecode-poster.jpg",
-      "captureVersion": "2.4.1",
+      "captureVersion": "2.6.0",
       "width": 720,
       "height": 1280,
       "sources": [

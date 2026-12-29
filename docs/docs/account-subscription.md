@@ -11,6 +11,8 @@ Open **Settings** to sign in and view the account and subscription section. The 
 
 **Try Pro free for 14 days** — Claim your trial in the app. After 14 days, you return to Free unless you have a paid subscription or other valid Pro access, such as Early Access. Trial eligibility is shown in the app.
 
+**Lifetime Pro** is a one-time purchase from the Pro page when available in your store. Sign in to link the purchase to your Nimote account. Existing subscriptions stay active until you cancel them through the store.
+
 ## Restore a purchase
 
 If a previous purchase is not recognized, confirm the platform-store account and select **Restore Purchase**. Check the resulting entitlement before retrying the feature. For account-specific issues, contact [Support](/support).

@@ -8,11 +8,11 @@ description: Abre tu proyecto desde el móvil y conéctate a tu ordenador para e
 <div class="product-reference">
 
 <details>
-<summary>Novedades en 2.5.4</summary>
+<summary>Novedades en 2.6.0</summary>
 
-Elige OpenAI Responses en los ajustes de IA para conectarte a OpenAI o a una pasarela compatible. Configura el ID del modelo, la autenticación, la transmisión y el nivel de razonamiento; adjunta medios en el chat independiente si el modelo los admite. Android Local Linux muestra Ubuntu, Debian, Alpine Linux y Kali Linux. Las cuatro distribuciones superaron las pruebas de aceptación y dejaron de marcarse como experimentales.
+Presentamos Lifetime Pro con una compra única. Gestiona Nimote Connect y el acceso remoto desde el panel Host. Panel de IA del terminal mejorado, con altura ajustable, integración del tema y mejor entrada de texto.
 
-[Novedades en 2.5.4](/es/releases/2.5.4)
+[Novedades en 2.6.0](/es/releases/2.6.0)
 
 </details>
 

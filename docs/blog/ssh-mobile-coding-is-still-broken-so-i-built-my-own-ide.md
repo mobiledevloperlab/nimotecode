@@ -35,7 +35,7 @@ So I started building a mobile-first IDE called **NimoteCode**. The idea is simp
 </figure>
 
 <figure>
-  <img src="/blog/ssh-mobile-coding-is-still-broken-so-i-built-my-own-ide/image-3.png?v=ee17e2a1045d" width="1598" height="893" alt="Product composite: debugging and workspace synchronization" loading="lazy" decoding="async">
+  <img src="/blog/ssh-mobile-coding-is-still-broken-so-i-built-my-own-ide/image-3.png?v=a32ee501eee8" width="1598" height="893" alt="Product composite: debugging and workspace synchronization" loading="lazy" decoding="async">
   <figcaption>Product composite: debugging and workspace synchronization. Source: NimoteCode team.</figcaption>
 </figure>
 

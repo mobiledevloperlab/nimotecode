@@ -12,7 +12,7 @@ Check ordinary SSH first. Use the computer’s reachable SSH address, or select 
 In NimoteCode, open **Machines**, select the computer’s SSH connection, and open **Host**. If Host is missing, choose **Install Nimote Connect**. The wizard selects the SSH host, downloads the matching package, then verifies the installation. Approve the device when prompted. Automatic installation and updates are available on supported 64-bit macOS and Linux computers.
 
 <div class="doc-screenshots">
-  <DocScreenshot file="host-mode.png" caption="Choose Host from the welcome screen alongside IDE, Terminal, and AI." />
+  <DocScreenshot file="host-mode.png" caption="Open Machines from the welcome screen to get to a Host." />
   <DocScreenshot file="host-setup.png" caption="Before a host is selected, the setup screen asks you to install the service and choose an SSH connection." />
 </div>
 
@@ -38,7 +38,7 @@ Returning to the list leaves the shell running. To end the demo shell, enter `ex
 In **Sessions**, search by name or directory, choose **All**, **Running**, or **History**, and open the session. Its menu includes pinning, renaming, and other actions.
 
 <div class="doc-screenshots">
-  <DocScreenshot file="host-sessions.png" caption="Host session history, with running, completed and stopped processes." />
+  <DocScreenshot file="host-sessions.png" caption="Host panel with session filters and the Nimote Connect installation entry point." />
 </div>
 
 After leaving the app or losing SSH, reconnect to the same Host. If Host and the managed process are still running, you can reattach without executing the original command again.

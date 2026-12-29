@@ -12,7 +12,7 @@ description: "Host 服务 连接、终端与任务说明与操作步骤。"
 在 NimoteCode 中打开 **开发主机**，选择该电脑的 SSH 连接，再打开 **Host**。缺少 Host 时，点击 **安装 Nimote Connect**。向导会选择 SSH 主机、下载匹配的安装包并校验安装结果。出现设备批准提示时按提示操作。App 内自动安装与更新适用于受支持的 64 位 macOS 和 Linux。
 
 <div class="doc-screenshots">
-  <DocScreenshot file="host-mode.png" caption="欢迎页的模式入口，Host 位于 IDE、终端和 AI 下方。" />
+  <DocScreenshot file="host-mode.png" caption="从欢迎页的开发主机入口打开 Host。" />
   <DocScreenshot file="host-setup.png" caption="还没选主机时，Host 页面会提示先安装服务，再选择 SSH 连接。" />
 </div>
 
@@ -38,7 +38,7 @@ description: "Host 服务 连接、终端与任务说明与操作步骤。"
 在 **Sessions** 页面按名称或目录搜索，用 **All / Running / History** 切换范围，再点会话进去。右侧菜单可以固定、重命名或查看更多操作。
 
 <div class="doc-screenshots">
-  <DocScreenshot file="host-sessions.png" caption="Host 会话历史，展示运行中、已完成和已停止的进程。" />
+  <DocScreenshot file="host-sessions.png" caption="Host 面板中的会话筛选及 Nimote Connect 安装入口。" />
 </div>
 
 离开应用或 SSH 断开后，只要 Host 和它托管的进程还在，重新连接同一台主机就可以回到原会话，不会为了恢复画面再执行一次原命令。
