@@ -33,7 +33,7 @@ NimoteCode의 **개발 머신**에서 컴퓨터의 SSH 연결을 선택하고 **
 Sessions에서 이름이나 폴더를 검색하고 All, Running, History로 범위를 바꿉니다. 메뉴에서는 고정이나 이름 변경도 할 수 있습니다.
 
 <div class="doc-screenshots">
-  <DocScreenshot file="host-sessions.png" caption="세션 필터와 Nimote Connect 설치 메뉴가 있는 Host 패널." />
+  <DocScreenshot file="host-sessions.png" caption="실행 중인 터미널, 중지한 터미널 및 완료한 검사가 표시된 Host 세션 목록." />
 </div>
 
 SSH가 끊겨도 같은 Host에 다시 연결할 수 있습니다. Host와 프로세스가 계속 실행 중이면 원래 명령을 재실행하지 않고 돌아갑니다. Host나 OS를 재시작하면 프로세스가 복원되지는 않으며 미완료 세션은 중단으로 표시됩니다. 로그아웃 후 실행 여부도 각 OS의 사용자 서비스 설정에 달려 있습니다.

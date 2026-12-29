@@ -37,7 +37,7 @@
 > NimoteCode를 사용하고 솔직한 피드백을 공유하면 확인 후 **Pro 6개월 무료** 혜택을 수동으로 받을 수 있습니다. 공개 게시나 긍정적인 리뷰는 필요하지 않습니다. 신청 기간은 2026년 12월 26일 00:00부터 2027년 1월 26일 00:00까지입니다 (UTC, 종료 시각 제외). [자세히 보기 및 보상 신청](https://nimotecode.com/ko/geek-rewards).
 
 <p align="center">
-  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=6d554a40db88" alt="NimoteCode 2.4.1 원격 프로젝트 파일 및 Python 편집기" width="1000">
+  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=fc7c0e6c5df0" alt="NimoteCode 2.4.1 원격 프로젝트 파일 및 Python 편집기" width="1000">
 </p>
 
 NimoteCode는 **로컬 및 SSH 프로젝트를 위한 모바일 IDE**입니다. 파일 탐색, 코드 편집, 프로젝트 명령 실행, Git diff 검토를 하나의 작업 공간에서 이어갑니다. 원하는 AI 제공자를 연결하거나 개발 컴퓨터에 설치한 Agent를 사용할 수 있습니다.
@@ -73,7 +73,7 @@ NimoteCode는 **로컬 및 SSH 프로젝트를 위한 모바일 IDE**입니다. 
 
 <table>
   <tr>
-    <td rowspan="5" width="180" align="center" valign="middle"><a href="docs/public/images/placeholders/host-mode.png?v=0981b05b9d14"><img src="docs/public/screenshots/host-mode-framed.svg?v=03c44ad17e53" alt="NimoteCode 네 가지 모드: Full IDE, Quick Terminal, AI Workspace, Host" width="160"></a></td>
+    <td rowspan="5" width="180" align="center" valign="middle"><a href="docs/public/images/placeholders/host-mode.png?v=cba4e54e8708"><img src="docs/public/screenshots/host-mode-framed.svg?v=082e9493e3f3" alt="NimoteCode 네 가지 모드: Full IDE, Quick Terminal, AI Workspace, Host" width="160"></a></td>
     <th>모드</th>
     <th>언제 사용하나요?</th>
     <th>작업 환경</th>
@@ -120,10 +120,10 @@ SSH 프로젝트를 열고, 코드를 살펴보고, AI Workspace 열기한 뒤 �
     <th width="25%" align="center">4 · 변경 검토</th>
   </tr>
   <tr>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/editor-code-selection.png?v=ed4f89b158f8"><img src="docs/public/screenshots/editor-code-selection-framed.svg?v=f3c19f5b9511" alt="1 · 코드 살펴보기" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/ai-chat-welcome.png?v=e38b01dc9314"><img src="docs/public/screenshots/ai-chat-welcome-framed.svg?v=d4dc9fb59201" alt="2 · AI Workspace 열기" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/terminal-command-output.png?v=49596bb6994c"><img src="docs/public/screenshots/terminal-command-output-framed.svg?v=2f05c812c101" alt="3 · 명령 실행" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/source-control-changes.png?v=c24a8d99b100"><img src="docs/public/screenshots/source-control-changes-framed.svg?v=c371e9169725" alt="4 · 변경 검토" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/editor-code-selection.png?v=7d87d91fbcfa"><img src="docs/public/screenshots/editor-code-selection-framed.svg?v=9857118f08f9" alt="1 · 코드 살펴보기" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/ai-chat-welcome.png?v=ed2ba98f3fd3"><img src="docs/public/screenshots/ai-chat-welcome-framed.svg?v=29d73c0b1a33" alt="2 · AI Workspace 열기" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/terminal-command-output.png?v=abc37a3a847b"><img src="docs/public/screenshots/terminal-command-output-framed.svg?v=a6b43f9edeac" alt="3 · 명령 실행" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/source-control-changes.png?v=908b52c9dc89"><img src="docs/public/screenshots/source-control-changes-framed.svg?v=c78a35693137" alt="4 · 변경 검토" width="220"></a></td>
   </tr>
   <tr>
     <td valign="top">구문 강조와 줄 번호로 프로젝트 파일을 읽고 편집합니다.</td>

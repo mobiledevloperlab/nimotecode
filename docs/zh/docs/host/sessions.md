@@ -29,7 +29,7 @@ description: "Host 服务 连接、终端与任务说明与操作步骤。"
   <DocScreenshot file="host-terminal.png" caption="已完成的远程检查会话保留输出：四轮 Python 检查均通过 3 项测试。" />
 </div>
 
-这组 2.4.1 实机截图使用已有的 pocket-shop 工作区。终端截图展示已完成的命令会话；上面的步骤用于新建交互式 Shell。
+这组 NimoteCode 2.6.0 实机截图使用 Pocket Shop 演示工作区。终端截图展示已完成的命令会话；上面的步骤用于新建交互式 Shell。
 
 返回列表不会关闭终端。想结束这个演示 Shell，输入 `exit`，或使用会话里的停止按钮。停止后进程就结束了，重新打开历史只能看保留的输出。
 
@@ -38,7 +38,7 @@ description: "Host 服务 连接、终端与任务说明与操作步骤。"
 在 **Sessions** 页面按名称或目录搜索，用 **All / Running / History** 切换范围，再点会话进去。右侧菜单可以固定、重命名或查看更多操作。
 
 <div class="doc-screenshots">
-  <DocScreenshot file="host-sessions.png" caption="Host 面板中的会话筛选及 Nimote Connect 安装入口。" />
+  <DocScreenshot file="host-sessions.png" caption="Host 会话列表中的运行中终端、已停止终端和已完成检查。" />
 </div>
 
 离开应用或 SSH 断开后，只要 Host 和它托管的进程还在，重新连接同一台主机就可以回到原会话，不会为了恢复画面再执行一次原命令。

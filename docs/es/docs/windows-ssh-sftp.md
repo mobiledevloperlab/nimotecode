@@ -152,8 +152,8 @@ Si funciona la dirección de bucle local pero la prueba por LAN agota el tiempo 
 El acceso SFTP depende de la cuenta Windows y los permisos NTFS. Autenticarse no concede permiso para escribir en `C:\Windows` o `Program Files`. Las rutas SFTP pueden diferir de `C:\...`; utiliza la representación que devuelve el servidor.
 
 <figure>
-  <a href="/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/nimotecode-win11.png?v=9a82fc9f0254" target="_blank" rel="noopener">
-    <img src="/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/nimotecode-win11.png?v=9a82fc9f0254" width="2020" height="1041" alt="Formulario de conexión, selector de directorio y archivos remotos de NimoteCode 2.6.0 en un proyecto SSH temporal de Linux." loading="lazy" decoding="async">
+  <a href="/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/nimotecode-win11.png?v=d8643c162612" target="_blank" rel="noopener">
+    <img src="/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/nimotecode-win11.png?v=d8643c162612" width="2020" height="1041" alt="Formulario de conexión, selector de directorio y archivos remotos de NimoteCode 2.6.0 en un proyecto SSH temporal de Linux." loading="lazy" decoding="async">
   </a>
   <figcaption>Formulario de conexión, selector de directorio y archivos remotos de NimoteCode 2.6.0 en un proyecto SSH temporal de Linux.</figcaption>
 </figure>

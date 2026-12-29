@@ -37,7 +37,7 @@
 > 体验 NimoteCode 并分享真实反馈，符合条件的申请核实后可免费获得 **6 个月 Pro**，由团队人工发放。无需公开分享，也无需发表正面评价。申请时间：2026 年 12 月 26 日 00:00 至 2027 年 1 月 26 日 00:00（UTC，截止时间不含）。[查看详情并申请奖励](https://nimotecode.com/zh/geek-rewards)。
 
 <p align="center">
-  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=6d554a40db88" alt="NimoteCode 2.4.1 远程项目文件树与 Python 编辑器" width="1000">
+  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=fc7c0e6c5df0" alt="NimoteCode 2.4.1 远程项目文件树与 Python 编辑器" width="1000">
 </p>
 
 NimoteCode 是面向**本地与 SSH 项目的移动 IDE**。从浏览源码、编辑文件到执行项目命令、审查 Git Diff，在同一工作区完成。你可以连接自己的 AI 服务商使用编程助手，也可以接入开发电脑上运行的 Agent。
@@ -71,7 +71,7 @@ NimoteCode 是面向**本地与 SSH 项目的移动 IDE**。从浏览源码、�
 
 <table>
   <tr>
-    <td rowspan="5" width="180" align="center" valign="middle"><a href="docs/public/images/placeholders/host-mode.png?v=0981b05b9d14"><img src="docs/public/screenshots/host-mode-framed.svg?v=03c44ad17e53" alt="NimoteCode 四种模式入口：Full IDE、Quick Terminal、AI Workspace 和 Machines" width="160"></a></td>
+    <td rowspan="5" width="180" align="center" valign="middle"><a href="docs/public/images/placeholders/host-mode.png?v=cba4e54e8708"><img src="docs/public/screenshots/host-mode-framed.svg?v=082e9493e3f3" alt="NimoteCode 四种模式入口：Full IDE、Quick Terminal、AI Workspace 和 Machines" width="160"></a></td>
     <th>模式</th>
     <th>面向什么工作</th>
     <th>核心体验</th>
@@ -118,10 +118,10 @@ NimoteCode 是面向**本地与 SSH 项目的移动 IDE**。从浏览源码、�
     <th width="25%" align="center">4 · 审查代码改动</th>
   </tr>
   <tr>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/editor-code-selection.png?v=ed4f89b158f8"><img src="docs/public/screenshots/editor-code-selection-framed.svg?v=f3c19f5b9511" alt="1 · 查看与编辑代码" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/ai-chat-welcome.png?v=e38b01dc9314"><img src="docs/public/screenshots/ai-chat-welcome-framed.svg?v=d4dc9fb59201" alt="2 · 打开 AI 工作区" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/terminal-command-output.png?v=49596bb6994c"><img src="docs/public/screenshots/terminal-command-output-framed.svg?v=2f05c812c101" alt="3 · 运行项目命令" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/source-control-changes.png?v=c24a8d99b100"><img src="docs/public/screenshots/source-control-changes-framed.svg?v=c371e9169725" alt="4 · 审查代码改动" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/editor-code-selection.png?v=7d87d91fbcfa"><img src="docs/public/screenshots/editor-code-selection-framed.svg?v=9857118f08f9" alt="1 · 查看与编辑代码" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/ai-chat-welcome.png?v=ed2ba98f3fd3"><img src="docs/public/screenshots/ai-chat-welcome-framed.svg?v=29d73c0b1a33" alt="2 · 打开 AI 工作区" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/terminal-command-output.png?v=abc37a3a847b"><img src="docs/public/screenshots/terminal-command-output-framed.svg?v=a6b43f9edeac" alt="3 · 运行项目命令" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/source-control-changes.png?v=908b52c9dc89"><img src="docs/public/screenshots/source-control-changes-framed.svg?v=c78a35693137" alt="4 · 审查代码改动" width="220"></a></td>
   </tr>
   <tr>
     <td valign="top">使用语法高亮与行号阅读、编辑项目文件。</td>

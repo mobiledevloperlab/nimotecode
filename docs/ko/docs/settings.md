@@ -23,7 +23,7 @@ description: "설정 설정, 사용 절차 및 화면 안내."
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="plugin-settings.png" caption="Plugins 페이지의 패널 표시 옵션과 편집기 글꼴 설정." />
+  <DocScreenshot file="plugin-settings.png" caption="AI 사용자 지정 플러그인의 설치됨 탭과 플러그인 만들기 버튼." />
 </div>
 
 </div>

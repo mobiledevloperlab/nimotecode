@@ -33,7 +33,7 @@ Host が未導入、停止中、非互換の場合は、先にパソコン側で
 Sessions で名前やフォルダーを検索し、All、Running、History で絞り込みます。メニューから固定や名前変更もできます。
 
 <div class="doc-screenshots">
-  <DocScreenshot file="host-sessions.png" caption="セッションの絞り込みと Nimote Connect のインストール入口がある Host パネル。" />
+  <DocScreenshot file="host-sessions.png" caption="Host のセッション一覧。実行中と停止済みのターミナル、および完了したチェックが表示されます。" />
 </div>
 
 SSH が切れても、同じ Host に接続し直せます。サービスとプロセスが動いていれば、元のコマンドを再実行せずに戻れます。ただし Host や OS の再起動後にプロセスは復活しません。未完了のセッションは中断扱いになります。ユーザーのログアウト後に続くかどうかも OS のサービス設定に依存します。

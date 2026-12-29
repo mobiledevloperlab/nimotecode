@@ -15,7 +15,7 @@ description: "在兼容的 Android 手机上安装 Ubuntu、打开工作区并�
 
 首次安装使用应用内置镜像，环境文件保存在应用私有存储中。后续下载软件包需要联网。
 
-<DocScreenshot file="local-linux-deploy.jpg" caption="在 Local Linux 安装对话框中选择 Install。" />
+<DocScreenshot file="local-linux-deploy.jpg" caption="Local Linux 正在下载 Alpine Linux 环境。" />
 
 ## 运行第一条命令
 

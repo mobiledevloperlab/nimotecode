@@ -36,7 +36,7 @@ AI 패널에서 설정된 모델을 선택하고 질문을 입력합니다. 프�
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="ai-agent-selector.jpg" caption="읽기 전용 자동 실행과 단계별 확인을 선택할 수 있는 Agent 실행 모드." />
+  <DocScreenshot file="ai-agent-selector.jpg" caption="deepseek-flash가 선택되어 있으며 deepseek-v4-pro도 목록에 표시됩니다." />
 </div>
 
 </div>

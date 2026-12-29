@@ -54,13 +54,13 @@ tags: ["ARM64", "Android", "Linux", "移动开发", "性能测试"]
 
 具体NimoteCode安装部署Local linux参考教程：<https://nimotecode.com/zh/docs/local-linux>
 
-![NimoteCode 2.4.1 Local Linux 运行状态](/images/placeholders/local-linux-deploy-snapshot.png?v=564024b1ed41)
+![NimoteCode 2.6.0 Local Linux 运行状态](/images/placeholders/local-linux-deploy-snapshot.png?v=0c3d654dc5c7)
 
-> 截图更新说明：本文的 CoreMark、SQLite 与并行编译数据保留为原测试记录，并未在这次截图更新中重新测量。当前配图来自 NimoteCode 2.4.1（66）Android 实机的新装 Local Linux，不能用于证明下文的历史成绩。
+> 本文的 CoreMark、SQLite 与并行编译数据保留为原测试记录。配图展示 Android 真机上 NimoteCode 2.6.0（构建 76）的 Ubuntu Local Linux 状态及单独执行的 64 MiB 终端检查。
 
-**2.4.1 环境烟雾检查（不是 CoreMark 或 SQLite 基准测试）**
+**2.6.0 环境烟雾检查（不是 CoreMark 或 SQLite 基准测试）**
 
-![2.4.1 Local Linux 中实际执行的 64 MiB dd 烟雾检查](/images/placeholders/benchmarktest.png?v=a2ecb1f64e48)
+![2.6.0 Local Linux 中实际执行的 64 MiB dd 烟雾检查](/images/placeholders/benchmarktest.png?v=6c89f6f250c3)
 
 这次只运行 `time dd if=/dev/zero of=/dev/null bs=1M count=64`，确认终端和命令执行正常。这是内存到空设备的复制检查，不是磁盘速度、CPU 跑分或下文编译成绩的复测。
 

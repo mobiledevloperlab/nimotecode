@@ -15,7 +15,7 @@ description: "지원되는 Android에서 Ubuntu를 설치하고 작업 공간을
 
 첫 설치에는 앱에 포함된 이미지를 사용하며 환경 파일은 앱 전용 저장소에 보관합니다. 추가 패키지 다운로드에는 네트워크가 필요합니다.
 
-<DocScreenshot file="local-linux-deploy.jpg" caption="Local Linux 설정 화면에서 Install을 선택하세요." />
+<DocScreenshot file="local-linux-deploy.jpg" caption="Local Linux에서 Alpine Linux 환경을 다운로드하는 화면." />
 
 ## 첫 명령 실행
 

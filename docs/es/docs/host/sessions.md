@@ -33,7 +33,7 @@ El ejemplo usa /tmp/nimote-host-guide. macOS puede mostrar /private/tmp/nimote-h
 Busca por nombre o carpeta en Sessions. Usa All, Running e History para cambiar el filtro y abre la sesión original. El menú permite fijar y cambiar el nombre.
 
 <div class="doc-screenshots">
-  <DocScreenshot file="host-sessions.png" caption="Panel Host con filtros de sesiones y acceso a la instalación de Nimote Connect." />
+  <DocScreenshot file="host-sessions.png" caption="Lista de sesiones Host con un terminal en ejecución, otro detenido y comprobaciones completadas." />
 </div>
 
 Si pierdes SSH, vuelve al mismo Host. Mientras el servicio y el proceso sigan vivos, puedes retomar la sesión sin repetir el comando. Un reinicio de Host o del sistema no revive procesos: las sesiones pendientes quedan interrumpidas. Cerrar la sesión del usuario también depende de las reglas del servicio de cada sistema.

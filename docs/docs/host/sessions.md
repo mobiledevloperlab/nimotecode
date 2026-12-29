@@ -29,7 +29,7 @@ If the app reports a missing, stopped, or incompatible Host, fix that condition 
   <DocScreenshot file="host-terminal.png" caption="Retained output from a completed remote check: four runs of the three-test Python suite passed." />
 </div>
 
-These 2.4.1 captures show the existing pocket-shop workspace. The terminal capture is a completed command session; the steps above illustrate how to create an interactive shell.
+These NimoteCode 2.6.0 screenshots show the Pocket Shop demo workspace. The terminal capture is a completed command session; the steps above illustrate how to create an interactive shell.
 
 Returning to the list leaves the shell running. To end the demo shell, enter `exit` or use the session's stop button. Once stopped, opening its history shows retained output; it does not bring the process back.
 
@@ -38,7 +38,7 @@ Returning to the list leaves the shell running. To end the demo shell, enter `ex
 In **Sessions**, search by name or directory, choose **All**, **Running**, or **History**, and open the session. Its menu includes pinning, renaming, and other actions.
 
 <div class="doc-screenshots">
-  <DocScreenshot file="host-sessions.png" caption="Host panel with session filters and the Nimote Connect installation entry point." />
+  <DocScreenshot file="host-sessions.png" caption="The Host session list with a running terminal, a stopped terminal, and completed checks." />
 </div>
 
 After leaving the app or losing SSH, reconnect to the same Host. If Host and the managed process are still running, you can reattach without executing the original command again.

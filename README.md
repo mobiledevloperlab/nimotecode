@@ -37,7 +37,7 @@
 > Try NimoteCode and share honest feedback to receive **6 months of Pro free** if your submission is eligible, granted manually after verification. Public sharing and positive reviews are not required. Apply from December 26, 2026, 00:00 until January 26, 2027, 00:00 UTC (exclusive). [See details and claim your reward](https://nimotecode.com/geek-rewards).
 
 <p align="center">
-  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=6d554a40db88" alt="NimoteCode 2.4.1 remote project files and Python editor" width="1000">
+  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=fc7c0e6c5df0" alt="NimoteCode 2.4.1 remote project files and Python editor" width="1000">
 </p>
 
 NimoteCode is a **mobile IDE for local and SSH projects**. Browse source files, make an edit, run project commands and review the Git diff in one workspace. Use optional AI assistance with your own provider, or connect to coding agents on your development machine.
@@ -71,7 +71,7 @@ Mobile development means moving between files, commands, changes and Agent tasks
 
 <table>
   <tr>
-    <td rowspan="5" width="180" align="center" valign="middle"><a href="docs/public/images/placeholders/host-mode.png?v=0981b05b9d14"><img src="docs/public/screenshots/host-mode-framed.svg?v=03c44ad17e53" alt="NimoteCode mode selection: Full IDE, Quick Terminal, AI Workspace and Machines" width="160"></a></td>
+    <td rowspan="5" width="180" align="center" valign="middle"><a href="docs/public/images/placeholders/host-mode.png?v=cba4e54e8708"><img src="docs/public/screenshots/host-mode-framed.svg?v=082e9493e3f3" alt="NimoteCode mode selection: Full IDE, Quick Terminal, AI Workspace and Machines" width="160"></a></td>
     <th>Mode</th>
     <th>When to use it</th>
     <th>What you work with</th>
@@ -118,10 +118,10 @@ A mobile workflow you can follow: open your SSH project, inspect the code, work 
     <th width="25%" align="center">4 · Review changes</th>
   </tr>
   <tr>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/editor-code-selection.png?v=ed4f89b158f8"><img src="docs/public/screenshots/editor-code-selection-framed.svg?v=f3c19f5b9511" alt="1 · Inspect the code" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/ai-chat-welcome.png?v=e38b01dc9314"><img src="docs/public/screenshots/ai-chat-welcome-framed.svg?v=d4dc9fb59201" alt="2 · Open AI Workspace" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/terminal-command-output.png?v=49596bb6994c"><img src="docs/public/screenshots/terminal-command-output-framed.svg?v=2f05c812c101" alt="3 · Run commands" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/source-control-changes.png?v=c24a8d99b100"><img src="docs/public/screenshots/source-control-changes-framed.svg?v=c371e9169725" alt="4 · Review changes" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/editor-code-selection.png?v=7d87d91fbcfa"><img src="docs/public/screenshots/editor-code-selection-framed.svg?v=9857118f08f9" alt="1 · Inspect the code" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/ai-chat-welcome.png?v=ed2ba98f3fd3"><img src="docs/public/screenshots/ai-chat-welcome-framed.svg?v=29d73c0b1a33" alt="2 · Open AI Workspace" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/terminal-command-output.png?v=abc37a3a847b"><img src="docs/public/screenshots/terminal-command-output-framed.svg?v=a6b43f9edeac" alt="3 · Run commands" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/source-control-changes.png?v=908b52c9dc89"><img src="docs/public/screenshots/source-control-changes-framed.svg?v=c78a35693137" alt="4 · Review changes" width="220"></a></td>
   </tr>
   <tr>
     <td valign="top">Read and edit project files with syntax highlighting and line numbers.</td>

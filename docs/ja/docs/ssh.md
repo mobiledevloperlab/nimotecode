@@ -10,7 +10,7 @@ description: "ローカルと SSH のワークスペースの設定、操作手�
 Explorer にはローカル、リモート SSH、Local Linux、デモへの入口があります。Recent History には以前開いた場所が表示されます。接続中のワークスペースによって利用できるファイルとツールが決まります。
 
 <div class="doc-screenshots">
-  <DocScreenshot file="workspace-start-light.png" caption="プロジェクトを開く前のワークスペース選択画面（ダークテーマ）。" />
+  <DocScreenshot file="workspace-start-light.png" caption="プロジェクトを開く前のワークスペース選択画面（ライトテーマ）。" />
 </div>
 
 ## ローカルフォルダーを開く
@@ -44,7 +44,7 @@ Local Explorer に戻ったら、ルートディレクトリを確認します�
 
 <div class="doc-screenshots">
   <DocScreenshot file="remote-connection-form.jpg" caption="ホスト、ユーザー名、認証方法を指定する新規 SSH 接続フォーム。" />
-  <DocScreenshot file="remote-connection-history.png" caption="Connection environments に保存された SSH 接続。" />
+  <DocScreenshot file="remote-connection-history.png" caption="デバイスと接続で保存済みの SSH 接続を検索します。" />
 </div>
 
 ## ペアリング済みの PC に接続する {#paired-computers}

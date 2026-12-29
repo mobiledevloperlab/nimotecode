@@ -49,8 +49,8 @@ git status --short --branch
 确认 Shell 当前就在目标仓库里。切换编辑器标签页不会改变终端的工作目录。如果仓库里已经有修改，先弄清楚哪些是原来的，避免和这次任务混在一起。
 
 <figure class="mobile-ide-screenshot">
-  <a href="/images/placeholders/remote-workspace-connected.jpg?v=30256eb12f02" target="_blank" rel="noopener">
-    <img src="/images/placeholders/remote-workspace-connected.jpg?v=30256eb12f02" width="1080" height="2375" alt="已连接的 SSH 工作区：打开文件前，先核对主机和项目根目录。" loading="lazy" decoding="async">
+  <a href="/images/placeholders/remote-workspace-connected.jpg?v=802247b8e89f" target="_blank" rel="noopener">
+    <img src="/images/placeholders/remote-workspace-connected.jpg?v=802247b8e89f" width="1080" height="2376" alt="已连接的 SSH 工作区：打开文件前，先核对主机和项目根目录。" loading="lazy" decoding="async">
   </a>
   <figcaption>已连接的 SSH 工作区：打开文件前，先核对主机和项目根目录。</figcaption>
 </figure>
@@ -91,26 +91,26 @@ git diff --check
 
 <div class="mobile-ide-workflow-gallery">
   <figure class="mobile-ide-screenshot">
-    <a href="/images/placeholders/markdown-source-editor.jpg?v=6f2c033da706" target="_blank" rel="noopener">
-      <img src="/images/placeholders/markdown-source-editor.jpg?v=6f2c033da706" width="1080" height="2375" alt="在手机编辑器中打开 README.md。这是文档源码视图，可与渲染预览对照查看。" loading="lazy" decoding="async">
+    <a href="/images/placeholders/markdown-source-editor.jpg?v=2f7f679b8741" target="_blank" rel="noopener">
+      <img src="/images/placeholders/markdown-source-editor.jpg?v=2f7f679b8741" width="1080" height="2376" alt="在手机编辑器中打开 README.md。这是文档源码视图，可与渲染预览对照查看。" loading="lazy" decoding="async">
     </a>
     <figcaption>1. 在编辑器中完成这次聚焦的修改。</figcaption>
   </figure>
   <figure class="mobile-ide-screenshot">
-    <a href="/images/placeholders/markdown-preview.jpg?v=d4998b20be6d" target="_blank" rel="noopener">
-      <img src="/images/placeholders/markdown-preview.jpg?v=d4998b20be6d" width="1080" height="2375" alt="Markdown 预览会渲染标题、代码块和表格，便于检查源码之外的阅读效果。" loading="lazy" decoding="async">
+    <a href="/images/placeholders/markdown-preview.jpg?v=bad526f18e89" target="_blank" rel="noopener">
+      <img src="/images/placeholders/markdown-preview.jpg?v=bad526f18e89" width="1080" height="2376" alt="Markdown 预览会渲染标题、代码块和表格，便于检查源码之外的阅读效果。" loading="lazy" decoding="async">
     </a>
     <figcaption>2. 继续之前，先确认渲染结果。</figcaption>
   </figure>
   <figure class="mobile-ide-screenshot">
-    <a href="/images/placeholders/terminal-command-output.png?v=49596bb6994c" target="_blank" rel="noopener">
-      <img src="/images/placeholders/terminal-command-output.png?v=49596bb6994c" width="1080" height="2375" alt="工作区终端中通过的三项 Python 测试与基准测试结果。" loading="lazy" decoding="async">
+    <a href="/images/placeholders/terminal-command-output.png?v=abc37a3a847b" target="_blank" rel="noopener">
+      <img src="/images/placeholders/terminal-command-output.png?v=abc37a3a847b" width="1080" height="2376" alt="工作区终端中通过的三项 Python 测试与基准测试结果。" loading="lazy" decoding="async">
     </a>
     <figcaption>3. 在终端中运行项目自己的命令。</figcaption>
   </figure>
   <figure class="mobile-ide-screenshot">
-    <a href="/images/placeholders/git-diff-view.jpg?v=d367cda9ba94" target="_blank" rel="noopener">
-      <img src="/images/placeholders/git-diff-view.jpg?v=d367cda9ba94" width="1080" height="2375" alt="Diff 界面用颜色区分新增和删除。这张已有截图包含演示性修改，不是上文 README 示例的结果。" loading="lazy" decoding="async">
+    <a href="/images/placeholders/git-diff-view.jpg?v=5d1ae37e1c2b" target="_blank" rel="noopener">
+      <img src="/images/placeholders/git-diff-view.jpg?v=5d1ae37e1c2b" width="1080" height="2376" alt="Diff 界面用颜色区分新增和删除。这张已有截图包含演示性修改，不是上文 README 示例的结果。" loading="lazy" decoding="async">
     </a>
     <figcaption>4. 交接前，把 diff 自己读一遍。</figcaption>
   </figure>

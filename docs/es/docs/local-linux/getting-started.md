@@ -15,7 +15,7 @@ Sigue estos pasos para abrir un terminal Linux en tu dispositivo. Comprueba los 
 
 La primera instalación usa la imagen incluida en la app y guarda los archivos en su almacenamiento privado. Descargar paquetes adicionales requiere conexión de red.
 
-<DocScreenshot file="local-linux-deploy.jpg" caption="Selecciona Install en el diálogo de instalación de Local Linux." />
+<DocScreenshot file="local-linux-deploy.jpg" caption="Local Linux descarga el entorno de Alpine Linux." />
 
 ## Ejecutar el primer comando
 

@@ -4,13 +4,13 @@ description: "Set up Windows 11 OpenSSH Server, connect from Android or iPhone, 
 date: "2026-11-12"
 author: "NimoteCode Team"
 tags: ["windows", "ssh", "sftp", "tutorial", "mobile development"]
-image: /blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/cover.png?v=20dea257ec19
-ogImage: https://nimotecode.com/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/cover.png?v=20dea257ec19
+image: /blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/cover.png?v=4873da2c7d10
+ogImage: https://nimotecode.com/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/cover.png?v=4873da2c7d10
 ---
 
 # How to SSH Into Windows 11 From Your Phone (and Browse Files With SFTP)
 
-![SSH and SFTP access to Windows 11 from a phone](/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/cover.png?v=20dea257ec19)
+![SSH and SFTP access to Windows 11 from a phone](/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/cover.png?v=4873da2c7d10)
 
 **You don't need Remote Desktop to access your Windows development machine from your phone. SSH and SFTP are often enough.**
 
@@ -236,7 +236,7 @@ Now for the phone.
 
 I'm using [NimoteCode](https://nimotecode.com/), which supports Windows remote workspaces starting with version **2.3.0**.
 
-![NimoteCode 2.6.0 SSH](/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/nimotecode-win11.png?v=9a82fc9f0254)
+![NimoteCode 2.6.0 SSH](/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/nimotecode-win11.png?v=d8643c162612)
 
 NimoteCode 2.6.0 connection form, directory picker, and remote files from a temporary Linux SSH project.
 

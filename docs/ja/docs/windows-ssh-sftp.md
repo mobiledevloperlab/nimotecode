@@ -152,8 +152,8 @@ sftp username@192.168.1.100
 SFTP のアクセス範囲は Windows アカウントと NTFS 権限に従います。接続できても `C:\Windows` や `Program Files` に書き込めるわけではありません。SFTP のパス表記はローカルの `C:\...` と異なる場合があるため、サーバーが返すパスを使ってください。
 
 <figure>
-  <a href="/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/nimotecode-win11.png?v=9a82fc9f0254" target="_blank" rel="noopener">
-    <img src="/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/nimotecode-win11.png?v=9a82fc9f0254" width="2020" height="1041" alt="一時的な Linux SSH プロジェクトで撮影した NimoteCode 2.6.0 の接続フォーム、ディレクトリ選択、リモートファイル。" loading="lazy" decoding="async">
+  <a href="/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/nimotecode-win11.png?v=d8643c162612" target="_blank" rel="noopener">
+    <img src="/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/nimotecode-win11.png?v=d8643c162612" width="2020" height="1041" alt="一時的な Linux SSH プロジェクトで撮影した NimoteCode 2.6.0 の接続フォーム、ディレクトリ選択、リモートファイル。" loading="lazy" decoding="async">
   </a>
   <figcaption>一時的な Linux SSH プロジェクトで撮影した NimoteCode 2.6.0 の接続フォーム、ディレクトリ選択、リモートファイル。</figcaption>
 </figure>

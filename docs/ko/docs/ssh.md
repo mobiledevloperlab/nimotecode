@@ -10,7 +10,7 @@ description: "로컬 및 SSH 작업 공간 설정, 사용 절차 및 화면 안�
 Explorer에는 로컬, 원격 SSH, Local Linux 및 데모 진입점이 있습니다. Recent History에는 이전에 연 위치가 표시됩니다. 연결된 작업 공간에 따라 사용 가능한 파일과 도구가 결정됩니다.
 
 <div class="doc-screenshots">
-  <DocScreenshot file="workspace-start-light.png" caption="프로젝트를 열기 전 작업 공간 선택 화면, 어두운 테마." />
+  <DocScreenshot file="workspace-start-light.png" caption="프로젝트를 열기 전 작업 공간 선택 화면, 밝은 테마." />
 </div>
 
 ## 로컬 폴더 열기
@@ -44,7 +44,7 @@ Local Explorer로 돌아와 루트 디렉터리를 확인합니다. 예시 폴�
 
 <div class="doc-screenshots">
   <DocScreenshot file="remote-connection-form.jpg" caption="호스트, 사용자 이름, 인증 방식을 입력하는 새 SSH 연결 양식." />
-  <DocScreenshot file="remote-connection-history.png" caption="Connection environments 패널에 저장된 SSH 연결." />
+  <DocScreenshot file="remote-connection-history.png" caption="기기 및 연결에서 저장된 SSH 연결을 검색합니다." />
 </div>
 
 ## 페어링된 컴퓨터에 연결하기 {#paired-computers}

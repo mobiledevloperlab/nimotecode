@@ -3,7 +3,7 @@
   "images": [
     {
       "file": "blog/best-mobile-ides/image-1.png",
-      "captureVersion": "2.4.1",
+      "captureVersion": "2.6.0",
       "width": 1604,
       "height": 901,
       "sources": [
@@ -14,7 +14,7 @@
     },
     {
       "file": "blog/ssh-mobile-coding-is-still-broken-so-i-built-my-own-ide/image-1.png",
-      "captureVersion": "2.4.1",
+      "captureVersion": "2.6.0",
       "width": 1604,
       "height": 901,
       "sources": [
@@ -25,7 +25,7 @@
     },
     {
       "file": "blog/best-mobile-ides/image-2.png",
-      "captureVersion": "2.4.1",
+      "captureVersion": "2.6.0",
       "width": 1597,
       "height": 896,
       "sources": [
@@ -36,7 +36,7 @@
     },
     {
       "file": "blog/ssh-mobile-coding-is-still-broken-so-i-built-my-own-ide/image-2.png",
-      "captureVersion": "2.4.1",
+      "captureVersion": "2.6.0",
       "width": 1597,
       "height": 896,
       "sources": [
@@ -67,7 +67,7 @@
     },
     {
       "file": "blog/best-mobile-ides/image-4.png",
-      "captureVersion": "2.4.1",
+      "captureVersion": "2.6.0",
       "width": 1811,
       "height": 1024,
       "sources": [
@@ -79,7 +79,7 @@
     },
     {
       "file": "blog/why-i-decided-to-build-a-mobile-ide-instead-of-another-ai-app/image-4.png",
-      "captureVersion": "2.4.1",
+      "captureVersion": "2.6.0",
       "width": 1811,
       "height": 1024,
       "sources": [

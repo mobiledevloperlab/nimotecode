@@ -36,7 +36,7 @@ AI パネルで設定済みのモデルを選び、質問を入力します。�
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="ai-agent-selector.jpg" caption="読み取り専用の自動実行と確認を選べる Agent の実行モード。" />
+  <DocScreenshot file="ai-agent-selector.jpg" caption="deepseek-flash を選択したモデル一覧に deepseek-v4-pro も表示されます。" />
 </div>
 
 </div>

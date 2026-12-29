@@ -12,7 +12,7 @@ Docker ツールは接続済み SSH ホストで動作します。ホストに D
 Docker と Dev Container には Pro と対応ホストが必要です。
 
 <div class="doc-screenshots">
-  <DocScreenshot file="docker-images.png" caption="Docker イメージ一覧：一時的なソースバンドル nimotecode-screenshot-demo:2.4.1。" />
+  <DocScreenshot file="docker-images.png" caption="Docker のイメージタブに表示された一時デモイメージ nimotecode-screenshot-demo:2.6.0。" />
 </div>
 
 ワークスペース ツールから Docker パネルを開き、コンテナ、イメージ、ボリューム、ネットワーク、Compose プロジェクトを確認します。リソースの詳細、ログ、統計情報、exec ターミナルを利用でき、Docker Hub のイメージも検索できます。
@@ -20,7 +20,7 @@ Docker と Dev Container には Pro と対応ホストが必要です。
 ## Compose サービスの管理
 
 <div class="doc-screenshots">
-  <DocScreenshot file="docker-image-detail.png" caption="一時的なソースバンドルのタグ、アーキテクチャ、OS、サイズ。ランタイムは含みません。" />
+  <DocScreenshot file="docker-image-detail.png" caption="一時デモイメージのタグ、アーキテクチャ、OS、サイズ。" />
 </div>
 
 Compose プロジェクトを開いてサービスを確認し、個別のサービスを操作します。Compose ファイルとビルドコンテキストは SSH ホスト上にあります。操作前に対象のプロジェクトとホストを確認してください。
