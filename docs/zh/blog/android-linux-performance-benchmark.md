@@ -54,7 +54,7 @@ tags: ["ARM64", "Android", "Linux", "移动开发", "性能测试"]
 
 具体NimoteCode安装部署Local linux参考教程：<https://nimotecode.com/zh/docs/local-linux>
 
-![NimoteCode 2.4.1 Local Linux 运行状态](/images/placeholders/local-linux-deploy-snapshot.png?v=f4270b66bc9e)
+![NimoteCode 2.4.1 Local Linux 运行状态](/images/placeholders/local-linux-deploy-snapshot.png?v=564024b1ed41)
 
 > 截图更新说明：本文的 CoreMark、SQLite 与并行编译数据保留为原测试记录，并未在这次截图更新中重新测量。当前配图来自 NimoteCode 2.4.1（66）Android 实机的新装 Local Linux，不能用于证明下文的历史成绩。
 

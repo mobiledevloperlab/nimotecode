@@ -8,11 +8,11 @@ description: Open your project on mobile, connect to your development machine, t
 <div class="product-reference">
 
 <details>
-<summary>New in 2.5.4</summary>
+<summary>New in 2.6.0</summary>
 
-Choose OpenAI Responses in AI settings to connect to OpenAI or a compatible gateway. Configure the model ID, authentication, streaming, and reasoning effort; attach media in standalone chat when the model supports it. Android Local Linux lists Ubuntu, Debian, Alpine Linux, and Kali Linux, and removes the experimental label after all four passed acceptance testing.
+Introducing Lifetime Pro with a one-time purchase. Manage Nimote Connect services and remote access directly from the Host panel. Improved terminal AI panel with adjustable height, theme integration, and better input handling.
 
-[New in 2.5.4](/releases/2.5.4)
+[New in 2.6.0](/releases/2.6.0)
 
 </details>
 

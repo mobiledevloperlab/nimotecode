@@ -34,7 +34,7 @@ Agent 选择器提供 Nimote Agent 和外部 Agent。Nimote Agent 适合需要�
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="ai-agent-selector.jpg" caption="模型选择器：已选择 deepseek-flash，列表中也显示 deepseek-v4-pro。" />
+  <DocScreenshot file="ai-agent-selector.jpg" caption="Agent 执行模式，包括仅自动执行只读操作和逐步确认。" />
 </div>
 
 </div>

@@ -1,18 +1,18 @@
 {
-  "reviewedOn": "2026-11-18",
+  "reviewedOn": "2026-12-29",
   "source": "Repository documentation screenshots",
-  "versionPolicy": "Every Android documentation image was reviewed and captured from NimoteCode 2.4.1 (versionCode 66) over ADB. iOS captures have separate platform provenance.",
+  "versionPolicy": "ADB captures record the actual NimoteCode version and Android build per image. Earlier captures are listed in pendingRecapture. iOS capture provenance is published separately.",
   "images": [
     {
       "file": "ai-agent-selector.jpg",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "bd081f580f5963c3a21c88f8dd7935956b3154ad96f67340993c2d2bce9fb58f",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "858d744dbee777acb27e4ddb2af211acaed326288bf6b3dbab7c0248e10c842a",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "selector"
+      "captureScene": "ai-agent-selector"
     },
     {
       "file": "ai-analysis-caveats.jpg",
@@ -49,14 +49,14 @@
     },
     {
       "file": "ai-chat-welcome.png",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "c3597789ffc2946d5088560cbe2f329d8164747d2ed620b750ac1885d4836045",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "e38b01dc9314f1b83f82d8a023cdbaea352f50f9d7578af491bdfc4770f68fe1",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "ai"
+      "captureScene": "ai-chat-welcome"
     },
     {
       "file": "ai-plan-approval.jpg",
@@ -93,36 +93,36 @@
     },
     {
       "file": "ai-provider-overview.png",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "c47a6fcb46c97af8d858947741c93333fb26faf24690080cd24452441f9b13b9",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "5bbb809771bb11ecf3109c96a207edcc8ca2e5967f4ad9bbc42cbc20116f1be5",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "provider-overview-new"
+      "captureScene": "ai-provider-overview"
     },
     {
       "file": "ai-provider-settings.jpg",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "e6b0e143fdb045ac920929ce8faf545790e16568237702ac40c7513d9b144af8",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "99241d521f1df485b9682cce28aa230a78f7a52e2e8e6e09f4e45f78cc5493de",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "provider-settings-new"
+      "captureScene": "ai-provider-settings"
     },
     {
       "file": "app-settings-light.png",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "06eecd14181a66d3f25631773b0ea35306eea4646558f298a1916a649683b2ed",
-      "versionCode": 66,
+      "height": 2386,
+      "sha256": "07f1262b715f179d19ec589bca63e0922932085fdd1819de53e30f5e8207a850",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "settings-safe2"
+      "captureScene": "app-settings-light"
     },
     {
       "file": "benchmarktest.png",
@@ -137,14 +137,14 @@
     },
     {
       "file": "debugger-standby.png",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "0bae9a8b6d41ab8a96ced4670399b343f4e2172697bfd844688443f8a93a7673",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "d70c71918e37d83b3aca646edfd9d4fa2943f6319a24b1b6a383c545e112fc15",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "debug"
+      "captureScene": "debugger-standby"
     },
     {
       "file": "docker-image-detail.png",
@@ -170,25 +170,25 @@
     },
     {
       "file": "editor-code-selection.png",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "3bc86359abb33cb4c9cfe985ed4073797693b5d77d5e46566901224b70a110d8",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "ed4f89b158f8e0c1333c8309fd1ebbbcd3761a6ad28e5dff31a2573ea62b5c81",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "editor"
+      "captureScene": "editor-code-selection"
     },
     {
       "file": "editor-context-menu.jpg",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "da60bf56106902442c1db5f73d5240815e578cbec61c29056563ff2a2d4f2006",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "23c9f0ac33584ee0deeba93193a27e15d6cc31f2c7710337b641fb424d2a6483",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "context-new"
+      "captureScene": "editor-context-menu"
     },
     {
       "file": "editor-empty-state.png",
@@ -203,14 +203,14 @@
     },
     {
       "file": "editor-multiple-files.jpg",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "2b3c42c3bcde55220fc8b7183bfb8b40ff5ac7868a02b8964712e17c3577e45b",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "6f2c033da706ff73eba30f1adc03a0d52d48e4e9eb75f0cc0e8dfd0402138a78",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "markdown-source-new"
+      "captureScene": "editor-multiple-files"
     },
     {
       "file": "editor-overflow-menu.jpg",
@@ -225,14 +225,14 @@
     },
     {
       "file": "editor-symbol-menu.jpg",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "7e7b700a44126c1ef952fe34ef428053c86b5a474ae86ed8c7ddca69b8a16558",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "1dcf7bcaa1328f8bfc1c8f6397250ccaba034766caffefbb25ccdbcf968a2a31",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "editor-menu"
+      "captureScene": "editor-symbol-menu"
     },
     {
       "file": "git-ai-explanation.jpg",
@@ -247,47 +247,36 @@
     },
     {
       "file": "git-branch-checkout.jpg",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "f8a9d5712c3c7421cc111cad85d34cb8c5a7dce2cd8c4014e933d217c9971d1d",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "9296c45895a113cf98896e0f60ac24a22c131e368141c3af9fd3da81dff8cb9a",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "branches"
+      "captureScene": "git-branch-checkout"
     },
     {
       "file": "git-commit-details.jpg",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "3cc612e52226d4232628c8ed34c3a30192cf1e217a8b5b4b5c23233276893f72",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "6fd4838191f828ce50affd11aa160d3f6b150886449e77d7956aeb88342800c2",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "git-commit-expanded"
+      "captureScene": "git-commit-details"
     },
     {
       "file": "git-diff-view.jpg",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "d846ea1bdd11a73b22ef6f5a7d59ce513679fd7bba3ffd46336a199629783ca9",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "d367cda9ba940f96c67376a624fa33a70ded2e982dbb2e20d8860f2d37ec2178",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "diff"
-    },
-    {
-      "file": "github.png",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
-      "width": 1080,
-      "height": 2376,
-      "sha256": "94976c31766903ca740fc51479e7daff36b6f6c6aed9ac9172ccdb2ddfd390c0",
-      "versionCode": 66,
-      "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "github-after-load"
+      "captureScene": "git-diff-view"
     },
     {
       "file": "github_conf.png",
@@ -312,6 +301,17 @@
       "captureScene": "github-entry-ready"
     },
     {
+      "file": "github.png",
+      "sourceUpdated": "2026-11-18",
+      "captureVersion": "2.4.1",
+      "width": 1080,
+      "height": 2376,
+      "sha256": "94976c31766903ca740fc51479e7daff36b6f6c6aed9ac9172ccdb2ddfd390c0",
+      "versionCode": 66,
+      "captureMethod": "adb exec-out screencap -p",
+      "captureScene": "github-after-load"
+    },
+    {
       "file": "host-agent-form.png",
       "sourceUpdated": "2026-11-18",
       "captureVersion": "2.4.1",
@@ -324,36 +324,36 @@
     },
     {
       "file": "host-mode.png",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "8ed6f40a441cd7936eddfb049a22784d4d276c6d0c6bc429e7ffc673962e9c42",
-      "versionCode": 66,
+      "height": 1359,
+      "sha256": "0981b05b9d14f0b1a3cd82621977aa5f132468f138b71196a72d34e49809b3ca",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "startup"
+      "captureScene": "host-mode"
     },
     {
       "file": "host-sessions.png",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "a2e5e6781beb83b93fa6b4f197cf048e7b2d406e6b0d0c8cb429e31a8f40754d",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "6223bf2546ee5a36152c3d5f587627084d4ee654791e8a20c6f3a09c9dd1be77",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "host"
+      "captureScene": "host-sessions"
     },
     {
       "file": "host-setup.png",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "a5586b95a261160c7590670883cadc0aac2a855f21d8624f82cd5ea7f9d72d3e",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "3553fe69737487a19ba14b3e37b4129a8ee1ff6eed69599cc38fc60a952e225e",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "host-new2"
+      "captureScene": "host-setup"
     },
     {
       "file": "host-terminal.png",
@@ -379,14 +379,14 @@
     },
     {
       "file": "local-linux-deploy-snapshot.png",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "f4270b66bc9ed5ef6bd51f89499bea95e989153ef46ecfd7fa358d22058d0554",
-      "versionCode": 66,
+      "height": 2386,
+      "sha256": "564024b1ed41c70e30d8dd2669ed8ed4182dfdfb073686c6a50e86eb66b3cf3a",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "linux-ready-sheet"
+      "captureScene": "local-linux-deploy-snapshot"
     },
     {
       "file": "local-linux-deploy.jpg",
@@ -401,14 +401,14 @@
     },
     {
       "file": "local-linux-terminal-uname-a.jpg",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "c7725ebf19bb8ccc4c257a225c1bd993445e3aa58f783f2afbe731f1adfa8ce4",
-      "versionCode": 66,
+      "height": 2386,
+      "sha256": "121ff84bbf2542811b51fd76cd69845e2a27e129a4533d08595d82341763b73b",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "linux-uname-final"
+      "captureScene": "local-linux-terminal-uname-a"
     },
     {
       "file": "local-workspace-files.png",
@@ -434,36 +434,36 @@
     },
     {
       "file": "markdown-preview.jpg",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "85fdfa272a29709082bffb113f3b7878c7b1a4d425d929b3241aa237bd05345a",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "d4998b20be6d323add04bccd26133b0953bd96e9032973505143e28305e9380b",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "markdown-preview-new"
+      "captureScene": "markdown-preview"
     },
     {
       "file": "markdown-source-editor.jpg",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "2b3c42c3bcde55220fc8b7183bfb8b40ff5ac7868a02b8964712e17c3577e45b",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "6f2c033da706ff73eba30f1adc03a0d52d48e4e9eb75f0cc0e8dfd0402138a78",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "markdown-source-new"
+      "captureScene": "markdown-source-editor"
     },
     {
       "file": "mode-switch.png",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "db23eec98134f01d1c173a2b17d556742bcf4d14e98b50f2d8048f4f625e3b44",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "4ee28c52c5a746342db60fcf7132dad9510077669fc5cc0e2e5f44e53810e02a",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "modes-menu"
+      "captureScene": "mode-switch"
     },
     {
       "file": "plugin-settings.png",
@@ -478,14 +478,14 @@
     },
     {
       "file": "remote-connection-form.jpg",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "434183c479b74df0b725607934846c2f5b0160b3e4da80e5a4d75f71ec6de4db",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "6de65212a061bf1b84b5ade4bc9c5337df3729ac0b96b0f3742e03a80e7eefa2",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "remote-form-new"
+      "captureScene": "remote-connection-form"
     },
     {
       "file": "remote-connection-history.png",
@@ -500,14 +500,14 @@
     },
     {
       "file": "remote-directory-picker.jpg",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "6983e337641b9eda1ed66a9d57764fdf0de8da65fcb0d484f162792add30774f",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "3c87495eaf0dd0d45281dc9c1bbacacf539234068320a2d5d1a04e88ce429d05",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "demo-open"
+      "captureScene": "remote-directory-picker"
     },
     {
       "file": "remote-file-selection.jpg",
@@ -522,135 +522,172 @@
     },
     {
       "file": "remote-workspace-connected.jpg",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "e924413fb58681cfb28ce3d0bd01f561be55590be11bc49c215a849d3cd80f12",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "30256eb12f028c9d73659aa2ece4819fc77fa375775c3a1b561d6f79ff59ecf7",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "explorer"
+      "captureScene": "remote-workspace-connected"
     },
     {
       "file": "search-global.png",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "1a719bde037940ecea654ff67a07c5e103eb1763be118f9b8001005478386213",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "0ffcda446d8b4548a2dcfa353d1ff7ca10d709d1662add97a4f3180eeb2bf1f1",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "search-clean"
+      "captureScene": "search-global"
     },
     {
       "file": "source-control-changes.png",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "f08e4471badb5495374dd429b3249619da6f321fcf9957d70355778abcbf87a8",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "c24a8d99b10053dc8cbd08f35bf92bc97f3ff23c1d49e2985a7a4b9c1cf82cb6",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "git"
+      "captureScene": "source-control-changes"
     },
     {
       "file": "startup-light.jpg",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "48a636209dba801ddd230d472256a282bfa30cd4a58c0f8d5e1bcc799bcdfbbb",
-      "versionCode": 66,
+      "height": 1378,
+      "sha256": "25a2f7b9843a9dabc6802c7c1a8d558cc2fc14a4df93d2911ac2486be49ed0cc",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "startup"
+      "captureScene": "startup-light"
     },
     {
       "file": "sync-cache-status.png",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "d16dde6327e23a4f4bc5bd875e2c610fd5b233333761d832ad1f7d0a26813697",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "a4e9f2009043138aac66d5c021be020632d3f45e51b9ec99029bdc823930225e",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "ai-config-new"
+      "captureScene": "sync-cache-status"
     },
     {
       "file": "task-runner.png",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "1d5ade413deb5413637b72874e077901369af4e609fe8d74a78d4578e2219370",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "81d6f255c654375d36e6f2a9fd8779fab1e5729f5f298752039713f14d2db6a2",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "task-list-new"
+      "captureScene": "task-runner"
     },
     {
       "file": "terminal-actions-menu.jpg",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "5db407ca127e2286a5958b7eaa98af4c24e85924c28d91ca9a89fa1d6e859ee2",
-      "versionCode": 66,
+      "height": 2386,
+      "sha256": "9e4ff14ee396c7cf70f6939a1d2917424a56b0ea0f740bd06d6c5d654c4e46d7",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "terminal-menu-new"
+      "captureScene": "terminal-actions-menu"
     },
     {
       "file": "terminal-command-output.png",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "8a8c20322c4e4f5cf5e35b86a27ae4ce30d0a890e4b2e1fcd2156fc3a1354903",
-      "versionCode": 66,
+      "height": 2375,
+      "sha256": "49596bb6994c147e17e8e9d8e34e275d8e6c81fc676b4422ce0a1e339c1a555f",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "terminal"
+      "captureScene": "terminal-command-output"
     },
     {
       "file": "terminal-customize-menu.jpg",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "1d13a785ac6739831ac40a33e86679f9f5c27d047a6396a2d920a39f1e525b7f",
-      "versionCode": 66,
+      "height": 2386,
+      "sha256": "ce36896886e8da12f5ca74a14e5cccdfad184a8836ccb254152cbb8c1b7878ce",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "terminal-customize-new"
+      "captureScene": "terminal-customize-menu"
+    },
+    {
+      "file": "terminal-inline-ai.png",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
+      "versionCode": 76,
+      "captureMethod": "adb exec-out screencap -p",
+      "captureScene": "terminal-inline-ai",
+      "width": 1080,
+      "height": 2375,
+      "sha256": "f7c6f438587a4bf29dd8556f5308fdff406f55761814a828afa37f23716ed238"
     },
     {
       "file": "terminal-tab-style-form.jpg",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "4e7e8b21ff26939c82ea613ec5dc7a9ccf49eeadd75fd2b23fcdf5b7b7f79390",
-      "versionCode": 66,
+      "height": 2386,
+      "sha256": "fa4a10c27238c138c6f4b86a8a59c1b63473ae8895c0ea0cfd1ad9b5c2b0158a",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "terminal-style-new"
+      "captureScene": "terminal-tab-style-form"
     },
     {
       "file": "workspace-start-light.png",
-      "sourceUpdated": "2026-11-18",
-      "captureVersion": "2.4.1",
+      "sourceUpdated": "2026-12-29",
+      "captureVersion": "2.6.0",
       "width": 1080,
-      "height": 2376,
-      "sha256": "e6dfb371cc35bc9f394ce2a203c9e9ad0c279308e587775a6307f95b5bc64154",
-      "versionCode": 66,
+      "height": 2386,
+      "sha256": "7ed38b89940e89f025332d1d660952b6b35911608262071cf3deaa146b1820f3",
+      "versionCode": 76,
       "captureMethod": "adb exec-out screencap -p",
-      "captureScene": "ide"
+      "captureScene": "workspace-start-light"
     }
   ],
-  "pendingRecapture": [],
-  "targetVersion": "2.4.1",
+  "pendingRecapture": [
+    "ai-analysis-caveats.jpg",
+    "ai-analysis-overview.jpg",
+    "ai-analysis-workflow.jpg",
+    "ai-plan-approval.jpg",
+    "ai-plan-running.jpg",
+    "ai-plugin-builder.png",
+    "benchmarktest.png",
+    "docker-image-detail.png",
+    "docker-images.png",
+    "editor-empty-state.png",
+    "editor-overflow-menu.jpg",
+    "git-ai-explanation.jpg",
+    "github_conf.png",
+    "github_entry.png",
+    "github.png",
+    "host-agent-form.png",
+    "host-terminal.png",
+    "html-report-preview.jpg",
+    "local-linux-deploy.jpg",
+    "local-workspace-files.png",
+    "lsp-python-status.png",
+    "plugin-settings.png",
+    "remote-connection-history.png",
+    "remote-file-selection.jpg"
+  ],
+  "targetVersion": "2.6.0",
   "hero": {
     "file": "/screenshots/nimote-pro.webp",
-    "captureVersion": "2.4.1",
-    "versionCode": 66,
-    "width": 1595,
-    "height": 926,
-    "sha256": "0fc5e74d1c21b36a39f1dd73da968255de2daedb7fd78818c23751f7203bab50",
-    "captureMethod": "Existing repository workspace screenshot; metadata verified against the unchanged source file."
+    "captureVersion": "2.6.0",
+    "versionCode": 76,
+    "width": 1920,
+    "height": 1200,
+    "sha256": "3d49505c5f633e5c27fda4bddd39da0797d6a28dde037c408cc7df540bd37c2a",
+    "captureMethod": "adb exec-out screencap -p",
+    "sourceUpdated": "2026-12-29"
   }
 }

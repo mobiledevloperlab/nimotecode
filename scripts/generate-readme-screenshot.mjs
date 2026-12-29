@@ -20,7 +20,7 @@ console.log({width,height,radius,hash});
 
 // Frame the existing thumbnails without changing their screenshot content.
 // Keep original-image links in the READMEs so readers can inspect full-size captures.
-for (const name of ['host-mode', 'editor-code-selection', 'ai-plan-running', 'terminal-command-output', 'source-control-changes']) {
+for (const name of ['host-mode', 'editor-code-selection', 'ai-chat-welcome', 'terminal-command-output', 'source-control-changes']) {
   const thumbnail = readFileSync(`docs/public/images/placeholders/thumbs/${name}.webp`);
   const { width: frameWidth, height: frameHeight } = await sharp(thumbnail).metadata();
   const frameRadius = Math.round(frameWidth * 0.04);

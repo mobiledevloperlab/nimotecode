@@ -12,7 +12,7 @@ description: "Host 서비스 연결, 터미널 및 작업 안내 및 절차."
 NimoteCode의 **개발 머신**에서 컴퓨터의 SSH 연결을 선택하고 **Host**를 여세요. Host가 없으면 **Nimote Connect 설치**를 선택합니다. 마법사에서 SSH 호스트를 선택하고, 맞는 패키지를 다운로드한 뒤 설치 결과를 확인합니다. 요청이 표시되면 기기를 승인하세요. 지원되는 64비트 macOS와 Linux에서는 앱에서 자동 설치와 업데이트를 할 수 있습니다.
 
 <div class="doc-screenshots">
-  <DocScreenshot file="host-mode.png" caption="시작 화면에서 IDE, Terminal, AI와 함께 Host를 선택할 수 있습니다." />
+  <DocScreenshot file="host-mode.png" caption="시작 화면의 개발 머신에서 Host에 접속할 수 있습니다." />
   <DocScreenshot file="host-setup.png" caption="연결 전 화면은 서비스 설치와 SSH 연결 선택을 안내합니다." />
 </div>
 
@@ -33,7 +33,7 @@ NimoteCode의 **개발 머신**에서 컴퓨터의 SSH 연결을 선택하고 **
 Sessions에서 이름이나 폴더를 검색하고 All, Running, History로 범위를 바꿉니다. 메뉴에서는 고정이나 이름 변경도 할 수 있습니다.
 
 <div class="doc-screenshots">
-  <DocScreenshot file="host-sessions.png" caption="Host 세션 기록: 실행 중, 완료, 중지된 프로세스." />
+  <DocScreenshot file="host-sessions.png" caption="세션 필터와 Nimote Connect 설치 메뉴가 있는 Host 패널." />
 </div>
 
 SSH가 끊겨도 같은 Host에 다시 연결할 수 있습니다. Host와 프로세스가 계속 실행 중이면 원래 명령을 재실행하지 않고 돌아갑니다. Host나 OS를 재시작하면 프로세스가 복원되지는 않으며 미완료 세션은 중단으로 표시됩니다. 로그아웃 후 실행 여부도 각 OS의 사용자 서비스 설정에 달려 있습니다.

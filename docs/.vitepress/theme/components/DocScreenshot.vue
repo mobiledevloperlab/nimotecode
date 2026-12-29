@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, ref } from 'vue'
 import { useData, withBase } from 'vitepress'
-import { screenshotUrl } from '../screenshot-assets'
+import { androidCaptureVersion, androidScreenshot, screenshotUrl } from '../screenshot-assets'
 
 const props = defineProps<{ file: string; caption: string }>()
 const { lang } = useData()
@@ -13,6 +13,7 @@ const translations = {
   es: { enlarge: 'Ampliar', enlargeLabel: 'Ampliar imagen', preview: 'Vista previa', original: 'Abrir original ↗', close: 'Cerrar vista previa' }
 }
 const labels = computed(() => translations[lang.value.split('-')[0] as keyof typeof translations] ?? translations.en)
+const capture = computed(() => androidScreenshot(props.file))
 const source = computed(() => withBase(screenshotUrl(`/images/placeholders/${props.file}`)))
 const thumbnail = computed(() => withBase(screenshotUrl(`/images/placeholders/thumbs/${props.file.replace(/\.[^.]+$/, '')}.webp`)))
 const dialog = ref<HTMLDialogElement>()
@@ -44,13 +45,13 @@ onBeforeUnmount(unlockScroll)
 <template>
   <figure class="doc-screenshot">
     <a class="doc-screenshot__stage" :href="source" target="_blank" rel="noopener" :aria-label="`${labels.enlargeLabel}: ${caption}`" @click="open">
-      <img :src="thumbnail" :alt="caption" width="1080" height="2376" loading="lazy" decoding="async">
+      <img :src="thumbnail" :alt="caption" :width="capture?.width" :height="capture?.height" loading="lazy" decoding="async">
       <span class="doc-screenshot__zoom" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5" /></svg>
         {{ labels.enlarge }}
       </span>
     </a>
-    <figcaption>{{ caption }}</figcaption>
+    <figcaption>{{ caption }}<span v-if="capture && capture.captureVersion !== androidCaptureVersion"> · NimoteCode {{ capture.captureVersion }}</span></figcaption>
   </figure>
   <Teleport to="body">
     <dialog ref="dialog" class="doc-image-viewer" :aria-label="labels.preview" @close="unlockScroll" @click="($event.target === dialog) && close()">
@@ -64,7 +65,7 @@ onBeforeUnmount(unlockScroll)
             </button>
           </div>
         </header>
-        <div class="doc-image-viewer__canvas"><img :src="source" :alt="caption" width="1080" height="2376" loading="lazy"></div>
+        <div class="doc-image-viewer__canvas"><img :src="source" :alt="caption" :width="capture?.width" :height="capture?.height" loading="lazy"></div>
         <p class="doc-image-viewer__caption">{{ caption }}</p>
       </div>
     </dialog>

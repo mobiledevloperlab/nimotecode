@@ -43,7 +43,7 @@ Explorer 提供本地、远程 SSH、Local Linux 和演示入口，Recent Histor
 **Ping / test SSH port** 仅检查主机与端口的直接 TCP 连通性，不经过代理，也不验证登录凭据。端口测试成功不代表 SSH 登录成功。
 
 <div class="doc-screenshots">
-  <DocScreenshot file="remote-connection-form.jpg" caption="新建 SSH 连接表单，可填写主机、用户名、端口并选择代理。" />
+  <DocScreenshot file="remote-connection-form.jpg" caption="新建 SSH 连接表单，可填写主机、用户名和身份验证方式。" />
   <DocScreenshot file="remote-connection-history.png" caption="Connection environments 面板中的已保存 SSH 连接。" />
 </div>
 

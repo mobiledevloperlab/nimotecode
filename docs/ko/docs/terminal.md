@@ -17,7 +17,7 @@ Free는 터미널 2개를 동시에 사용할 수 있습니다. Pro에는 앱에
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-command-output.png" caption="ls 출력을 표시하는 터미널." />
+  <DocScreenshot file="terminal-command-output.png" caption="세 가지 Python 테스트의 통과와 벤치마크 결과를 보여 주는 작업 공간 터미널." />
 </div>
 
 </div>
@@ -32,7 +32,8 @@ Free는 터미널 2개를 동시에 사용할 수 있습니다. Pro에는 앱에
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-actions-menu.jpg" caption="Analyze with AI와 Refresh Remote Environment가 포함된 세션 메뉴." />
+  <DocScreenshot file="terminal-actions-menu.jpg" caption="탭 생성, 명령 기록 확인, 터미널 설정 열기 메뉴." />
+  <DocScreenshot file="terminal-inline-ai.png" caption="입력창 위의 손잡이로 높이를 조절할 수 있는 터미널 AI 패널." />
 </div>
 
 </div>
@@ -58,7 +59,7 @@ Android 로컬 Linux에 tmux를 설치했다면 실행 중인 환경 안의 세�
 탭 사용자 지정 메뉴에서 이름이나 색상을 바꾸고 설정을 초기화할 수 있습니다. **Customize Terminal Tab**에서는 제목, 색상, 아이콘을 함께 설정합니다. 이 설정은 세션을 구분하기 위한 것으로 호스트나 명령 실행 환경을 변경하지 않습니다.
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-customize-menu.jpg" caption="탭 사용자 지정 메뉴." />
+  <DocScreenshot file="terminal-customize-menu.jpg" caption="표시 및 탭 사용자 지정 옵션이 있는 터미널 설정." />
   <DocScreenshot file="terminal-tab-style-form.jpg" caption="탭 제목, 색상 및 아이콘 설정." />
 </div>
 

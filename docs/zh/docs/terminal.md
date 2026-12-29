@@ -17,7 +17,7 @@ Free 可同时使用两个终端，Pro 没有应用层终端数量限制。
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-command-output.png" caption="终端显示 ls 命令的输出。" />
+  <DocScreenshot file="terminal-command-output.png" caption="工作区终端中通过的三项 Python 测试与基准测试结果。" />
 </div>
 
 </div>
@@ -32,7 +32,8 @@ Free 可同时使用两个终端，Pro 没有应用层终端数量限制。
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-actions-menu.jpg" caption="终端会话菜单，包含 Analyze with AI 与 Refresh Remote Environment。" />
+  <DocScreenshot file="terminal-actions-menu.jpg" caption="终端菜单可新建标签页、查看命令记录和打开终端设置。" />
+  <DocScreenshot file="terminal-inline-ai.png" caption="终端内嵌 AI 面板，拖动输入区域上方的把手可调整高度。" />
 </div>
 
 </div>
@@ -58,7 +59,7 @@ Android 本地 Linux 环境装有 tmux 时，也可用同一菜单接入该环�
 打开标签页自定义菜单，可修改名称、颜色或重置自定义设置。**Customize Terminal Tab** 支持同时设置标题、颜色和图标。这些设置用于识别会话，不会改变主机或命令执行环境。
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-customize-menu.jpg" caption="终端标签页自定义菜单。" />
+  <DocScreenshot file="terminal-customize-menu.jpg" caption="终端设置中的显示与标签页自定义选项。" />
   <DocScreenshot file="terminal-tab-style-form.jpg" caption="标签页标题、颜色和图标设置。" />
 </div>
 

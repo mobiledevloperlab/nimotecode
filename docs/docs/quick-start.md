@@ -63,7 +63,7 @@ In an SSH or Local Linux workspace, open Terminal and run `pwd` to check the wor
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-command-output.png" caption="Terminal displaying project files listed by the ls command." />
+  <DocScreenshot file="terminal-command-output.png" caption="Workspace terminal showing three passing Python tests and the benchmark result." />
 </div>
 
 </div>

@@ -8,7 +8,7 @@ lastUpdated: "2026-12-16"
 
 ## 適切なセットアップを選ぶ
 
-現在の安定版は **NimoteCode 2.5.4**（2026 年 12 月 16 日公開）です。モバイルアプリを導入し、プロジェクトとコマンドラインツールをどこで動かすか選びます。
+現在の安定版は **NimoteCode 2.6.0**（2026 年 12 月 28 日公開）です。モバイルアプリを導入し、プロジェクトとコマンドラインツールをどこで動かすか選びます。
 
 | プラットフォーム | 最小要件 | 端末上でできること |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ Free にはローカル/SSH、基本 Git、同時 2 ターミナル、基本 LSP
 
 AI は BYOK です。自分のプロバイダー認証情報、または到達可能な Ollama などの互換エンドポイントを設定します。モデル料金は別で、モデルクレジットや端末内 AI モデルは含まれません。
 
-[2.5.4 リリースノート](/ja/releases/2.5.4)、[全リリース](/ja/releases/)、[公式 GitHub 資産とチェックサム](https://github.com/mobiledevloperlab/nimotecode/releases/tag/v2.5.4)を確認できます。
+[2.6.0 リリースノート](/ja/releases/2.6.0)や[全リリース](/ja/releases/)を確認できます。
 
 <div class="download-page">
 <section style="margin-top: var(--nimote-space-10)">

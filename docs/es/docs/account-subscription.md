@@ -11,6 +11,8 @@ Abra **Settings** para iniciar sesión y consultar la sección de cuenta y suscr
 
 **Prueba Pro gratis durante 14 días** — Activa la prueba gratuita de 14 días en la app. Al terminar, volverás a Gratis salvo que tengas una suscripción de pago u otro acceso Pro vigente, como Early Access. Consulta los requisitos en la app.
 
+**Lifetime Pro** es una compra única en la página Pro cuando está disponible en tu tienda. Inicia sesión para vincularla a tu cuenta de Nimote. Las suscripciones existentes siguen activas hasta que las canceles en la tienda.
+
 ## Restaurar una compra
 
 Si no se reconoce una compra anterior, compruebe la cuenta de la tienda de la plataforma y seleccione **Restore Purchase**. Verifique los derechos restaurados antes de volver a usar la función. Para problemas de su cuenta, contacte con [Soporte](/es/support).

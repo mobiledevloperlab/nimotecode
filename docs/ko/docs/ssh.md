@@ -43,7 +43,7 @@ Local Explorer로 돌아와 루트 디렉터리를 확인합니다. 예시 폴�
 **Ping / test SSH port**는 호스트와 포트의 직접 TCP 연결을 확인합니다. 프록시를 테스트하거나 인증 정보를 검증하지 않습니다. 포트 테스트가 성공해도 SSH 작업 공간 연결이 설정되는 것은 아닙니다.
 
 <div class="doc-screenshots">
-  <DocScreenshot file="remote-connection-form.jpg" caption="호스트, 사용자 이름, 포트와 프록시를 설정하는 새 SSH 연결 양식." />
+  <DocScreenshot file="remote-connection-form.jpg" caption="호스트, 사용자 이름, 인증 방식을 입력하는 새 SSH 연결 양식." />
   <DocScreenshot file="remote-connection-history.png" caption="Connection environments 패널에 저장된 SSH 연결." />
 </div>
 

@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nimotecode.com/ko/releases/2.5.4"><img src="https://img.shields.io/badge/NimoteCode-2.5.4-2563EB?style=flat-square" alt="NimoteCode 2.5.4"></a>
+  <a href="https://nimotecode.com/ko/releases/2.6.0"><img src="https://img.shields.io/badge/NimoteCode-2.6.0-2563EB?style=flat-square" alt="NimoteCode 2.6.0"></a>
   <a href="https://nimotecode.com/ko/docs"><img src="https://img.shields.io/badge/docs-online-2563EB?style=flat-square" alt="Documentation"></a>
 </p>
 
@@ -26,7 +26,7 @@
   <a href="#workflow">개발 흐름</a> ·
   <a href="#workspace-modes">네 가지 모드</a> ·
   <a href="#quick-start">빠른 시작</a> ·
-  <a href="#latest-release">2.5.4 · 출시됨</a> ·
+  <a href="#latest-release">2.6.0 · 출시됨</a> ·
   <a href="#nimote-connect-desktop">Nimote Connect 데스크톱 컴패니언</a> ·
   <a href="https://nimotecode.com/ko/docs">문서</a> ·
   <a href="https://github.com/mobiledevloperlab/nimote_issues/issues">문제 보고</a>
@@ -37,7 +37,7 @@
 > NimoteCode를 사용하고 솔직한 피드백을 공유하면 확인 후 **Pro 6개월 무료** 혜택을 수동으로 받을 수 있습니다. 공개 게시나 긍정적인 리뷰는 필요하지 않습니다. 신청 기간은 2026년 12월 26일 00:00부터 2027년 1월 26일 00:00까지입니다 (UTC, 종료 시각 제외). [자세히 보기 및 보상 신청](https://nimotecode.com/ko/geek-rewards).
 
 <p align="center">
-  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=6d554a40db88" alt="NimoteCode 2.4.1 원격 프로젝트 파일 및 Python 편집기" width="1000">
+  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=b71680f3fa98" alt="NimoteCode 2.6.0 원격 프로젝트 파일 및 Python 편집기" width="1000">
 </p>
 
 NimoteCode는 **로컬 및 SSH 프로젝트를 위한 모바일 IDE**입니다. 파일 탐색, 코드 편집, 프로젝트 명령 실행, Git diff 검토를 하나의 작업 공간에서 이어갑니다. 원하는 AI 제공자를 연결하거나 개발 컴퓨터에 설치한 Agent를 사용할 수 있습니다.
@@ -73,7 +73,7 @@ NimoteCode는 **로컬 및 SSH 프로젝트를 위한 모바일 IDE**입니다. 
 
 <table>
   <tr>
-    <td rowspan="5" width="180" align="center" valign="middle"><a href="docs/public/images/placeholders/host-mode.png?v=8ed6f40a441c"><img src="docs/public/screenshots/host-mode-framed.svg?v=0b26255ed795" alt="NimoteCode 네 가지 모드: Full IDE, Quick Terminal, AI Workspace, Host" width="160"></a></td>
+    <td rowspan="5" width="180" align="center" valign="middle"><a href="docs/public/images/placeholders/host-mode.png?v=0981b05b9d14"><img src="docs/public/screenshots/host-mode-framed.svg?v=03c44ad17e53" alt="NimoteCode 네 가지 모드: Full IDE, Quick Terminal, AI Workspace, Host" width="160"></a></td>
     <th>모드</th>
     <th>언제 사용하나요?</th>
     <th>작업 환경</th>
@@ -110,30 +110,30 @@ SSH 접속부터 편집, Git 검토, Agent 실행과 세션 복구까지 이어�
 
 ## 하나의 프로젝트, 코드에서 검토까지
 
-SSH 프로젝트를 열고, 코드를 살펴보고, Agent와 협업한 뒤 호스트에서 명령을 실행하고 변경 사항을 검토하세요. 모바일에서도 개발 흐름을 이어갈 수 있습니다.
+SSH 프로젝트를 열고, 코드를 살펴보고, AI Workspace 열기한 뒤 호스트에서 명령을 실행하고 변경 사항을 검토하세요. 모바일에서도 개발 흐름을 이어갈 수 있습니다.
 
 <table>
   <tr>
     <th width="25%" align="center">1 · 코드 살펴보기</th>
-    <th width="25%" align="center">2 · Agent와 협업</th>
+    <th width="25%" align="center">2 · AI Workspace 열기</th>
     <th width="25%" align="center">3 · 명령 실행</th>
     <th width="25%" align="center">4 · 변경 검토</th>
   </tr>
   <tr>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/editor-code-selection.png?v=3bc86359abb3"><img src="docs/public/screenshots/editor-code-selection-framed.svg?v=5419f1211a45" alt="1 · 코드 살펴보기" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/ai-plan-running.jpg?v=7cdbc72fe334"><img src="docs/public/screenshots/ai-plan-running-framed.svg?v=50b2a9e2632d" alt="2 · Agent와 협업" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/terminal-command-output.png?v=8a8c20322c4e"><img src="docs/public/screenshots/terminal-command-output-framed.svg?v=62963867fed1" alt="3 · 명령 실행" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/source-control-changes.png?v=f08e4471badb"><img src="docs/public/screenshots/source-control-changes-framed.svg?v=15712f667c09" alt="4 · 변경 검토" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/editor-code-selection.png?v=ed4f89b158f8"><img src="docs/public/screenshots/editor-code-selection-framed.svg?v=f3c19f5b9511" alt="1 · 코드 살펴보기" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/ai-chat-welcome.png?v=e38b01dc9314"><img src="docs/public/screenshots/ai-chat-welcome-framed.svg?v=d4dc9fb59201" alt="2 · AI Workspace 열기" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/terminal-command-output.png?v=49596bb6994c"><img src="docs/public/screenshots/terminal-command-output-framed.svg?v=2f05c812c101" alt="3 · 명령 실행" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/source-control-changes.png?v=c24a8d99b100"><img src="docs/public/screenshots/source-control-changes-framed.svg?v=c371e9169725" alt="4 · 변경 검토" width="220"></a></td>
   </tr>
   <tr>
     <td valign="top">구문 강조와 줄 번호로 프로젝트 파일을 읽고 편집합니다.</td>
-    <td valign="top">실행 타임라인에서 Agent의 계획, 파일 읽기와 도구 활동을 확인합니다.</td>
+    <td valign="top">AI Workspace에서 제공자를 연결하고 프로젝트 작업을 시작합니다.</td>
     <td valign="top">호스트 셸과 설치된 도구로 프로젝트 검사를 실행합니다.</td>
     <td valign="top">Source Control에서 변경 파일을 확인하고 커밋 전에 diff를 검토합니다.</td>
   </tr>
 </table>
 
-<sub>ADB로 캡처한 NimoteCode 2.4.1 Android 실제 화면입니다. 클릭하면 원본을 볼 수 있습니다.</sub>
+<sub>ADB로 캡처한 NimoteCode 2.6.0 Android 실제 화면입니다. 클릭하면 원본을 볼 수 있습니다.</sub>
 
 잠시 자리를 비워야 하나요? [Host 모드](#nimote-connect-desktop)에서 컴퓨터에서 Host 서비스가 관리하는 호환 세션으로 돌아올 수 있습니다.
 
@@ -160,12 +160,13 @@ iPhone과 iPad에서는 Local Linux를 사용할 수 없으며 SSH 호스트에�
 
 <a id="latest-release"></a>
 
-## NimoteCode 2.5.4 · 출시됨
+## NimoteCode 2.6.0 · 출시됨
 
-- OpenAI Responses 제공자로 OpenAI 또는 호환 게이트웨이에 연결하고 모델 ID, 인증, 스트리밍, 추론 강도를 설정할 수 있습니다. 모델이 지원하면 독립 채팅에 미디어를 첨부할 수 있습니다.
-- Android Local Linux에 Ubuntu, Debian, Alpine Linux, Kali Linux가 표시됩니다. 네 배포판 모두 승인 테스트를 통과해 실험 기능 표시가 제거되었습니다.
+- 일회성 구매 방식의 Lifetime Pro를 추가했습니다.
+- Host 패널에서 Nimote Connect와 원격 액세스를 관리할 수 있습니다.
+- 터미널 AI 패널의 높이 조절, 테마 연동 및 입력 처리를 개선했습니다.
 
-[2.5.4 전체 릴리스 노트](https://nimotecode.com/ko/releases/2.5.4) · [이전 릴리스 2.5.3](https://nimotecode.com/ko/releases/2.5.3)
+[2.6.0 전체 릴리스 노트](https://nimotecode.com/ko/releases/2.6.0) · [이전 릴리스 2.5.4](https://nimotecode.com/ko/releases/2.5.4)
 
 <a id="nimote-connect-desktop"></a>
 

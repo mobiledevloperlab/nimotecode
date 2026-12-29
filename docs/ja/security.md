@@ -34,7 +34,7 @@ pageClass: trust-page compatibility-page
 
 | OS・Agent | 公開されている範囲 | 根拠・制限 |
 | --- | --- | --- |
-| Android アプリ | **2.4.1 / build 66** のレビュー済み ADB 画面記録。機種・OS ごとの完全な受け入れ試験表ではありません。 | [画面記録](/images/placeholders/sources.json) · [画面一覧](/ja/docs/screenshot-guide) |
+| Android アプリ | **2.6.0 / build 76** のレビュー済み ADB 画面記録。以前の例には撮影時のバージョンを記載しています。 | [画面記録](/images/placeholders/sources.json) · [画面一覧](/ja/docs/screenshot-guide) |
 | iPhone / iPad | **2.4.1+66、iOS 26.0 シミュレーター**：iPhone 17 Pro、iPad Pro 11-inch (M5)。SSH、ターミナルテスト、Git は一時的な Mac プロジェクトを使用。AI はプロバイダー設定前の画面です。実機・モデルタスクの完全な試験ではありません。 | [記録の出典](/images/ios/sources.json) |
 | Linux / macOS / Windows Host | **2.4.0 配布対象**：x64 / ARM64 の CLI・デスクトップ、Linux / Windows は x86 CLI も提供。ネイティブ環境・モバイル / Agent の完全な受け入れ試験は未完了。Linux デスクトップは glibc 2.35 以降が必要。macOS は未署名・未公証です。 | [Host 互換性](/ja/docs/host/compatibility) |
 | Codex / Claude Code / OpenCode | 互換インストールの検出を文書化。Claude の構造化会話には互換 `claude-agent-acp` アダプターも必要です。Agent バージョン × OS ごとの完全な試験表はリンク先で公開されていません。 | [Host Agent](/ja/docs/host/agents) · [検証範囲](/ja/docs/host/compatibility) |

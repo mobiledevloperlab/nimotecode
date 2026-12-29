@@ -56,7 +56,7 @@ SSH 또는 Local Linux 작업 공간에서 Terminal을 열고 `pwd`로 작업 �
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="terminal-command-output.png" caption="ls 명령으로 나열한 프로젝트 파일을 표시하는 터미널." />
+  <DocScreenshot file="terminal-command-output.png" caption="세 가지 Python 테스트의 통과와 벤치마크 결과를 보여 주는 작업 공간 터미널." />
 </div>
 
 </div>

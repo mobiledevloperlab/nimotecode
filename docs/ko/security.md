@@ -34,7 +34,7 @@ pageClass: trust-page compatibility-page
 
 | 시스템 또는 Agent | 문서에 기록된 범위 | 근거와 제한 |
 | --- | --- | --- |
-| Android 앱 | **2.4.1 / build 66**의 검토된 ADB 화면 기록. 기기 및 OS 버전별 전체 인수 테스트 표는 아닙니다. | [화면 기록](/images/placeholders/sources.json) · [화면 안내](/ko/docs/screenshot-guide) |
+| Android 앱 | **2.6.0 / build 76**의 검토된 ADB 화면 기록입니다. 이전 예시에는 캡처 버전이 표시됩니다. | [화면 기록](/images/placeholders/sources.json) · [화면 안내](/ko/docs/screenshot-guide) |
 | iPhone / iPad | **2.4.1+66, iOS 26.0 시뮬레이터**: iPhone 17 Pro, iPad Pro 11-inch (M5). SSH, 터미널 테스트, Git은 임시 Mac 프로젝트를 사용합니다. AI 화면은 제공자 설정 전이며 실기기 또는 모델 작업의 전체 검증은 아닙니다. | [화면 출처](/images/ios/sources.json) |
 | Linux / macOS / Windows Host | **2.4.0 배포 대상**: x64 및 ARM64 CLI/데스크톱, Linux/Windows는 x86 CLI도 제공. 전체 네이티브 및 모바일/Agent 인수 테스트는 아직 미완료입니다. Linux 데스크톱은 glibc 2.35 이상이 필요하며 macOS 패키지는 미서명·미공증 상태입니다. | [Host 호환성](/ko/docs/host/compatibility) |
 | Codex / Claude Code / OpenCode | 호환 설치 검색이 문서화되어 있습니다. Claude 구조화 대화에는 호환 `claude-agent-acp` 어댑터도 필요합니다. 링크된 가이드에는 Agent 버전 × OS별 전체 테스트 표가 공개되어 있지 않습니다. | [Host Agent](/ko/docs/host/agents) · [검증 범위](/ko/docs/host/compatibility) |

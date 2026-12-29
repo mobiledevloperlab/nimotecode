@@ -67,7 +67,7 @@ These screenshots correspond to the Chat, Agent selection, plan review, executio
 
 <div class="doc-screenshots">
   <DocScreenshot file="ai-chat-welcome.png" caption="AI workspace with a connected SSH project, before starting a new task." />
-  <DocScreenshot file="ai-agent-selector.jpg" caption="Model selector with deepseek-flash selected and deepseek-v4-pro also listed." />
+  <DocScreenshot file="ai-agent-selector.jpg" caption="Agent execution modes, including Auto for read-only work and Confirm." />
   <DocScreenshot file="ai-plan-approval.jpg" caption="A project-inspection plan waiting for approval in Confirm mode." />
   <DocScreenshot file="ai-plan-running.jpg" caption="Agent task result: added Python tests, passing test output and Git diff." />
   <DocScreenshot file="ai-analysis-overview.jpg" caption="Project overview and main components in an AI response." />

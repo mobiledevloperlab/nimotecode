@@ -12,7 +12,7 @@ Comprueba primero el SSH normal. Usa una dirección SSH accesible o elige un dis
 En NimoteCode, abre **Máquinas**, selecciona la conexión SSH del equipo y abre **Host**. Si falta Host, elige **Instalar Nimote Connect**. El asistente selecciona el equipo SSH, descarga el paquete correspondiente y verifica la instalación. Aprueba el dispositivo cuando se solicite. La instalación y la actualización automáticas están disponibles en macOS y Linux compatibles de 64 bits.
 
 <div class="doc-screenshots">
-  <DocScreenshot file="host-mode.png" caption="En la bienvenida, Host aparece junto a IDE, Terminal e IA." />
+  <DocScreenshot file="host-mode.png" caption="Abre Máquinas desde la pantalla de bienvenida para acceder a un Host." />
   <DocScreenshot file="host-setup.png" caption="La pantalla inicial pide instalar el servicio y elegir una conexión SSH." />
 </div>
 
@@ -33,7 +33,7 @@ El ejemplo usa /tmp/nimote-host-guide. macOS puede mostrar /private/tmp/nimote-h
 Busca por nombre o carpeta en Sessions. Usa All, Running e History para cambiar el filtro y abre la sesión original. El menú permite fijar y cambiar el nombre.
 
 <div class="doc-screenshots">
-  <DocScreenshot file="host-sessions.png" caption="Historial de sesiones Host con procesos en ejecución, completados y detenidos." />
+  <DocScreenshot file="host-sessions.png" caption="Panel Host con filtros de sesiones y acceso a la instalación de Nimote Connect." />
 </div>
 
 Si pierdes SSH, vuelve al mismo Host. Mientras el servicio y el proceso sigan vivos, puedes retomar la sesión sin repetir el comando. Un reinicio de Host o del sistema no revive procesos: las sesiones pendientes quedan interrumpidas. Cerrar la sesión del usuario también depende de las reglas del servicio de cada sistema.

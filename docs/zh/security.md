@@ -34,7 +34,7 @@ pageClass: trust-page compatibility-page
 
 | 系统或 Agent | 已有记录与状态 | 依据与边界 |
 | --- | --- | --- |
-| Android 应用 | **2.4.1 / build 66**：有经审查的 ADB 界面截图；尚不等于逐机型、逐系统版本的完整验收表。 | [截图记录](/images/placeholders/sources.json) · [界面索引](/zh/docs/screenshot-guide) |
+| Android 应用 | **2.6.0 / build 76** 的 ADB 实机截图，早期示例保留原采集版本标注。 | [截图记录](/images/placeholders/sources.json) · [界面索引](/zh/docs/screenshot-guide) |
 | iPhone / iPad | **2.4.1+66、iOS 26.0 模拟器**：iPhone 17 Pro、iPad Pro 11-inch (M5)。SSH、终端测试和 Git 使用临时 Mac 项目；AI 截图为配置模型服务前的界面。不是对应真机或模型任务的完整实测。 | [截图来源与范围](/images/ios/sources.json) |
 | Linux / macOS / Windows Host | **2.4.0 发布目标**：x64、ARM64 的 CLI / 桌面包；Linux、Windows 另有 x86 CLI。完整原生平台及移动端 / Agent 验收仍待完成。Linux 桌面需 glibc 2.35+；macOS 包未签名、公证。 | [Host 兼容性](/zh/docs/host/compatibility) |
 | Codex / Claude Code / OpenCode | Host 文档说明可发现兼容安装；Claude 结构化会话另需兼容的 `claude-agent-acp` 适配器。所链接指南未公布逐 Agent 版本 × 系统的完整验收表。 | [Host Agent](/zh/docs/host/agents) · [验证范围](/zh/docs/host/compatibility) |

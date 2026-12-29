@@ -43,7 +43,7 @@ Al volver a Local Explorer, comprueba el directorio raíz. La carpeta del ejempl
 **Ping / test SSH port** comprueba una conexión TCP directa al host y puerto. No prueba el proxy ni autentica las credenciales. Un resultado correcto no establece un espacio de trabajo SSH.
 
 <div class="doc-screenshots">
-  <DocScreenshot file="remote-connection-form.jpg" caption="Formulario de conexión SSH con host, usuario, puerto y configuración de proxy." />
+  <DocScreenshot file="remote-connection-form.jpg" caption="Formulario de conexión SSH para introducir el host, el usuario y el método de autenticación." />
   <DocScreenshot file="remote-connection-history.png" caption="Conexión SSH guardada en el panel Connection environments." />
 </div>
 
