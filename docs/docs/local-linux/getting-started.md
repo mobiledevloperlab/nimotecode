@@ -15,7 +15,7 @@ Follow these steps to open a Linux terminal on your device. Check the [device an
 
 The initial installation uses the bundled image and stores environment files in app-private storage. Downloading additional packages requires a network connection.
 
-<DocScreenshot file="local-linux-deploy.jpg" caption="Select Install in the Local Linux setup dialog." />
+<DocScreenshot file="local-linux-deploy.jpg" caption="Local Linux downloading the Alpine Linux environment." />
 
 ## Run your first command
 

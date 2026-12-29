@@ -23,7 +23,7 @@ The **Plugins** settings page controls visibility of LSP, Debug, Sync / Cache, a
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="plugin-settings.png" caption="Panel toggles and editor typography settings on the Plugins page." />
+  <DocScreenshot file="plugin-settings.png" caption="The Installed tab of AI Custom Plugins with an entry point for creating a plugin." />
 </div>
 
 </div>

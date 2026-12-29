@@ -4,13 +4,13 @@ description: "在 Windows 11 上配置 OpenSSH Server，从 Android 或 iPhone �
 date: "2026-11-12"
 author: "NimoteCode 团队"
 tags: ["windows", "ssh", "sftp", "tutorial", "mobile development"]
-image: /blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/cover.png?v=20dea257ec19
-ogImage: https://nimotecode.com/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/cover.png?v=20dea257ec19
+image: /blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/cover.png?v=4873da2c7d10
+ogImage: https://nimotecode.com/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/cover.png?v=4873da2c7d10
 ---
 
 # 如何用手机通过 SSH 连接 Windows 11，并使用 SFTP 浏览文件
 
-![通过手机使用 SSH 和 SFTP 访问 Windows 11](/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/cover.png?v=20dea257ec19)
+![通过手机使用 SSH 和 SFTP 访问 Windows 11](/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/cover.png?v=4873da2c7d10)
 
 **用手机访问你的 Windows 开发电脑，不一定需要远程桌面。SSH 和 SFTP 往往就够用了。**
 
@@ -236,7 +236,7 @@ Test-NetConnection 192.168.1.100 -Port 22
 
 我使用的是 [NimoteCode](https://nimotecode.com/)，它从 **2.3.0** 版本开始支持 Windows 远程工作区。
 
-![NimoteCode 2.6.0 SSH](/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/nimotecode-win11.png?v=9a82fc9f0254)
+![NimoteCode 2.6.0 SSH](/blog/how-to-ssh-into-windows-11-from-your-phone-and-browse-files-with-sftp/nimotecode-win11.png?v=d8643c162612)
 
 NimoteCode 2.6.0 的连接表单、目录选择与远程文件，截图采自临时 Linux SSH 项目。
 

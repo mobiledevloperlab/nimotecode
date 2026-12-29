@@ -49,8 +49,8 @@ git status --short --branch
 The shell should be in the intended repository. Switching editor tabs does not change its working directory. If there are existing changes, identify them before adding your own.
 
 <figure class="mobile-ide-screenshot">
-  <a href="/images/placeholders/remote-workspace-connected.jpg?v=30256eb12f02" target="_blank" rel="noopener">
-    <img src="/images/placeholders/remote-workspace-connected.jpg?v=30256eb12f02" width="1080" height="2375" alt="A connected SSH workspace: check the host and project root before opening files." loading="lazy" decoding="async">
+  <a href="/images/placeholders/remote-workspace-connected.jpg?v=802247b8e89f" target="_blank" rel="noopener">
+    <img src="/images/placeholders/remote-workspace-connected.jpg?v=802247b8e89f" width="1080" height="2376" alt="A connected SSH workspace: check the host and project root before opening files." loading="lazy" decoding="async">
   </a>
   <figcaption>A connected SSH workspace: check the host and project root before opening files.</figcaption>
 </figure>
@@ -91,26 +91,26 @@ Here is that same loop in the workspace, from edit to review:
 
 <div class="mobile-ide-workflow-gallery">
   <figure class="mobile-ide-screenshot">
-    <a href="/images/placeholders/markdown-source-editor.jpg?v=6f2c033da706" target="_blank" rel="noopener">
-      <img src="/images/placeholders/markdown-source-editor.jpg?v=6f2c033da706" width="1080" height="2375" alt="Editing README.md in the mobile editor. This is the source view before opening the rendered preview." loading="lazy" decoding="async">
+    <a href="/images/placeholders/markdown-source-editor.jpg?v=2f7f679b8741" target="_blank" rel="noopener">
+      <img src="/images/placeholders/markdown-source-editor.jpg?v=2f7f679b8741" width="1080" height="2376" alt="Editing README.md in the mobile editor. This is the source view before opening the rendered preview." loading="lazy" decoding="async">
     </a>
     <figcaption>1. Make the focused change in the editor.</figcaption>
   </figure>
   <figure class="mobile-ide-screenshot">
-    <a href="/images/placeholders/markdown-preview.jpg?v=d4998b20be6d" target="_blank" rel="noopener">
-      <img src="/images/placeholders/markdown-preview.jpg?v=d4998b20be6d" width="1080" height="2375" alt="Markdown preview renders headings, code blocks and tables so you can inspect the document beyond its source text." loading="lazy" decoding="async">
+    <a href="/images/placeholders/markdown-preview.jpg?v=bad526f18e89" target="_blank" rel="noopener">
+      <img src="/images/placeholders/markdown-preview.jpg?v=bad526f18e89" width="1080" height="2376" alt="Markdown preview renders headings, code blocks and tables so you can inspect the document beyond its source text." loading="lazy" decoding="async">
     </a>
     <figcaption>2. Check the rendered result before moving on.</figcaption>
   </figure>
   <figure class="mobile-ide-screenshot">
-    <a href="/images/placeholders/terminal-command-output.png?v=49596bb6994c" target="_blank" rel="noopener">
-      <img src="/images/placeholders/terminal-command-output.png?v=49596bb6994c" width="1080" height="2375" alt="Workspace terminal showing three passing Python tests and the benchmark result." loading="lazy" decoding="async">
+    <a href="/images/placeholders/terminal-command-output.png?v=abc37a3a847b" target="_blank" rel="noopener">
+      <img src="/images/placeholders/terminal-command-output.png?v=abc37a3a847b" width="1080" height="2376" alt="Workspace terminal showing three passing Python tests and the benchmark result." loading="lazy" decoding="async">
     </a>
     <figcaption>3. Run the project’s own command in Terminal.</figcaption>
   </figure>
   <figure class="mobile-ide-screenshot">
-    <a href="/images/placeholders/git-diff-view.jpg?v=d367cda9ba94" target="_blank" rel="noopener">
-      <img src="/images/placeholders/git-diff-view.jpg?v=d367cda9ba94" width="1080" height="2375" alt="The diff view marks additions and deletions. This existing screenshot contains demonstration edits, not the README correction above." loading="lazy" decoding="async">
+    <a href="/images/placeholders/git-diff-view.jpg?v=5d1ae37e1c2b" target="_blank" rel="noopener">
+      <img src="/images/placeholders/git-diff-view.jpg?v=5d1ae37e1c2b" width="1080" height="2376" alt="The diff view marks additions and deletions. This existing screenshot contains demonstration edits, not the README correction above." loading="lazy" decoding="async">
     </a>
     <figcaption>4. Read the diff before you hand the change over.</figcaption>
   </figure>

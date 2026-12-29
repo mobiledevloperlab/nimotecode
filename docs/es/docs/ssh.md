@@ -10,7 +10,7 @@ description: "Configuración, procedimientos y referencia de la interfaz: Espaci
 Explorer ofrece acceso a espacios locales, SSH remotos, Local Linux y de demostración. Recent History muestra ubicaciones abiertas anteriormente. El espacio conectado determina los archivos y herramientas disponibles.
 
 <div class="doc-screenshots">
-  <DocScreenshot file="workspace-start-light.png" caption="Entradas al espacio de trabajo antes de abrir un proyecto, con tema oscuro." />
+  <DocScreenshot file="workspace-start-light.png" caption="Entradas al espacio de trabajo antes de abrir un proyecto, con tema claro." />
 </div>
 
 ## Abrir una carpeta local
@@ -44,7 +44,7 @@ Al volver a Local Explorer, comprueba el directorio raíz. La carpeta del ejempl
 
 <div class="doc-screenshots">
   <DocScreenshot file="remote-connection-form.jpg" caption="Formulario de conexión SSH para introducir el host, el usuario y el método de autenticación." />
-  <DocScreenshot file="remote-connection-history.png" caption="Conexión SSH guardada en el panel Connection environments." />
+  <DocScreenshot file="remote-connection-history.png" caption="Busca una conexión SSH guardada en Dispositivos y conexiones." />
 </div>
 
 ## Conectar con un equipo vinculado {#paired-computers}

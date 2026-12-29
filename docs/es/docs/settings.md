@@ -23,7 +23,7 @@ La página **Plugins** controla la visibilidad de LSP, Debug, Sync / Cache y Tas
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="plugin-settings.png" caption="Controles de paneles y tipografía del editor en la página Plugins." />
+  <DocScreenshot file="plugin-settings.png" caption="Pestaña de plugins de IA instalados, con acceso para crear un plugin." />
 </div>
 
 </div>

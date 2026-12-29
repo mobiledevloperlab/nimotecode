@@ -10,7 +10,7 @@ description: "Open local folders, configure SSH connections and proxies, and cho
 Choose a local folder for device files, SSH for a remote project, or Local Linux for an Android Linux environment. Recent History lists previously opened locations. The workspace determines which files and tools are available. Separately, choose a [mode](/docs/quick-start#open-a-workspace) for your task; [Host](/docs/host) manages remote sessions using .
 
 <div class="doc-screenshots">
-  <DocScreenshot file="workspace-start-light.png" caption="Workspace entry points before opening a project, in the dark theme." />
+  <DocScreenshot file="workspace-start-light.png" caption="Workspace entry points before opening a project in the light theme." />
 </div>
 
 ## Open a local folder
@@ -44,7 +44,7 @@ Back in Local Explorer, verify the root directory. The example folder is empty; 
 
 <div class="doc-screenshots">
   <DocScreenshot file="remote-connection-form.jpg" caption="New SSH connection form with host, username, and authentication options." />
-  <DocScreenshot file="remote-connection-history.png" caption="Saved SSH connection in the Connection environments sheet." />
+  <DocScreenshot file="remote-connection-history.png" caption="Search for a saved SSH connection in Devices & connections." />
 </div>
 
 ## Connect to a paired computer {#paired-computers}

@@ -19,6 +19,8 @@ const root = 'docs/public/images/placeholders'
 const manifestPath = join(root, 'sources.json')
 const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'))
 const provenance = { sourceUpdated: reviewedOn, captureVersion, versionCode, captureMethod: 'adb exec-out screencap -p' }
+const portraitWidth = 1080
+const portraitHeight = 2376
 
 async function save(capture, output, details) {
   const bytes = await capture.toBuffer()
@@ -33,7 +35,13 @@ for (const item of manifest.images) {
   const scene = basename(item.file, extension)
   const input = join(captureDirectory, `${scene}.png`)
   if (!existsSync(input)) continue
-  const capture = sharp(input).resize({ width: 1080, withoutEnlargement: true })
+  const capture = sharp(input)
+  const { width, height } = await capture.metadata()
+  const expectedAspect = portraitWidth / portraitHeight
+  if (Math.abs((width / height) / expectedAspect - 1) > 0.01) {
+    throw new Error(`${scene}: capture the full portrait viewport at ${portraitWidth}×${portraitHeight}`)
+  }
+  capture.resize(portraitWidth, portraitHeight, { fit: 'fill' })
   if (extension === '.jpg') capture.jpeg({ quality: 92, chromaSubsampling: '4:4:4' })
   Object.assign(item, await save(capture, join(root, item.file), { ...provenance, captureScene: scene }))
   imported++

@@ -37,7 +37,7 @@
 > NimoteCode を試して率直な感想を共有すると、確認後に **Pro を6か月無料**で手動付与する特典を受けられます。公開投稿や好意的なレビューは不要です。応募期間は2026年12月26日 00:00 から2027年1月26日 00:00（UTC、終了時刻を除く）までです。[詳細と申請方法](https://nimotecode.com/ja/geek-rewards)。
 
 <p align="center">
-  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=6d554a40db88" alt="NimoteCode 2.4.1 のリモートファイルと Python エディター" width="1000">
+  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=fc7c0e6c5df0" alt="NimoteCode 2.4.1 のリモートファイルと Python エディター" width="1000">
 </p>
 
 NimoteCode は、**ローカルと SSH プロジェクトのためのモバイル IDE** です。ファイルを探し、コードを編集し、コマンドを実行して Git 差分を確認するまで、一つのワークスペースで進められます。自分の AI プロバイダーや、開発マシンにインストールした Agent にも接続できます。
@@ -73,7 +73,7 @@ NimoteCode は、**ローカルと SSH プロジェクトのためのモバイ�
 
 <table>
   <tr>
-    <td rowspan="5" width="180" align="center" valign="middle"><a href="docs/public/images/placeholders/host-mode.png?v=0981b05b9d14"><img src="docs/public/screenshots/host-mode-framed.svg?v=03c44ad17e53" alt="NimoteCode の4つのモード：Full IDE、Quick Terminal、AI Workspace、Machines" width="160"></a></td>
+    <td rowspan="5" width="180" align="center" valign="middle"><a href="docs/public/images/placeholders/host-mode.png?v=cba4e54e8708"><img src="docs/public/screenshots/host-mode-framed.svg?v=082e9493e3f3" alt="NimoteCode の4つのモード：Full IDE、Quick Terminal、AI Workspace、Machines" width="160"></a></td>
     <th>モード</th>
     <th>適した作業</th>
     <th>使える環境</th>
@@ -120,10 +120,10 @@ SSH プロジェクトを開き、コードを確認し、AI ワークスペー�
     <th width="25%" align="center">4 · 変更をレビュー</th>
   </tr>
   <tr>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/editor-code-selection.png?v=ed4f89b158f8"><img src="docs/public/screenshots/editor-code-selection-framed.svg?v=f3c19f5b9511" alt="1 · コードを確認" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/ai-chat-welcome.png?v=e38b01dc9314"><img src="docs/public/screenshots/ai-chat-welcome-framed.svg?v=d4dc9fb59201" alt="2 · AI ワークスペースを開く" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/terminal-command-output.png?v=49596bb6994c"><img src="docs/public/screenshots/terminal-command-output-framed.svg?v=2f05c812c101" alt="3 · コマンドを実行" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/source-control-changes.png?v=c24a8d99b100"><img src="docs/public/screenshots/source-control-changes-framed.svg?v=c371e9169725" alt="4 · 変更をレビュー" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/editor-code-selection.png?v=7d87d91fbcfa"><img src="docs/public/screenshots/editor-code-selection-framed.svg?v=9857118f08f9" alt="1 · コードを確認" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/ai-chat-welcome.png?v=ed2ba98f3fd3"><img src="docs/public/screenshots/ai-chat-welcome-framed.svg?v=29d73c0b1a33" alt="2 · AI ワークスペースを開く" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/terminal-command-output.png?v=abc37a3a847b"><img src="docs/public/screenshots/terminal-command-output-framed.svg?v=a6b43f9edeac" alt="3 · コマンドを実行" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/source-control-changes.png?v=908b52c9dc89"><img src="docs/public/screenshots/source-control-changes-framed.svg?v=c78a35693137" alt="4 · 変更をレビュー" width="220"></a></td>
   </tr>
   <tr>
     <td valign="top">構文ハイライトと行番号でプロジェクトのファイルを読み、編集します。</td>

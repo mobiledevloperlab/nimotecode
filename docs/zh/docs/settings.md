@@ -23,7 +23,7 @@ description: "设置的配置、操作步骤与界面说明。"
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="plugin-settings.png" caption="Plugins 页面中的面板开关与编辑器字体设置。" />
+  <DocScreenshot file="plugin-settings.png" caption="AI 自定义插件的已安装标签页和创建插件入口。" />
 </div>
 
 </div>

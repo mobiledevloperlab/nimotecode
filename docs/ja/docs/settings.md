@@ -23,7 +23,7 @@ description: "設定の設定、操作手順、画面の説明。"
 </div>
 
 <div class="doc-screenshots">
-  <DocScreenshot file="plugin-settings.png" caption="Plugins ページのパネル表示切り替えとエディターの文字設定。" />
+  <DocScreenshot file="plugin-settings.png" caption="AI カスタムプラグインのインストール済みタブとプラグイン作成ボタン。" />
 </div>
 
 </div>

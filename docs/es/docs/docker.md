@@ -12,7 +12,7 @@ Las herramientas Docker se ejecutan en un host SSH conectado. El host debe tener
 Docker y los Dev Containers requieren Pro y un host compatible.
 
 <div class="doc-screenshots">
-  <DocScreenshot file="docker-images.png" caption="Lista de imágenes Docker con el paquete temporal de código nimotecode-screenshot-demo:2.4.1." />
+  <DocScreenshot file="docker-images.png" caption="Pestaña de imágenes Docker con la imagen de demostración temporal nimotecode-screenshot-demo:2.6.0." />
 </div>
 
 Abre el panel Docker desde las herramientas del espacio de trabajo para consultar contenedores, imágenes, volúmenes, redes y proyectos Compose. Puedes inspeccionar recursos, seguir registros, consultar estadísticas, abrir un terminal exec y buscar imágenes en Docker Hub.
@@ -20,7 +20,7 @@ Abre el panel Docker desde las herramientas del espacio de trabajo para consulta
 ## Administrar servicios Compose
 
 <div class="doc-screenshots">
-  <DocScreenshot file="docker-image-detail.png" caption="Detalles del paquete temporal: etiqueta, arquitectura, sistema y tamaño. No incluye runtime." />
+  <DocScreenshot file="docker-image-detail.png" caption="Detalles de la imagen de demostración temporal, como etiqueta, arquitectura, sistema y tamaño." />
 </div>
 
 Abre un proyecto Compose para consultar sus servicios y controlar cada uno. Los archivos Compose y el contexto de compilación permanecen en el host SSH. Comprueba el proyecto y el host antes de iniciar o detener servicios.

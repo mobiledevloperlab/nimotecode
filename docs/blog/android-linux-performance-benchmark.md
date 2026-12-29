@@ -54,13 +54,13 @@ An indirect estimate of about 2.34 GHz was obtained using a dependent addition c
 
 For instructions on installing and setting up Local Linux in NimoteCode, see <https://nimotecode.com/docs/local-linux>.
 
-![NimoteCode 2.4.1 Local Linux status](/images/placeholders/local-linux-deploy-snapshot.png?v=564024b1ed41)
+![NimoteCode 2.6.0 Local Linux status](/images/placeholders/local-linux-deploy-snapshot.png?v=0c3d654dc5c7)
 
-> Screenshot update: the figures below remain the original historical results and were not rerun when the illustrations changed. The images show a separate NimoteCode 2.4.1 (build 66) Android installation and cannot verify the historical scores.
+> The charts and performance figures below retain the original test results. The illustrations show an Ubuntu Local Linux environment and a separate 64 MiB shell check on an Android device running NimoteCode 2.6.0 (build 76).
 
-**2.4.1 environment smoke check (not a CoreMark or SQLite benchmark)**
+**2.6.0 environment smoke check (not a CoreMark or SQLite benchmark)**
 
-![A 64 MiB dd smoke check in NimoteCode 2.4.1 Local Linux](/images/placeholders/benchmarktest.png?v=a2ecb1f64e48)
+![A 64 MiB dd smoke check in NimoteCode 2.6.0 Local Linux](/images/placeholders/benchmarktest.png?v=6c89f6f250c3)
 
 The screenshot runs `time dd if=/dev/zero of=/dev/null bs=1M count=64` only to confirm that the shell executes a command. It is not a disk, CPU or compilation benchmark.
 

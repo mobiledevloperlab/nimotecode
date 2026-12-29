@@ -13,7 +13,7 @@ assert.equal(manifest.targetVersion, latestRelease.version, 'Review the Android 
 const pending = manifest.images.filter(image => image.captureVersion !== manifest.targetVersion).map(image => image.file)
 assert.deepEqual(manifest.pendingRecapture, pending, 'List each earlier Android capture by filename')
 const featured = [
-  'host-mode.png', 'editor-code-selection.png', 'ai-chat-welcome.png', 'terminal-command-output.png',
+  'host-mode.png', 'editor-code-selection.png', 'ai-chat-welcome.png', 'ai-plan-approval.jpg', 'terminal-command-output.png',
   'source-control-changes.png', 'editor-multiple-files.jpg', 'git-diff-view.jpg', 'host-sessions.png', 'terminal-inline-ai.png'
 ]
 for (const file of featured) assert.equal(manifest.images.find(image => image.file === file)?.captureVersion, manifest.targetVersion, `${file}: featured captures must show the current version`)
@@ -33,6 +33,7 @@ for (const item of manifest.images) {
   const metadata = await sharp(original).metadata()
   assert.equal(metadata.width, item.width, `${item.file}: incorrect source width`)
   assert.equal(metadata.height, item.height, `${item.file}: incorrect source height`)
+  assert.deepEqual([metadata.width, metadata.height], [1080, 2376], `${item.file}: portrait size must match the documentation series`)
   const expected = await sharp(original).resize({ width: 720, withoutEnlargement: true }).webp({ quality: 82, effort: 6 }).toBuffer()
   const thumbnail = readFileSync(resolve(root, 'thumbs', `${basename(item.file, extname(item.file))}.webp`))
   assert.equal(digest(thumbnail), digest(expected), `${item.file}: stale thumbnail; run npm run images:thumbnails -- --force`)

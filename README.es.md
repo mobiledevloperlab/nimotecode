@@ -37,7 +37,7 @@
 > Prueba NimoteCode y comparte tu opinión sincera para optar a **6 meses de Pro gratis**, concedidos manualmente tras la verificación. No es necesario publicar ni dejar una reseña positiva. Solicítalo desde el 26 de diciembre de 2026 a las 00:00 hasta el 26 de enero de 2027 a las 00:00 UTC (fin exclusivo). [Consulta los detalles y solicita tu recompensa](https://nimotecode.com/es/geek-rewards).
 
 <p align="center">
-  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=6d554a40db88" alt="Archivos remotos y editor Python de NimoteCode 2.4.1" width="1000">
+  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=fc7c0e6c5df0" alt="Archivos remotos y editor Python de NimoteCode 2.4.1" width="1000">
 </p>
 
 NimoteCode es un **IDE móvil para proyectos locales y remotos por SSH**. Explora archivos, edita código, ejecuta comandos y revisa diferencias Git en un mismo espacio. Conecta tu proveedor de IA o utiliza agentes instalados en tu equipo de desarrollo.
@@ -73,7 +73,7 @@ Cada tarea dispone de una vista dedicada. El proyecto sigue a mano al pasar de a
 
 <table>
   <tr>
-    <td rowspan="5" width="180" align="center" valign="middle"><a href="docs/public/images/placeholders/host-mode.png?v=0981b05b9d14"><img src="docs/public/screenshots/host-mode-framed.svg?v=03c44ad17e53" alt="Selección de modos NimoteCode: Full IDE, Quick Terminal, AI Workspace y Máquinas" width="160"></a></td>
+    <td rowspan="5" width="180" align="center" valign="middle"><a href="docs/public/images/placeholders/host-mode.png?v=cba4e54e8708"><img src="docs/public/screenshots/host-mode-framed.svg?v=082e9493e3f3" alt="Selección de modos NimoteCode: Full IDE, Quick Terminal, AI Workspace y Máquinas" width="160"></a></td>
     <th>Modo</th>
     <th>Cuándo utilizarlo</th>
     <th>Experiencia</th>
@@ -120,10 +120,10 @@ Sigue un flujo móvil completo: abre el proyecto SSH, inspecciona el código, co
     <th width="25%" align="center">4 · Revisa los cambios</th>
   </tr>
   <tr>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/editor-code-selection.png?v=ed4f89b158f8"><img src="docs/public/screenshots/editor-code-selection-framed.svg?v=f3c19f5b9511" alt="1 · Explora el código" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/ai-chat-welcome.png?v=e38b01dc9314"><img src="docs/public/screenshots/ai-chat-welcome-framed.svg?v=d4dc9fb59201" alt="2 · Abre el espacio de IA" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/terminal-command-output.png?v=49596bb6994c"><img src="docs/public/screenshots/terminal-command-output-framed.svg?v=2f05c812c101" alt="3 · Ejecuta comandos" width="220"></a></td>
-    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/source-control-changes.png?v=c24a8d99b100"><img src="docs/public/screenshots/source-control-changes-framed.svg?v=c371e9169725" alt="4 · Revisa los cambios" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/editor-code-selection.png?v=7d87d91fbcfa"><img src="docs/public/screenshots/editor-code-selection-framed.svg?v=9857118f08f9" alt="1 · Explora el código" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/ai-chat-welcome.png?v=ed2ba98f3fd3"><img src="docs/public/screenshots/ai-chat-welcome-framed.svg?v=29d73c0b1a33" alt="2 · Abre el espacio de IA" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/terminal-command-output.png?v=abc37a3a847b"><img src="docs/public/screenshots/terminal-command-output-framed.svg?v=a6b43f9edeac" alt="3 · Ejecuta comandos" width="220"></a></td>
+    <td width="25%" align="center" valign="top"><a href="docs/public/images/placeholders/source-control-changes.png?v=908b52c9dc89"><img src="docs/public/screenshots/source-control-changes-framed.svg?v=c78a35693137" alt="4 · Revisa los cambios" width="220"></a></td>
   </tr>
   <tr>
     <td valign="top">Lee y edita archivos con resaltado de sintaxis y números de línea.</td>

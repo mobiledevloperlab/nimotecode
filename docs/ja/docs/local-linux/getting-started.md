@@ -15,7 +15,7 @@ description: "対応する Android に Ubuntu を導入し、ワークスペー�
 
 初回インストールには同梱イメージを使い、環境ファイルはアプリ専用ストレージに保存します。追加パッケージのダウンロードにはネットワーク接続が必要です。
 
-<DocScreenshot file="local-linux-deploy.jpg" caption="Local Linux のセットアップ画面で Install を選択します。" />
+<DocScreenshot file="local-linux-deploy.jpg" caption="Local Linux が Alpine Linux 環境をダウンロードしています。" />
 
 ## 最初のコマンドを実行
 
