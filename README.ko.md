@@ -37,7 +37,7 @@
 > NimoteCode를 사용하고 솔직한 피드백을 공유하면 확인 후 **Pro 6개월 무료** 혜택을 수동으로 받을 수 있습니다. 공개 게시나 긍정적인 리뷰는 필요하지 않습니다. 신청 기간은 2026년 12월 26일 00:00부터 2027년 1월 26일 00:00까지입니다 (UTC, 종료 시각 제외). [자세히 보기 및 보상 신청](https://nimotecode.com/ko/geek-rewards).
 
 <p align="center">
-  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=fc7c0e6c5df0" alt="NimoteCode 2.4.1 원격 프로젝트 파일 및 Python 편집기" width="1000">
+  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=6d554a40db88" alt="NimoteCode 2.4.1 원격 프로젝트 파일 및 Python 편집기" width="1000">
 </p>
 
 NimoteCode는 **로컬 및 SSH 프로젝트를 위한 모바일 IDE**입니다. 파일 탐색, 코드 편집, 프로젝트 명령 실행, Git diff 검토를 하나의 작업 공간에서 이어갑니다. 원하는 AI 제공자를 연결하거나 개발 컴퓨터에 설치한 Agent를 사용할 수 있습니다.

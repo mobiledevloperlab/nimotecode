@@ -37,7 +37,7 @@
 > NimoteCode を試して率直な感想を共有すると、確認後に **Pro を6か月無料**で手動付与する特典を受けられます。公開投稿や好意的なレビューは不要です。応募期間は2026年12月26日 00:00 から2027年1月26日 00:00（UTC、終了時刻を除く）までです。[詳細と申請方法](https://nimotecode.com/ja/geek-rewards)。
 
 <p align="center">
-  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=fc7c0e6c5df0" alt="NimoteCode 2.4.1 のリモートファイルと Python エディター" width="1000">
+  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=6d554a40db88" alt="NimoteCode 2.4.1 のリモートファイルと Python エディター" width="1000">
 </p>
 
 NimoteCode は、**ローカルと SSH プロジェクトのためのモバイル IDE** です。ファイルを探し、コードを編集し、コマンドを実行して Git 差分を確認するまで、一つのワークスペースで進められます。自分の AI プロバイダーや、開発マシンにインストールした Agent にも接続できます。

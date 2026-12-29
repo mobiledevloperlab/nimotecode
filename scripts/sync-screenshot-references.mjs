@@ -31,6 +31,7 @@ function update(file) {
   if (path.basename(file).startsWith('README')) text = before;
   text = text.replace(/(?:docs\/public)?\/(?:images\/(?:placeholders|ios)|screenshots|blog|videos)\/[^\s"'<>()[\]]+?\.(?:png|jpe?g|webp|svg)(?:\?v=[a-f0-9]+)?/g, reference => {
     const base = reference.replace(/\?v=[a-f0-9]+$/, '');
+    if (base === 'docs/public/screenshots/nimote-pro-framed.svg') return reference;
     const asset = assets.get(base.replace(/^docs\/public/, ''));
     return asset ? `${base}?v=${asset.revision}` : reference;
   });

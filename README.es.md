@@ -37,7 +37,7 @@
 > Prueba NimoteCode y comparte tu opinión sincera para optar a **6 meses de Pro gratis**, concedidos manualmente tras la verificación. No es necesario publicar ni dejar una reseña positiva. Solicítalo desde el 26 de diciembre de 2026 a las 00:00 hasta el 26 de enero de 2027 a las 00:00 UTC (fin exclusivo). [Consulta los detalles y solicita tu recompensa](https://nimotecode.com/es/geek-rewards).
 
 <p align="center">
-  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=fc7c0e6c5df0" alt="Archivos remotos y editor Python de NimoteCode 2.4.1" width="1000">
+  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=6d554a40db88" alt="Archivos remotos y editor Python de NimoteCode 2.4.1" width="1000">
 </p>
 
 NimoteCode es un **IDE móvil para proyectos locales y remotos por SSH**. Explora archivos, edita código, ejecuta comandos y revisa diferencias Git en un mismo espacio. Conecta tu proveedor de IA o utiliza agentes instalados en tu equipo de desarrollo.
