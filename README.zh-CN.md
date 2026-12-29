@@ -37,7 +37,7 @@
 > 体验 NimoteCode 并分享真实反馈，符合条件的申请核实后可免费获得 **6 个月 Pro**，由团队人工发放。无需公开分享，也无需发表正面评价。申请时间：2026 年 12 月 26 日 00:00 至 2027 年 1 月 26 日 00:00（UTC，截止时间不含）。[查看详情并申请奖励](https://nimotecode.com/zh/geek-rewards)。
 
 <p align="center">
-  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=fc7c0e6c5df0" alt="NimoteCode 2.4.1 远程项目文件树与 Python 编辑器" width="1000">
+  <img src="docs/public/screenshots/nimote-pro-framed.svg?v=6d554a40db88" alt="NimoteCode 2.4.1 远程项目文件树与 Python 编辑器" width="1000">
 </p>
 
 NimoteCode 是面向**本地与 SSH 项目的移动 IDE**。从浏览源码、编辑文件到执行项目命令、审查 Git Diff，在同一工作区完成。你可以连接自己的 AI 服务商使用编程助手，也可以接入开发电脑上运行的 Agent。
